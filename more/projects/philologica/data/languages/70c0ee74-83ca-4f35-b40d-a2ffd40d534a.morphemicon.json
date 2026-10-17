@@ -1,0 +1,24 @@
+{
+  "languageId": "70c0ee74-83ca-4f35-b40d-a2ffd40d534a",
+  "name": "Naikri",
+  "morphemes": [
+    {
+      "forms": [
+        {
+          "id": "94723e62-b426-4956-b291-25be07e808f0",
+          "text": "enḍe"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "meanings": [
+        {
+          "id": "c3ae3b85-b2f5-46b1-8679-08fdf105a23f",
+          "text": "crab"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "1d156034-cf0a-484c-b523-6c13fee42eac"
+    }
+  ]
+}

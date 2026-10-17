@@ -1,0 +1,465 @@
+{
+  "id": "7c463707-d314-43a6-84e8-033c97e434d2",
+  "name": "6.1",
+  "language": "87fba5d7-9feb-48a9-b72f-66eca63fa929",
+  "words": [
+    {
+      "id": "dc477f02-46bc-4d6f-90fc-dec52b2fc85c",
+      "lemma": "svasti",
+      "line": 1,
+      "word": 1
+    },
+    {
+      "id": "aa19f477-fa54-43ec-ab9f-f0e1d74497fb",
+      "lemma": "šrī",
+      "line": 1,
+      "word": 2
+    },
+    {
+      "id": "41e7b876-d502-4b89-b84d-04e60a03cbc6",
+      "lemma": "[‖]",
+      "line": 1,
+      "word": 3
+    },
+    {
+      "id": "fdb1ee41-cae2-47c2-943b-18c4a3b37f9c",
+      "lemma": "komāṟapaṟma[r",
+      "line": 1,
+      "word": 4
+    },
+    {
+      "id": "9ddd2444-057b-429e-9c1e-ef4df80eaa5a",
+      "lemma": "ā]na",
+      "line": 1,
+      "word": 5
+    },
+    {
+      "id": "152bc7fb-a078-4c06-8528-12c14da942fa",
+      "lemma": "tiripuvanačačakkaravattikaḷ",
+      "line": 1,
+      "word": 6
+    },
+    {
+      "id": "27584b15-d83f-442a-a598-90ba0b14d5b2",
+      "lemma": "čoṇāṭu",
+      "line": 1,
+      "word": 7
+    },
+    {
+      "id": "11de4310-da79-4bfb-b485-f60e55a2eac5",
+      "lemma": "vaṛaŋkiya",
+      "line": 1,
+      "word": 8
+    },
+    {
+      "id": "42999398-9c1e-43b5-a116-b97ab531c3a0",
+      "lemma": "čuntarapāṇṭiya",
+      "line": 1,
+      "word": 9
+    },
+    {
+      "id": "2e88c269-5061-4c47-a95b-e0c6c2e4c52c",
+      "lemma": "tevaṟaku",
+      "line": 1,
+      "word": 10
+    },
+    {
+      "id": "5c09ecec-c3ee-4bb6-bbde-bad86b8ae91b",
+      "lemma": "yāṇṭu",
+      "line": 1,
+      "word": 11
+    },
+    {
+      "id": "0e4df74c-7d65-485c-aabe-124144effe78",
+      "lemma": "8vatu",
+      "line": 1,
+      "word": 12
+    },
+    {
+      "id": "c0f63192-962c-4226-9364-54cdac04d185",
+      "lemma": "miṉanāyaṟṟu",
+      "line": 1,
+      "word": 13
+    },
+    {
+      "id": "b3dc1385-3f8d-4cfa-a95e-618f9dd928ca",
+      "lemma": "ppūrvvapakṣattu",
+      "line": 1,
+      "word": 14
+    },
+    {
+      "id": "c3ced8f8-4e48-4541-a51b-8e0aaeca4ea8",
+      "lemma": "navamiy",
+      "line": 1,
+      "word": 15
+    },
+    {
+      "id": "42f164aa-880c-45da-b204-d4cfddd8230a",
+      "lemma": "um",
+      "line": 1,
+      "word": 16
+    },
+    {
+      "id": "464e8ca2-dd7e-4abb-a265-c2d3ee2b69f0",
+      "lemma": "[...]y",
+      "line": 1,
+      "word": 17
+    },
+    {
+      "id": "f1d966a2-9c1b-492c-84cd-59b61748a3b5",
+      "lemma": "uma",
+      "line": 1,
+      "word": 18
+    },
+    {
+      "id": "6e17ff52-a7a0-4c36-9909-f3cca893df88",
+      "lemma": "[pe]ṟaṟa",
+      "line": 1,
+      "word": 19
+    },
+    {
+      "id": "8d7d1a48-5f6f-4b5c-ab05-fd896ee11f23",
+      "lemma": "pūčatatu",
+      "line": 1,
+      "word": 20
+    },
+    {
+      "id": "298a4fe8-4c4b-4769-a959-56fc3ee72c92",
+      "lemma": "nāḷ",
+      "line": 1,
+      "word": 21
+    },
+    {
+      "id": "e9037239-8896-48f1-8137-43a6cf4e4593",
+      "lemma": "r̩ṣabʰam",
+      "line": 2,
+      "word": 1
+    },
+    {
+      "id": "66d17428-a929-4e95-938a-44cf5ae14305",
+      "lemma": "muhūrttattu",
+      "line": 2,
+      "word": 2
+    },
+    {
+      "id": "915ab6f5-a1b6-44bb-8ce7-fc57c5a53d99",
+      "lemma": "uṭai̯yār",
+      "line": 2,
+      "word": 3
+    },
+    {
+      "id": "906540f1-bff8-49fc-b65d-59714f75e851",
+      "lemma": "tirukakāṭṭuppaḷḷiy",
+      "line": 2,
+      "word": 4
+    },
+    {
+      "id": "f8c6ac8d-ccae-4a93-a5d2-10fffa83e4ca",
+      "lemma": "uṭai̯ya",
+      "line": 2,
+      "word": 5
+    },
+    {
+      "id": "f8a68d59-a004-4ece-aaf7-2e39bce19d5c",
+      "lemma": "nāyaṉāṟku",
+      "line": 2,
+      "word": 6
+    },
+    {
+      "id": "f5902049-0f1f-48a8-9fe2-ce9442f62104",
+      "lemma": "tirukkāmakkoṭṭam",
+      "line": 2,
+      "word": 7
+    },
+    {
+      "id": "1381f37e-4bdb-4005-8b2a-7fc29c0dd9ac",
+      "lemma": "uṭaya",
+      "line": 2,
+      "word": 8
+    },
+    {
+      "id": "24fa24f1-99ba-4b51-81b5-96e62a55a695",
+      "lemma": "periyanāčačiyāra",
+      "line": 2,
+      "word": 9
+    },
+    {
+      "id": "92467621-ae6b-4a51-aa50-1d1d3ccf4faf",
+      "lemma": "aṛakamar",
+      "line": 2,
+      "word": 10
+    },
+    {
+      "id": "b8e67589-9f07-42f7-8161-4289850a9ba5",
+      "lemma": "maŋkai̯yārai̯",
+      "line": 2,
+      "word": 11
+    },
+    {
+      "id": "aad027cf-af55-4995-8927-409b7d716706",
+      "lemma": "eṛunt",
+      "line": 2,
+      "word": 12
+    },
+    {
+      "id": "6e622454-b420-4c44-853c-009db0feed58",
+      "lemma": "aruḷivittu",
+      "line": 2,
+      "word": 13
+    },
+    {
+      "id": "198de44a-7649-4e81-afc6-8e6423bed412",
+      "lemma": "[...]",
+      "line": 2,
+      "word": 14
+    },
+    {
+      "id": "ef4c0ceb-f8dc-4d76-8af9-704d2db87abc",
+      "lemma": "pi",
+      "line": 2,
+      "word": 15
+    },
+    {
+      "id": "bae3caee-2bfc-4e38-8995-f2b5921a349a",
+      "lemma": "[...]ṭai̯",
+      "line": 2,
+      "word": 16
+    },
+    {
+      "id": "911943f2-7a19-49a8-83cb-12fef9d0127f",
+      "lemma": "paṇaṇi",
+      "line": 2,
+      "word": 17
+    },
+    {
+      "id": "a4bba46e-018f-42cc-92f2-1ad9636a9be4",
+      "lemma": "i",
+      "line": 2,
+      "word": 18
+    },
+    {
+      "id": "6496acaa-f502-4bc3-8f72-4e4251e3c83e",
+      "lemma": "nnāč—čiyāṟku",
+      "line": 2,
+      "word": 19
+    },
+    {
+      "id": "016e7cc5-73d5-4425-9ff1-4e73e43e2768",
+      "lemma": "tirukkaṟaṟaḷiy",
+      "line": 3,
+      "word": 1
+    },
+    {
+      "id": "43696b18-5963-4357-a453-28b6a65305d5",
+      "lemma": "um",
+      "line": 3,
+      "word": 2
+    },
+    {
+      "id": "04b12862-4407-4911-945f-90bbfb36acdf",
+      "lemma": "čātti",
+      "line": 3,
+      "word": 3
+    },
+    {
+      "id": "42a7317d-e374-4763-ae26-31afa8da486a",
+      "lemma": "tiruččelvam",
+      "line": 3,
+      "word": 4
+    },
+    {
+      "id": "17c75f98-999e-479c-80af-916e3c05c873",
+      "lemma": "vaḷarkaka",
+      "line": 3,
+      "word": 5
+    },
+    {
+      "id": "50c7e388-788a-4482-9240-26a19c511029",
+      "lemma": "māṟaṉeriy",
+      "line": 3,
+      "word": 6
+    },
+    {
+      "id": "35131d56-add8-4f59-bebe-8ac5ca07b4e2",
+      "lemma": "āṉa",
+      "line": 3,
+      "word": 7
+    },
+    {
+      "id": "e5add225-8735-4b5d-a5bc-37d9df8034ea",
+      "lemma": "čiṉačintāmaṇi",
+      "line": 3,
+      "word": 8
+    },
+    {
+      "id": "731b7982-0257-41fb-b375-bc66103234c5",
+      "lemma": "ččaturvvedimaŋkalatt",
+      "line": 3,
+      "word": 9
+    },
+    {
+      "id": "da54a765-2691-45fc-89dc-1d45c2aa4fc7",
+      "lemma": "il",
+      "line": 3,
+      "word": 10
+    },
+    {
+      "id": "5e3bd5e6-4f5c-493f-ba70-45dcdd3b20f8",
+      "lemma": "uma",
+      "line": 3,
+      "word": 11
+    },
+    {
+      "id": "fa214704-53aa-4f49-a572-508f0d63d473",
+      "lemma": "mul[lai̯]",
+      "line": 3,
+      "word": 12
+    },
+    {
+      "id": "d258e7e3-9ee6-4e2e-a442-a63d69579d9d",
+      "lemma": "kakuṭiy",
+      "line": 3,
+      "word": 13
+    },
+    {
+      "id": "80c9dca3-6569-467d-88d8-406923d9a784",
+      "lemma": "il",
+      "line": 3,
+      "word": 14
+    },
+    {
+      "id": "d48e0a53-79f6-472f-a863-825558508919",
+      "lemma": "uma",
+      "line": 3,
+      "word": 15
+    },
+    {
+      "id": "63d231d3-7ba1-40c2-8eaf-cc7d7b354413",
+      "lemma": "veṇṭum",
+      "line": 3,
+      "word": 16
+    },
+    {
+      "id": "12248fb6-a90f-4b01-87a9-4f9a8a920624",
+      "lemma": "nilama",
+      "line": 3,
+      "word": 17
+    },
+    {
+      "id": "351c45a4-7745-4a5a-ac74-fa2d866f687d",
+      "lemma": "koṇṭu",
+      "line": 3,
+      "word": 18
+    },
+    {
+      "id": "ebae0dd3-896d-422b-bc8a-54e3ad01979f",
+      "lemma": "viṭṭān",
+      "line": 3,
+      "word": 19
+    },
+    {
+      "id": "4e43f707-a76d-4fe0-b8ec-ff1ec14fe11d",
+      "lemma": "vaṭakarai̯",
+      "line": 3,
+      "word": 20
+    },
+    {
+      "id": "e6143bbf-d86f-4670-96cb-a0fc3ba88ad6",
+      "lemma": "virutarāčapayaŋakaravaḷaṉāṭṭu",
+      "line": 4,
+      "word": 1
+    },
+    {
+      "id": "b4350e98-03aa-40fd-be5e-f95168c09229",
+      "lemma": "maṇṇiṉāṭṭu",
+      "line": 4,
+      "word": 2
+    },
+    {
+      "id": "2d796640-2a22-4587-86e1-7a1d37091440",
+      "lemma": "brahmadečam",
+      "line": 4,
+      "word": 3
+    },
+    {
+      "id": "e86a8b58-39bf-4716-9f0e-7c28e22c1a16",
+      "lemma": "koṭṭur",
+      "line": 4,
+      "word": 4
+    },
+    {
+      "id": "aefac8d1-b61b-4e9a-b894-3d2c22dc412c",
+      "lemma": "mattiyattan",
+      "line": 4,
+      "word": 5
+    },
+    {
+      "id": "1d618456-f7ca-4714-8f20-f49d5be425b2",
+      "lemma": "koṭṭur",
+      "line": 4,
+      "word": 6
+    },
+    {
+      "id": "1cb21d1a-02b2-45fe-9526-2cd7fddc70e8",
+      "lemma": "uṭai̯yān",
+      "line": 4,
+      "word": 7
+    },
+    {
+      "id": "e484ba61-8dd2-4475-8554-bb75920c0c06",
+      "lemma": "utai̯yaň",
+      "line": 4,
+      "word": 8
+    },
+    {
+      "id": "0448f5a6-8947-4bc7-a439-397c4c05751f",
+      "lemma": "čeytāna",
+      "line": 4,
+      "word": 9
+    },
+    {
+      "id": "2c2ce277-caea-45d0-9ca3-64cc0f7a7a83",
+      "lemma": "vigʰna[vi]ṉāyakan",
+      "line": 4,
+      "word": 10
+    },
+    {
+      "id": "e084d923-7858-46d2-a7fb-f1992b9eb9e5",
+      "lemma": "āna",
+      "line": 4,
+      "word": 11
+    },
+    {
+      "id": "4bf7f83d-6d7d-4be3-bfb3-debcf463c933",
+      "lemma": "čempiyan",
+      "line": 4,
+      "word": 12
+    },
+    {
+      "id": "027153b9-6fe4-4fcc-a0e1-ea77b7304d78",
+      "lemma": "pallavarai̯yan",
+      "line": 4,
+      "word": 13,
+      "punctAfter": "‖"
+    },
+    {
+      "id": "13277308-fbe5-449b-9c6c-6c895e13a3d6",
+      "lemma": "௳",
+      "line": 4,
+      "word": 14
+    }
+  ],
+  "createdAt": "2026-09-11T22:10:32.313Z",
+  "collectionId": "d0af06fc-b8b0-464e-8b30-8fbc80e673e3",
+  "inscription": {
+    "volume": "6",
+    "index": "1",
+    "pages": "1",
+    "lat": 10.84923,
+    "lng": 78.9529,
+    "city": "Thiruvaiyaru",
+    "state": "Tamil Nadu",
+    "country": "India"
+  },
+  "script": "taml"
+}

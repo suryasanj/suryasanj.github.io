@@ -1,0 +1,316 @@
+{
+  "languageId": "3c7b55ed-ab2c-47f9-b792-f7cc386e2f56",
+  "name": "Maharashtri Prakrit",
+  "morphemes": [
+    {
+      "forms": [
+        {
+          "id": "78e26cd9-0bf3-4879-91e2-4270973ba85a",
+          "text": "ṇičča"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "meanings": [
+        {
+          "id": "045ce8c3-a2c9-4074-a07a-bcf1cc0f2dd4",
+          "text": "that which is perpetual"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "fc960dbe-39ce-4c99-934c-2a24a9a34d2e"
+    },
+    {
+      "forms": [
+        {
+          "id": "ecae58b4-5521-4c6f-b827-4302b52343c0",
+          "text": "ṁ"
+        }
+      ],
+      "partOfSpeech": "nominal inflection",
+      "meanings": [
+        {
+          "id": "f472a29d-da39-409d-b155-7d6321f430a7",
+          "text": "acc.sgn"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "cd6e255e-4178-4be4-8ae5-639209737f9d"
+    },
+    {
+      "forms": [
+        {
+          "id": "3f571099-e255-4048-afef-c20d488ba156",
+          "text": "kha"
+        }
+      ],
+      "partOfSpeech": "verb",
+      "meanings": [
+        {
+          "id": "88d13279-dfa6-42a8-91fb-9031ba7c68bd",
+          "text": "to eat"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "c712b507-13fa-4329-8265-6d0d027a2bcc"
+    },
+    {
+      "forms": [
+        {
+          "id": "00ead5d6-96ec-4115-addc-e985d94fc036",
+          "text": "ǰǰ"
+        }
+      ],
+      "partOfSpeech": "medial",
+      "meanings": [
+        {
+          "id": "ca830815-5ac3-4f7a-b921-a57cef322237",
+          "text": "pass"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "b6b766cc-864b-4cbc-bda1-7d3378f58ebd"
+    },
+    {
+      "forms": [
+        {
+          "id": "ddd7ed56-8a14-481a-9511-22800f15bf7b",
+          "text": "aṁt"
+        }
+      ],
+      "partOfSpeech": "termination",
+      "meanings": [
+        {
+          "id": "a4910c12-82bb-4d4f-9cd4-bd10eee9e305",
+          "text": "pres.ptcp"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "2d74f2bc-efde-43dd-8e10-2e0517f5ef88"
+    },
+    {
+      "forms": [
+        {
+          "id": "0f84b27d-abfb-4aeb-9b3b-3b15604f359c",
+          "text": "ō"
+        }
+      ],
+      "partOfSpeech": "nominal inflection",
+      "meanings": [
+        {
+          "id": "9af5dcdc-a19d-4c75-8a88-7f8abddf8b82",
+          "text": "nom.sgm"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "c55a9348-6c0a-4a2d-a09b-3556ec95d01b"
+    },
+    {
+      "forms": [
+        {
+          "id": "b03a68f7-8df9-4b57-823b-38d21f287bd4",
+          "text": "ghōra"
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "meanings": [
+        {
+          "id": "973c3f50-e82f-4f2e-bbdf-4eb1c4d6e565",
+          "text": "difficult"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "fa1214bf-1f54-4425-944b-489389c6447d"
+    },
+    {
+      "forms": [
+        {
+          "id": "630e3b82-05a1-4452-a9d9-614e178c1a06",
+          "text": "vēdaṇa"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "meanings": [
+        {
+          "id": "2da1ca9a-819d-4f43-8dd8-c63333e10609",
+          "text": "torment"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "a054de32-a792-4bdb-9049-9e81e6648b90"
+    },
+    {
+      "forms": [
+        {
+          "id": "94f9d55e-8f43-4f87-b870-010d9f81da81",
+          "text": "ṭhṭh"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "meanings": [
+        {
+          "id": "5b589d3d-8383-4290-a5ca-5df860e6fb70",
+          "text": "(with)standing"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "f869c816-a975-433f-a42a-d350d713659e"
+    },
+    {
+      "forms": [
+        {
+          "id": "94d74a0c-2745-411b-a880-cd4be4a7675b",
+          "text": "pi"
+        }
+      ],
+      "partOfSpeech": "adverb",
+      "meanings": [
+        {
+          "id": "3469c4f2-089e-44e8-ac08-1bd128140c20",
+          "text": "also"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "b48de8e5-3b98-4211-83aa-2f4b0ef84b58"
+    },
+    {
+      "forms": [
+        {
+          "id": "c92e6b1e-b6d4-42d8-9a9f-cffe49069cd6",
+          "text": "ǰhāṇ"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "meanings": [
+        {
+          "id": "24705c1b-f9a4-447c-a784-72391f9884ce",
+          "text": "meditation"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "d36b960e-e3a3-4de7-a1af-fc176cb448aa"
+    },
+    {
+      "forms": [
+        {
+          "id": "4e48453c-9254-43f5-a01a-a9491adc415d",
+          "text": "ēṇa"
+        }
+      ],
+      "partOfSpeech": "nominal inflection",
+      "meanings": [
+        {
+          "id": "66f1d046-599b-4cc5-8a8e-13d5e2d857d5",
+          "text": "ins.sgm"
+        },
+        {
+          "id": "b16bf255-8059-429b-9528-2f8491993813",
+          "text": "ins.sgn"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "5cf66223-c982-4a70-b10a-c4c073c8977d"
+    },
+    {
+      "forms": [
+        {
+          "id": "836f5637-b22c-4bae-a450-94ec7cecd3c6",
+          "text": "Avaṁtisukumār"
+        }
+      ],
+      "partOfSpeech": "proper noun",
+      "meanings": [
+        {
+          "id": "3c872ac7-116d-4eab-bd6f-baee8535f605",
+          "text": "the lord Sukumārasvāmi"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "053e0490-1758-471e-8362-a9c078d3f96a"
+    },
+    {
+      "forms": [
+        {
+          "id": "bda960ff-bbae-492e-b23d-bf77a55c7ed4",
+          "text": "pavaṇṇ"
+        }
+      ],
+      "partOfSpeech": "adjective",
+      "meanings": [
+        {
+          "id": "5075090d-f984-416b-898a-b107a9a075d9",
+          "text": "accepted"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "69ed2cbc-12d8-44be-b701-41d767078ce3"
+    },
+    {
+      "forms": [
+        {
+          "id": "9e42b67e-39d8-472f-bf78-1e81e72d8e0b",
+          "text": "ārādhaṇ"
+        }
+      ],
+      "partOfSpeech": "feminine noun",
+      "meanings": [
+        {
+          "id": "191d79c8-69b9-470b-b781-1f5ceaaa9d63",
+          "text": "worship"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "5360df55-b0cc-4b57-8e99-109e94f58dcb"
+    },
+    {
+      "forms": [
+        {
+          "id": "341e036e-463d-40a8-86ce-f2b1554c5e4e",
+          "text": "aṁ"
+        }
+      ],
+      "partOfSpeech": "nominal inflection",
+      "meanings": [
+        {
+          "id": "9d503006-f0fd-46c7-a811-d82f4084bc90",
+          "text": "acc.sgf"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "aa246b83-08d5-4333-a62d-179be2b14eec"
+    },
+    {
+      "forms": [
+        {
+          "id": "2ba1ac0b-ed92-4e14-aa95-cd2111643a1b",
+          "text": "bhallukkiy"
+        }
+      ],
+      "partOfSpeech": "neuter noun",
+      "meanings": [
+        {
+          "id": "cb0c044e-9ec0-4339-b21e-a3282000ffd1",
+          "text": "female jackal"
+        }
+      ],
+      "derivation": [],
+      "notes": "ascertained from Kannada gloss «peṇṇari»",
+      "id": "009ec335-c8f8-4244-9181-9c75651def21"
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "id": "96ae1bf2-3def-46d3-bb75-4ec66e58000f",
+  "name": "9.1",
+  "language": "e0feea27-693a-4b60-858f-b0f80401d111",
+  "words": [
+    {
+      "id": "c501f49b-33a9-4d65-abbf-a91dafd147c8",
+      "lemma": "svasti",
+      "line": 1,
+      "word": 1
+    },
+    {
+      "id": "69205064-8437-4fa6-8572-8de2ac9515f4",
+      "lemma": "šrī",
+      "line": 1,
+      "word": 2
+    },
+    {
+      "id": "0cc8acf4-ae89-4874-990c-aba4fc27b6aa",
+      "lemma": "[‖]",
+      "line": 1,
+      "word": 3
+    },
+    {
+      "id": "62ead112-cc19-4335-85a2-66572ae853a5",
+      "lemma": "malladēvan",
+      "line": 1,
+      "word": 4
+    },
+    {
+      "id": "2e0db5da-c587-44af-9114-7ee4e340ac40",
+      "lemma": "koṭṭa",
+      "line": 1,
+      "word": 5
+    },
+    {
+      "id": "23e8254b-5334-4de7-aff5-a318c0960f34",
+      "lemma": "prammadʰaya",
+      "line": 1,
+      "word": 6
+    },
+    {
+      "id": "1d7e2efb-7e27-498e-b7ea-677235e97bf4",
+      "lemma": "bāṇarasan",
+      "line": 2,
+      "word": 1
+    },
+    {
+      "id": "5ba848c6-84ec-412a-8835-462647f1205a",
+      "lemma": "itta",
+      "line": 2,
+      "word": 2
+    },
+    {
+      "id": "cb6c1a2c-ee80-408c-b912-b278acc59c18",
+      "lemma": "keyu",
+      "line": 2,
+      "word": 3
+    },
+    {
+      "id": "f7f65132-bffb-4826-bebc-369f0e08f5b0",
+      "lemma": "keṟeyu",
+      "line": 2,
+      "word": 4
+    },
+    {
+      "id": "0af9a8a3-38c5-418d-acaf-7242be34897f",
+      "lemma": "nālvattu",
+      "line": 3,
+      "word": 1
+    },
+    {
+      "id": "20243a83-774e-40a9-9405-59d0dac328a5",
+      "lemma": "puṇise",
+      "line": 3,
+      "word": 2
+    },
+    {
+      "id": "ed52f40a-061b-4d80-a51b-d4e5b5d0081d",
+      "lemma": "idakke",
+      "line": 4,
+      "word": 1
+    },
+    {
+      "id": "5c5b8a09-383f-405b-bbf9-bad201d044c9",
+      "lemma": "uttara",
+      "line": 4,
+      "word": 2
+    },
+    {
+      "id": "3b823c56-2bb8-4985-84fc-1baf41f072f0",
+      "lemma": "sākṣi",
+      "line": 4,
+      "word": 3
+    },
+    {
+      "id": "64a740f2-e390-4f16-8241-0527fcdef94f",
+      "lemma": "kaṇḍuga",
+      "line": 4,
+      "word": 4
+    },
+    {
+      "id": "5a5a8862-71f6-4992-b6da-78202a7ab2c9",
+      "lemma": "...",
+      "line": 5,
+      "word": 1
+    },
+    {
+      "id": "930543d7-dfb0-4d56-872e-f54a8c3591e9",
+      "lemma": "yiru",
+      "line": 5,
+      "word": 2
+    },
+    {
+      "id": "4c6c2343-331b-441a-88b9-db3224965841",
+      "lemma": "čirppuḷi",
+      "line": 5,
+      "word": 3
+    },
+    {
+      "id": "8cee24d4-d8b8-40cd-94ef-6a2d91609ac4",
+      "lemma": "...",
+      "line": 6,
+      "word": 1
+    },
+    {
+      "id": "8d0382a4-3039-49d7-aefe-aed1a76ccb8a",
+      "lemma": "sākṣi",
+      "line": 6,
+      "word": 2
+    },
+    {
+      "id": "fc86214b-ac72-4e74-bdd4-cc7af495ed6e",
+      "lemma": "paḍe—don",
+      "line": 6,
+      "word": 3
+    },
+    {
+      "id": "4500831d-e51f-4630-b484-67aab9c61555",
+      "lemma": "...",
+      "line": 7,
+      "word": 1
+    },
+    {
+      "id": "18653c3c-ea2a-4b46-9dd4-f4ade3a36f24",
+      "lemma": "eṟeyan",
+      "line": 7,
+      "word": 2
+    },
+    {
+      "id": "8aa285df-a082-443d-8773-0719ab5e9e8c",
+      "lemma": "idan",
+      "line": 8,
+      "word": 1
+    },
+    {
+      "id": "81090769-5da4-4b8a-8c4d-d3ff4653c230",
+      "lemma": "aṟivo",
+      "line": 8,
+      "word": 2
+    },
+    {
+      "id": "b8963935-1529-4e71-a508-ffa750ace528",
+      "lemma": "...",
+      "line": 8,
+      "word": 3
+    },
+    {
+      "id": "e4d734f8-52a2-4783-bd19-6cd6c134d540",
+      "lemma": "sāsi",
+      "line": 8,
+      "word": 4
+    },
+    {
+      "id": "dfe43506-e39b-41cd-ac1f-145eb4c6d924",
+      "lemma": "...",
+      "line": 8,
+      "word": 5
+    },
+    {
+      "id": "b28fcc32-8eeb-46c6-96a4-6da586939283",
+      "lemma": "aṟida",
+      "line": 9,
+      "word": 1
+    },
+    {
+      "id": "c1f1b875-2c02-43f6-8ab1-cca00ae3ff79",
+      "lemma": "pāppakke",
+      "line": 9,
+      "word": 2
+    },
+    {
+      "id": "9792f1e1-a8dc-443e-b33a-12234e28f648",
+      "lemma": "[...]",
+      "line": 9,
+      "word": 3
+    },
+    {
+      "id": "24ffe83d-6bb8-4847-8844-8f93579583ee",
+      "lemma": "nakku",
+      "line": 9,
+      "word": 4
+    },
+    {
+      "id": "5cc20ef4-01e4-406b-b493-7cc6e2cfcec8",
+      "lemma": "paňčamahāpātakan",
+      "line": 10,
+      "word": 1
+    },
+    {
+      "id": "dfd25a35-1ecf-434d-b617-7e75c750be3d",
+      "lemma": "akku",
+      "line": 10,
+      "word": 2
+    },
+    {
+      "id": "44504f54-bec3-465b-87f8-3f9e46bd9191",
+      "lemma": "kāvon",
+      "line": 11,
+      "word": 1
+    },
+    {
+      "id": "01ae0121-05b3-433e-8e54-8528e74d52f1",
+      "lemma": "sagaduḷiku",
+      "line": 11,
+      "word": 2
+    },
+    {
+      "id": "fc5f7234-1a5e-48a4-83d0-45ce4e7c0007",
+      "lemma": "[‖]",
+      "line": 11,
+      "word": 3
+    }
+  ],
+  "createdAt": "2026-08-28T01:32:54.619Z",
+  "collectionId": "d0af06fc-b8b0-464e-8b30-8fbc80e673e3",
+  "inscription": {
+    "volume": "9",
+    "index": "1",
+    "pages": "3",
+    "location": "On a slab set up in a field north of Chippili, close to Chippili-Vempalle Road, Madanapalle taluk, Chittoor district.",
+    "lat": 13.55073,
+    "lng": 78.47038,
+    "city": "Madanapalle",
+    "state": "Andhra Pradesh",
+    "country": "India"
+  }
+}

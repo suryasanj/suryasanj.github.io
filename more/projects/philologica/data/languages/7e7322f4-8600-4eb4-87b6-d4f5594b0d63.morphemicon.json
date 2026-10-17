@@ -1,0 +1,48 @@
+{
+  "languageId": "7e7322f4-8600-4eb4-87b6-d4f5594b0d63",
+  "name": "Malayalam",
+  "morphemes": [
+    {
+      "id": "6ed0ef99-112d-4fc6-9142-0ea2746867ea",
+      "forms": [
+        {
+          "id": "b2a325f5-846c-4541-85f4-2dff3e5c1555",
+          "text": "ňaṇṭə"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "meanings": [
+        {
+          "id": "a40923a5-b9c9-434c-a745-474aaecc0b8d",
+          "text": "crab"
+        }
+      ],
+      "derivation": [],
+      "notes": ""
+    },
+    {
+      "forms": [
+        {
+          "id": "bae77c3f-3dc4-41ed-86d7-dd7fbc3b3f6d",
+          "text": "naṇṭə"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "meanings": [
+        {
+          "id": "e3cfeb94-f956-4ad1-a5fb-aeaee12f06c1",
+          "text": "crab"
+        }
+      ],
+      "derivation": [
+        {
+          "morphemeId": "f101f276-52bd-4f04-bb1e-e8e98f79d48a",
+          "formId": "40e80ca4-d6bf-43a8-979b-1bd73e20cc18",
+          "text": "naṇṭu"
+        }
+      ],
+      "notes": "",
+      "id": "653d0174-0b24-4a38-b4bb-4d50c8b8d873"
+    }
+  ]
+}

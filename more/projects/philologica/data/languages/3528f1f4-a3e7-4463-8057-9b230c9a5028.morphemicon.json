@@ -1,0 +1,132 @@
+{
+  "languageId": "3528f1f4-a3e7-4463-8057-9b230c9a5028",
+  "name": "Elamite",
+  "morphemes": [
+    {
+      "forms": [
+        {
+          "id": "e2b9cd00-244a-4d43-a913-0ba7af9739a5",
+          "text": "30"
+        }
+      ],
+      "partOfSpeech": "numeral",
+      "meanings": [
+        {
+          "id": "b62d3f86-2c82-40ef-8095-907b080dfb7d",
+          "text": "30"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "461c0e93-4def-4142-85d9-8a8860e38e9e"
+    },
+    {
+      "forms": [
+        {
+          "id": "c5397b33-fd78-4ffd-9c3f-946cdf71617c",
+          "text": "ʙᴀʀ"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "meanings": [
+        {
+          "id": "a78e04b5-9f8e-4f80-9a81-1672ade41fec",
+          "text": "ʙᴀʀ (unit)"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "065259d3-d6b9-44a5-946a-329368e0d1b0"
+    },
+    {
+      "forms": [
+        {
+          "id": "dff32b47-927a-4feb-b3b6-ca9fc3520552",
+          "text": "An-za-an"
+        }
+      ],
+      "partOfSpeech": "proper noun",
+      "meanings": [
+        {
+          "id": "8683012c-a209-4178-b326-ff509998704f",
+          "text": "the city Anshan"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "ce46f6bd-5f4a-4ec4-ba1f-3cefd2bfb041"
+    },
+    {
+      "forms": [
+        {
+          "id": "8d814e10-dd03-47fa-9dfb-4a652aed4f80",
+          "text": "ku-ut"
+        }
+      ],
+      "partOfSpeech": "verb",
+      "meanings": [
+        {
+          "id": "f48b98aa-972d-4749-9378-adde0dfbcffb",
+          "text": "to transport"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "5c405ede-5fc8-48c2-b1c4-84d3b2c90527"
+    },
+    {
+      "forms": [
+        {
+          "id": "ff957238-a86f-4376-8b21-e3b118eab57a",
+          "text": "k"
+        }
+      ],
+      "partOfSpeech": "medial",
+      "meanings": [
+        {
+          "id": "89ca5517-0a09-4704-b131-2a6e06ada758",
+          "text": "pst.pass"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "e395a564-60f7-441a-8b0d-e79062509f76"
+    },
+    {
+      "forms": [
+        {
+          "id": "b10834a2-bde3-49f1-86e7-879321c39a5f",
+          "text": "∅"
+        }
+      ],
+      "partOfSpeech": "termination",
+      "meanings": [
+        {
+          "id": "b5871f8d-fdb5-49dc-87fc-3576affcf5fc",
+          "text": "3sg"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "1d8db15d-0b76-408a-944a-c4a95568239f"
+    },
+    {
+      "forms": [
+        {
+          "id": "7f9958ad-2b85-46e7-878f-02cf1ae7c7bd",
+          "text": "a"
+        }
+      ],
+      "partOfSpeech": "clitic",
+      "meanings": [
+        {
+          "id": "a071d922-c030-4f26-b7f7-78dfeb41ecab",
+          "text": "conn"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "bb777d90-078d-41a7-86b3-d6e8b3046733"
+    }
+  ]
+}

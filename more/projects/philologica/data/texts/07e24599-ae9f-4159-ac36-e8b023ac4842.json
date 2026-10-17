@@ -1,0 +1,98 @@
+{
+  "id": "07e24599-ae9f-4159-ac36-e8b023ac4842",
+  "name": "5.770",
+  "language": "7e7322f4-8600-4eb4-87b6-d4f5594b0d63",
+  "words": [
+    {
+      "id": "2f7c9cd5-a9dd-4778-85fd-55dc807c81be",
+      "lemma": "kollaṁ",
+      "line": 1,
+      "word": 1
+    },
+    {
+      "id": "d0626aaf-56bb-4b63-8351-9558654f2126",
+      "lemma": "1048",
+      "line": 1,
+      "word": 2
+    },
+    {
+      "id": "feb579b0-3fe2-43d1-bbdd-8c558138e8f6",
+      "lemma": "āmata",
+      "line": 1,
+      "word": 3
+    },
+    {
+      "id": "efc28954-50f5-40e4-8d5d-58a5890a7dba",
+      "lemma": "tulāṁ",
+      "line": 1,
+      "word": 4
+    },
+    {
+      "id": "6c3a0082-c230-4601-b71f-85616c6056d2",
+      "lemma": "309",
+      "line": 2,
+      "word": 1
+    },
+    {
+      "id": "b68c637b-ed7f-4229-8fce-9920f0d80539",
+      "lemma": "putukkuḷaṁkare",
+      "line": 2,
+      "word": 2
+    },
+    {
+      "id": "3396b304-a207-4ddb-a37d-5b7c2413d10a",
+      "lemma": "ši—vaṁ",
+      "line": 2,
+      "word": 3
+    },
+    {
+      "id": "aeab458c-db16-4829-bca0-a3eb013bbc3d",
+      "lemma": "vaṛipāṭa",
+      "line": 3,
+      "word": 1
+    },
+    {
+      "id": "c15decdd-18c4-42a3-8d7d-600c6913d896",
+      "lemma": "dīvastaṁbʰaṁ",
+      "line": 3,
+      "word": 2
+    },
+    {
+      "id": "dd88158e-af1d-4461-9bc9-0dcee63c91b2",
+      "lemma": "ṣāratta",
+      "line": 4,
+      "word": 1
+    },
+    {
+      "id": "bad94b95-7d28-47ff-a71d-70689adce868",
+      "lemma": "rāgʰava",
+      "line": 4,
+      "word": 2
+    },
+    {
+      "id": "4fdc3505-6ec9-4780-b1d5-67dd049280e4",
+      "lemma": "piṣāroṭi",
+      "line": 4,
+      "word": 3
+    },
+    {
+      "id": "3be3128c-9263-4a3e-b068-3348f8b52f33",
+      "lemma": "[‖]",
+      "line": 4,
+      "word": 4
+    }
+  ],
+  "createdAt": "2026-09-05T12:13:40.171Z",
+  "collectionId": "d0af06fc-b8b0-464e-8b30-8fbc80e673e3",
+  "inscription": {
+    "volume": "5",
+    "index": "770",
+    "pages": "333",
+    "lat": 10.81934,
+    "lng": 75.95531,
+    "city": "Tirur",
+    "state": "Keralam",
+    "country": "India"
+  },
+  "script": "mlym"
+}

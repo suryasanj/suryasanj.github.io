@@ -1,0 +1,170 @@
+{
+  "id": "2c4bb194-a2de-45cb-86b3-177f2d3dd45d",
+  "name": "9.12",
+  "language": "e0feea27-693a-4b60-858f-b0f80401d111",
+  "words": [
+    {
+      "id": "bffa065d-c5a1-48d3-a88a-63aac5d77c82",
+      "lemma": "svasti",
+      "line": 1,
+      "word": 1
+    },
+    {
+      "id": "00c6f695-84f5-45c1-a569-18ac17f9f0d3",
+      "lemma": "[‖]",
+      "line": 1,
+      "word": 2
+    },
+    {
+      "id": "d520fe33-3ffe-4ec4-ac2a-ee698dbfc174",
+      "lemma": "sakalaǰagatrayābʰivanditasurāsurādʰīšaparamēšvarapratihārīkr̩ta—mahābalikulōdbʰava",
+      "line": 1,
+      "word": 3
+    },
+    {
+      "id": "7968e0ab-8359-48ac-8454-d0a9e44be654",
+      "lemma": "šrīmat",
+      "line": 2,
+      "word": 1
+    },
+    {
+      "id": "dbf4ec43-1395-48d0-9c52-cf1843ada048",
+      "lemma": "[...]",
+      "line": 2,
+      "word": 2
+    },
+    {
+      "id": "7b31ffb0-18eb-4898-a402-8dada7492080",
+      "lemma": "mēšvara[bʰa]ṭṭārar",
+      "line": 2,
+      "word": 3
+    },
+    {
+      "id": "6305f3a1-a234-40d3-bba0-7863f6f8294e",
+      "lemma": "[...]",
+      "line": 2,
+      "word": 4
+    },
+    {
+      "id": "2d84bf74-1443-4e30-b4ab-9e7cab706ce5",
+      "lemma": "ǰyaṁ",
+      "line": 2,
+      "word": 5
+    },
+    {
+      "id": "8d183a2e-d63a-4e22-a27e-ecb5d234ff42",
+      "lemma": "[geye]",
+      "line": 3,
+      "word": 1
+    },
+    {
+      "id": "c0af2c58-b050-49b6-93b0-c325f5f57da7",
+      "lemma": "okkalan",
+      "line": 3,
+      "word": 2
+    },
+    {
+      "id": "5baf42d3-d33b-4f65-a6af-3e0b005662b4",
+      "lemma": "āḷutanaṁ",
+      "line": 3,
+      "word": 3
+    },
+    {
+      "id": "a9130f6e-7fea-4d0e-b5d1-5c9e221c5bed",
+      "lemma": "geye",
+      "line": 3,
+      "word": 4
+    },
+    {
+      "id": "44595195-65be-4702-b749-e3568870af61",
+      "lemma": "āneya",
+      "line": 3,
+      "word": 5
+    },
+    {
+      "id": "915d78fe-de29-483e-8569-3e19ae88dbff",
+      "lemma": "kondu",
+      "line": 3,
+      "word": 6
+    },
+    {
+      "id": "ca76cd82-6e05-4fc8-95be-70e5be88e218",
+      "lemma": "kādi",
+      "line": 3,
+      "word": 7
+    },
+    {
+      "id": "aca38fa2-4c77-4bf4-ace5-4f6d26f3c21e",
+      "lemma": "[...]",
+      "line": 3,
+      "word": 8
+    },
+    {
+      "id": "cd9a55eb-2461-49dc-a8b3-18766cbc7c5d",
+      "lemma": "koṇḍu",
+      "line": 3,
+      "word": 9
+    },
+    {
+      "id": "3fa878f0-1239-4712-84c3-9e67a5a52837",
+      "lemma": "biddan",
+      "line": 3,
+      "word": 10
+    },
+    {
+      "id": "4f6e2f55-2353-4292-a24d-8b7081c7710a",
+      "lemma": "[...]",
+      "line": 3,
+      "word": 11
+    },
+    {
+      "id": "44072010-59bb-4b43-8a34-81d4b9429dc7",
+      "lemma": "bīra",
+      "line": 3,
+      "word": 12
+    },
+    {
+      "id": "45a75c9c-5fee-46bc-a2a2-72eba42ce11d",
+      "lemma": "[...]",
+      "line": 4,
+      "word": 1
+    },
+    {
+      "id": "c036b8d8-f07a-4dc3-b6b6-d95f2784e2e4",
+      "lemma": "biyakk",
+      "line": 4,
+      "word": 2
+    },
+    {
+      "id": "596760c7-f757-4435-8555-e18403c0b650",
+      "lemma": "aṟvaḍiy",
+      "line": 4,
+      "word": 3
+    },
+    {
+      "id": "65e303a8-e921-400f-b6bf-6bf180f31b03",
+      "lemma": "oḷ",
+      "line": 4,
+      "word": 4
+    },
+    {
+      "id": "4cc39616-3000-45e5-8c75-941da19bb0a1",
+      "lemma": "[...]",
+      "line": 4,
+      "word": 5
+    }
+  ],
+  "createdAt": "2026-08-28T01:53:47.543Z",
+  "collectionId": "d0af06fc-b8b0-464e-8b30-8fbc80e673e3",
+  "inscription": {
+    "volume": "9",
+    "index": "12",
+    "pages": "5",
+    "lat": 13.29217,
+    "lng": 78.60977,
+    "location": "On a slab set up in a field at Karshanapalle, Punganur zamindari, Chittoor district.",
+    "city": "Peddapanjani",
+    "state": "Andhra Pradesh",
+    "country": "India"
+  }
+}

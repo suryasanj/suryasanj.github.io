@@ -1,0 +1,176 @@
+{
+  "id": "e61372b6-d5e6-4641-8797-45abbf2277b4",
+  "name": "9.9",
+  "language": "e0feea27-693a-4b60-858f-b0f80401d111",
+  "words": [
+    {
+      "id": "b93eac04-a918-4d0c-b0ea-71b7e5b989a3",
+      "lemma": "da",
+      "line": 1,
+      "word": 1
+    },
+    {
+      "id": "4a7779b2-ad50-413c-99b9-c66d10e9b516",
+      "lemma": "[...]",
+      "line": 1,
+      "word": 2
+    },
+    {
+      "id": "846332f1-eb5c-4609-89a1-f2cb93f696a4",
+      "lemma": "surā",
+      "line": 1,
+      "word": 3
+    },
+    {
+      "id": "00945b3c-4121-4026-b3f0-ca4b343a1e5d",
+      "lemma": "[...]",
+      "line": 1,
+      "word": 4
+    },
+    {
+      "id": "f3153d80-d8a2-4171-a48a-3978421f7755",
+      "lemma": "balibāṇarasa",
+      "line": 2,
+      "word": 1
+    },
+    {
+      "id": "dab8edfb-d24f-4005-a0e0-583a4fc2858e",
+      "lemma": "pritʰu—vīrāǰya[ṁge]y",
+      "line": 2,
+      "word": 2
+    },
+    {
+      "id": "fd5a3352-08af-454c-b98c-119ac5c7ce0b",
+      "lemma": "e",
+      "line": 3,
+      "word": 1
+    },
+    {
+      "id": "56dc9f22-9ac0-4ae1-9c41-236e3391c0c9",
+      "lemma": "ǰayanāgan",
+      "line": 4,
+      "word": 1
+    },
+    {
+      "id": "1709270d-1307-43d5-a1e9-a3be6f4da5f9",
+      "lemma": "ma—karamāsadivasa—d",
+      "line": 4,
+      "word": 2
+    },
+    {
+      "id": "4d45fc5f-d94b-4cb8-b218-e3739183f274",
+      "lemma": "oḷ",
+      "line": 6,
+      "word": 1
+    },
+    {
+      "id": "e83d9cbc-8ae8-4608-a671-440f07df9eaf",
+      "lemma": "koṇḍad",
+      "line": 6,
+      "word": 2
+    },
+    {
+      "id": "5640dc8a-5fd1-47a1-8b1e-a5bac87228ca",
+      "lemma": "oḷ",
+      "line": 6,
+      "word": 3
+    },
+    {
+      "id": "c1003124-a88d-461c-b23e-304fd8937aec",
+      "lemma": "kiččaṁ",
+      "line": 6,
+      "word": 4
+    },
+    {
+      "id": "e8ddf71e-fff2-4115-880b-c3b3f842ff66",
+      "lemma": "puguven",
+      "line": 7,
+      "word": 1
+    },
+    {
+      "id": "69cd27a7-2513-48de-adbb-decf9ce66743",
+      "lemma": "end",
+      "line": 7,
+      "word": 2
+    },
+    {
+      "id": "145b3047-9c51-42c9-b702-9915968e5458",
+      "lemma": "ogu",
+      "line": 7,
+      "word": 3
+    },
+    {
+      "id": "dfd318d9-7cc2-4af4-94c9-a5be1dff689c",
+      "lemma": "goṇḍu",
+      "line": 8,
+      "word": 1
+    },
+    {
+      "id": "698aae36-4bc1-42ab-9377-031a821a44e3",
+      "lemma": "kičču",
+      "line": 8,
+      "word": 2
+    },
+    {
+      "id": "b13cdeec-9a07-49b7-aa02-fc67d90a4863",
+      "lemma": "pokku",
+      "line": 8,
+      "word": 3
+    },
+    {
+      "id": "cf830e46-8071-434a-a976-ae0c482ebe97",
+      "lemma": "suralōkam",
+      "line": 9,
+      "word": 1
+    },
+    {
+      "id": "8a930458-a6a6-435e-90af-c51498cd31a9",
+      "lemma": "ēṟido—n",
+      "line": 9,
+      "word": 2
+    },
+    {
+      "id": "c3ddeff3-5575-4850-8b84-7614f4696f35",
+      "lemma": "avana",
+      "line": 10,
+      "word": 1
+    },
+    {
+      "id": "18d9afa4-2b42-4ccc-a588-fc2d5ba0b5d8",
+      "lemma": "[...]",
+      "line": 10,
+      "word": 2
+    },
+    {
+      "id": "d1166bdb-3623-4de3-9074-af38440723c5",
+      "lemma": "ka—l",
+      "line": 10,
+      "word": 3
+    },
+    {
+      "id": "642b5976-6f33-49c8-8267-d5ddf16c1210",
+      "lemma": "maḍiside",
+      "line": 11,
+      "word": 1
+    },
+    {
+      "id": "2b20572f-3a04-40ab-bfd9-24706e8ff6b7",
+      "lemma": "[‖]",
+      "line": 11,
+      "word": 2
+    }
+  ],
+  "createdAt": "2026-08-28T01:43:27.196Z",
+  "collectionId": "d0af06fc-b8b0-464e-8b30-8fbc80e673e3",
+  "inscription": {
+    "volume": "9",
+    "index": "9",
+    "pages": "4",
+    "lat": 13.39297,
+    "lng": 78.63546,
+    "city": "Chowdepalle",
+    "state": "Andhra Pradesh",
+    "country": "India",
+    "location": "On a pillar set up in front of the Chaudesvari temple at Pudupatla, Punganur zamindari, Chittoor district."
+  }
+}

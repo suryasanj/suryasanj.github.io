@@ -1,0 +1,28 @@
+{
+  "languageId": "a41b0741-d661-4ec2-9e6a-538fd9d66918",
+  "name": "Gondi",
+  "morphemes": [
+    {
+      "forms": [
+        {
+          "id": "65339392-332a-4a77-a1f1-7ac240e3c0cd",
+          "text": "yēṭē"
+        },
+        {
+          "id": "86ecc4ca-ab06-4bc9-8dbb-7f3c664f6830",
+          "text": "ēṭe"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "meanings": [
+        {
+          "id": "d724719b-aeb7-4baf-836a-5b2a91e428d1",
+          "text": "crab"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "03ac2d90-3f1e-4687-b300-b211c699288b"
+    }
+  ]
+}

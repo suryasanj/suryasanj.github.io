@@ -1,0 +1,60 @@
+{
+  "languageId": "fa8465ea-8f67-4c4d-a621-3fbc1e5b249b",
+  "name": "Telugu",
+  "morphemes": [
+    {
+      "forms": [
+        {
+          "id": "dc00bad0-b094-4713-a021-e0e1539bd26f",
+          "text": "eṇḍri"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "meanings": [
+        {
+          "id": "cb83d19e-af7b-42fb-972c-de10eae39be4",
+          "text": "crab"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "eeddccff-210e-4e0f-b053-879118e2f1c4"
+    },
+    {
+      "forms": [
+        {
+          "id": "d966a54b-0bd8-407c-978d-2764e48a6222",
+          "text": "eṇḍrika"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "meanings": [
+        {
+          "id": "c8a504b7-6a1b-47d2-9761-1c1b7636ae68",
+          "text": "crab"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "0f767422-c1ec-4b60-8ef1-60f573b73232"
+    },
+    {
+      "forms": [
+        {
+          "id": "ce3e2e43-d9c3-4ccd-b557-26c843b5b06c",
+          "text": "eṇḍrakāya"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "meanings": [
+        {
+          "id": "e1b64137-0139-4650-a121-b8591c3534fe",
+          "text": "crab"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "37aab5d1-0a6a-4d4b-be21-897861561781"
+    }
+  ]
+}

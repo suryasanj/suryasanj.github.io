@@ -1,0 +1,177 @@
+{
+  "id": "fdb6dd93-af6e-42a1-b8f3-b2e0bd2ad0ee",
+  "name": "9.10",
+  "language": "e0feea27-693a-4b60-858f-b0f80401d111",
+  "words": [
+    {
+      "id": "7883139b-b0c6-417f-9548-ea677fa3202c",
+      "lemma": "svasti",
+      "line": 1,
+      "word": 1
+    },
+    {
+      "id": "b688ab3b-1f6f-4a79-9b2f-803237d8e205",
+      "lemma": "šrī",
+      "line": 1,
+      "word": 2
+    },
+    {
+      "id": "1d80c209-fd1f-4548-85b6-688cb8b149bd",
+      "lemma": "[‖]",
+      "line": 1,
+      "word": 3
+    },
+    {
+      "id": "1ffc5038-ecbf-4a74-8452-6730377ce999",
+      "lemma": "sakalaǰagattrayābʰivaṁditasurā",
+      "line": 1,
+      "word": 4
+    },
+    {
+      "id": "3c9da3bf-9a20-4e93-b11b-d7416d9bbe32",
+      "lemma": "[...]",
+      "line": 1,
+      "word": 5
+    },
+    {
+      "id": "3bf71cbc-775e-48b3-bc9c-464c8e80aa71",
+      "lemma": "dʰīšaparamēšvarapratihārī[kr̩ta]—mahāvalikulōtbʰa",
+      "line": 2,
+      "word": 1
+    },
+    {
+      "id": "e88dfec6-9f8d-4632-9c41-61b3a562f5d1",
+      "lemma": "[...]",
+      "line": 3,
+      "word": 1
+    },
+    {
+      "id": "97b8d1f5-bdee-4708-8510-47466bac08cb",
+      "lemma": "šrī[mā]valipaṇarasar",
+      "line": 4,
+      "word": 1
+    },
+    {
+      "id": "a62af08c-ed61-4619-a1ee-b3fec0552306",
+      "lemma": "[...]",
+      "line": 4,
+      "word": 2
+    },
+    {
+      "id": "8e8cdedb-7924-4b6e-919f-fddfa9df5de6",
+      "lemma": "maga",
+      "line": 5,
+      "word": 1
+    },
+    {
+      "id": "f7ec1e12-f3c7-4ddf-bbdd-aec81708ccd9",
+      "lemma": "ga",
+      "line": 5,
+      "word": 2
+    },
+    {
+      "id": "9b2d4502-2ead-4dbc-97d2-12309995c261",
+      "lemma": "[...]",
+      "line": 5,
+      "word": 3
+    },
+    {
+      "id": "79b2701f-de6d-48ab-8222-fe8579013ee5",
+      "lemma": "muṇḍanu",
+      "line": 6,
+      "word": 1
+    },
+    {
+      "id": "fe15e447-08ea-4f0e-b3c2-967776fc1960",
+      "lemma": "toṟuva",
+      "line": 6,
+      "word": 2
+    },
+    {
+      "id": "a742146d-ffb5-4005-b0e3-1ed30c20bb47",
+      "lemma": "koḷvā",
+      "line": 7,
+      "word": 1
+    },
+    {
+      "id": "01f32b63-92ed-4ec0-8367-515802e637d5",
+      "lemma": "[...]",
+      "line": 7,
+      "word": 2
+    },
+    {
+      "id": "f0527028-f32b-4123-a6b0-fc86172d8d99",
+      "lemma": "lū",
+      "line": 7,
+      "word": 3
+    },
+    {
+      "id": "7d0b74bf-750a-462b-8cc4-7b614d5911ba",
+      "lemma": "[...]",
+      "line": 8,
+      "word": 1
+    },
+    {
+      "id": "9a850d5c-2793-4620-bd04-2532c6df1205",
+      "lemma": "čatta",
+      "line": 8,
+      "word": 2
+    },
+    {
+      "id": "6a5cde13-1702-4223-851c-8e1200468621",
+      "lemma": "ayikuḷa",
+      "line": 9,
+      "word": 1
+    },
+    {
+      "id": "a356471f-593a-455e-aee3-47cc6749283f",
+      "lemma": "goṛāni",
+      "line": 10,
+      "word": 1
+    },
+    {
+      "id": "acffd686-b760-4ff5-b17b-98ece0708bb3",
+      "lemma": "ko—ṭṭadu",
+      "line": 10,
+      "word": 2
+    },
+    {
+      "id": "47d95642-a988-4297-b01e-c75d26de818d",
+      "lemma": "idaṁ",
+      "line": 11,
+      "word": 1
+    },
+    {
+      "id": "eca9ebb9-0714-4fed-af9d-cc547c6ceff3",
+      "lemma": "aṛtavon",
+      "line": 12,
+      "word": 1
+    },
+    {
+      "id": "555ba7c4-694c-4027-808d-3bead38bd8d5",
+      "lemma": "paňčama[hā]pā—takan",
+      "line": 13,
+      "word": 1
+    },
+    {
+      "id": "e11f97ad-312b-4871-9c23-79bc86c2b8db",
+      "lemma": "akku",
+      "line": 14,
+      "word": 1,
+      "punctAfter": "‖"
+    }
+  ],
+  "createdAt": "2026-08-28T01:46:05.060Z",
+  "collectionId": "d0af06fc-b8b0-464e-8b30-8fbc80e673e3",
+  "inscription": {
+    "volume": "9",
+    "index": "10",
+    "pages": "4",
+    "lat": 13.36228,
+    "lng": 78.51581,
+    "city": "Ramasamudram",
+    "state": "Andhra Pradesh",
+    "country": "India",
+    "location": "On a stone set up at Embadi, Punganur zamindari, Chittoor district."
+  }
+}

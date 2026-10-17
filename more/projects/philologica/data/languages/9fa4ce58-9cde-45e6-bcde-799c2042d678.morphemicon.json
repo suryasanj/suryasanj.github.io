@@ -1,0 +1,46 @@
+{
+  "languageId": "9fa4ce58-9cde-45e6-bcde-799c2042d678",
+  "name": "Gadaba",
+  "morphemes": [
+    {
+      "forms": [
+        {
+          "id": "136cc988-d8ee-4119-98f3-d1764e93e887",
+          "text": "irid"
+        },
+        {
+          "id": "d2f3c2d4-e61e-4ba8-8144-3d3c19d00fef",
+          "text": "ird"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "meanings": [
+        {
+          "id": "0b31fc41-378c-4a8d-b3e2-907f67f5d885",
+          "text": "crab"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "8e08f60e-9a14-4622-be91-1f908eeaf506"
+    },
+    {
+      "forms": [
+        {
+          "id": "8c1fb9a2-8ff0-4db5-908c-4644e67cb5b8",
+          "text": "enḍerke"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "meanings": [
+        {
+          "id": "2068db3e-4050-4d1a-94f7-0cf7d38f8b51",
+          "text": "crab"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "e052290b-d5f1-4da8-9707-b93cbd71ce7d"
+    }
+  ]
+}

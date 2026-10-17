@@ -1,0 +1,2239 @@
+{
+  "id": "5273cb4b-1a34-4301-84a8-ffc41587f210",
+  "name": "1.1 (1)",
+  "language": "e0feea27-693a-4b60-858f-b0f80401d111",
+  "words": [
+    {
+      "id": "5f47c2ad-1f58-4fa1-95d5-dab17260b402",
+      "lemma": "Plate 1",
+      "heading": {
+        "level": 1
+      }
+    },
+    {
+      "id": "052d3f2a-47e0-4887-bb51-af3c560b0228",
+      "lemma": "Side 2 (Verso)",
+      "heading": {
+        "level": 2
+      }
+    },
+    {
+      "id": "fbf6b25c-b215-4117-af87-38e0b9e97a66",
+      "lemma": "svasti",
+      "line": 1,
+      "word": 1
+    },
+    {
+      "id": "02ea65fe-e46f-47fb-af38-d891c918df11",
+      "lemma": "ǰitāmbʰāgavatāgatagʰanagaganābʰēna",
+      "line": 1,
+      "word": 2
+    },
+    {
+      "id": "64289805-07fd-49b4-81d7-c54a6c6f4006",
+      "lemma": "padmānābʰēna",
+      "line": 1,
+      "word": 3
+    },
+    {
+      "id": "720890a2-dd23-46dc-bc9a-7a4bfd90b843",
+      "lemma": "šrīmadǰāhnāvīya",
+      "line": 1,
+      "word": 4
+    },
+    {
+      "id": "d2842897-204f-4405-9e77-c1d251e2853c",
+      "lemma": "(ku)—lāmalāvyōmāva",
+      "line": 1,
+      "word": 5
+    },
+    {
+      "id": "b075f004-6178-4a89-b0a2-15d1bcfd8297",
+      "lemma": "bʰasana",
+      "line": 2,
+      "word": 1
+    },
+    {
+      "id": "b95b6f9b-bc50-469d-8190-fcb625641968",
+      "lemma": "bʰāškaraḥ",
+      "line": 2,
+      "word": 2
+    },
+    {
+      "id": "53454b58-612a-44f5-98a1-5b95351a8204",
+      "lemma": "svakʰaḍgayka",
+      "line": 2,
+      "word": 3
+    },
+    {
+      "id": "bd57bb72-26a4-4fc4-a0d9-b1ba7005c5e2",
+      "lemma": "prahara",
+      "line": 2,
+      "word": 4
+    },
+    {
+      "id": "906550c4-cd96-4300-9b98-3d871bae7fc4",
+      "lemma": "kʰaṇḍita",
+      "line": 2,
+      "word": 5
+    },
+    {
+      "id": "fc40c0fc-145b-418b-8690-9af9a0da4c04",
+      "lemma": "mahāsilāstambʰa",
+      "line": 2,
+      "word": 6
+    },
+    {
+      "id": "fa222d14-9477-44b5-940a-1b613e099c9c",
+      "lemma": "labdʰa",
+      "line": 2,
+      "word": 7
+    },
+    {
+      "id": "d7e13fe2-5de1-46e6-a803-2aaab2d5f88c",
+      "lemma": "bala",
+      "line": 2,
+      "word": 8
+    },
+    {
+      "id": "b6541151-de04-4df2-94b0-aef655016a9c",
+      "lemma": "parākramō",
+      "line": 3,
+      "word": 1
+    },
+    {
+      "id": "47cd366c-26cb-4e8c-9a76-c9bd09e493e0",
+      "lemma": "dāraṇōrigaṇa",
+      "line": 3,
+      "word": 2
+    },
+    {
+      "id": "cb96eb48-8e61-45f8-9780-7fc681301a0c",
+      "lemma": "vidāraṇōpalabdʰa",
+      "line": 3,
+      "word": 3
+    },
+    {
+      "id": "037594db-f094-42cf-ae1a-b2de92a342a9",
+      "lemma": "braṇa",
+      "line": 3,
+      "word": 4
+    },
+    {
+      "id": "3bf72f05-f2cc-4785-9b25-3bc4a64a75a0",
+      "lemma": "vibʰūṣaṇa",
+      "line": 3,
+      "word": 5
+    },
+    {
+      "id": "d1b4f2cd-94ca-4774-9730-1f6da09fbe66",
+      "lemma": "vibʰūṣita",
+      "line": 3,
+      "word": 6
+    },
+    {
+      "id": "62d25f1f-9c25-4308-8966-3f489e644a5c",
+      "lemma": "kaṇvāyana",
+      "line": 3,
+      "word": 7
+    },
+    {
+      "id": "db086fc1-69ce-49f4-8600-964c40d81bb6",
+      "lemma": "sagōtrasya",
+      "line": 4,
+      "word": 1
+    },
+    {
+      "id": "3ccb2978-976c-4617-8085-dc12f63e26c4",
+      "lemma": "šrīmānkoŋgaṇi",
+      "line": 4,
+      "word": 2
+    },
+    {
+      "id": "a26b9d98-3289-43ab-8158-ebb530eb500d",
+      "lemma": "mahādʰirāǰa",
+      "line": 4,
+      "word": 3,
+      "punctAfter": "‖"
+    },
+    {
+      "id": "1f766b13-3bbf-444b-82bd-27c87bf66e6a",
+      "lemma": "tatputra",
+      "line": 4,
+      "word": 4
+    },
+    {
+      "id": "8509ceae-ae60-435b-b138-bfc42f688d64",
+      "lemma": "pituranvāgata",
+      "line": 4,
+      "word": 5
+    },
+    {
+      "id": "d2987288-67e9-4849-b0d9-80cd71b8f764",
+      "lemma": "guṇayuktō",
+      "line": 4,
+      "word": 6
+    },
+    {
+      "id": "93da0905-2ed9-43c1-86ed-cd96f6802ea6",
+      "lemma": "vi—dyā",
+      "line": 4,
+      "word": 7
+    },
+    {
+      "id": "85315fac-d8c9-4711-bc72-81c4b4a41317",
+      "lemma": "vineya",
+      "line": 5,
+      "word": 1
+    },
+    {
+      "id": "8831fb8e-fb08-4d29-9763-a92ea657ea71",
+      "lemma": "vihita",
+      "line": 5,
+      "word": 2
+    },
+    {
+      "id": "eea35c68-c70d-42eb-b686-d997f071d210",
+      "lemma": "vr̩ttaḥ",
+      "line": 5,
+      "word": 3
+    },
+    {
+      "id": "a7f730b0-8786-4c5e-875f-84bbc2bf0070",
+      "lemma": "samyākpraǰā",
+      "line": 5,
+      "word": 4
+    },
+    {
+      "id": "b3eddd4d-b0d8-427b-9dbd-e1768b194740",
+      "lemma": "paḷanā",
+      "line": 5,
+      "word": 5
+    },
+    {
+      "id": "af7086d4-3483-4f04-8849-7c92a306300b",
+      "lemma": "mātrādʰigata",
+      "line": 5,
+      "word": 6
+    },
+    {
+      "id": "57b344dc-3d50-4af2-b2fd-63602afec0d9",
+      "lemma": "rāǰyātprayōǰana",
+      "line": 5,
+      "word": 7
+    },
+    {
+      "id": "ab17af79-2bf9-40e9-88b3-dd7972f3018a",
+      "lemma": "vidvatka—vi",
+      "line": 5,
+      "word": 8
+    },
+    {
+      "id": "b1e2246e-cfe1-4dad-b146-cb0816056c1f",
+      "lemma": "kāňčana",
+      "line": 6,
+      "word": 1
+    },
+    {
+      "id": "adcd7bc3-3a0f-4df5-b894-37a74bb8b64d",
+      "lemma": "nikāṣōpalabʰūtō",
+      "line": 6,
+      "word": 2
+    },
+    {
+      "id": "d7f70ac0-2441-43d5-bebb-b7df05330f09",
+      "lemma": "nītisāstrasya",
+      "line": 6,
+      "word": 3
+    },
+    {
+      "id": "fbafee18-8165-4b5f-8cae-1e112aa2c9be",
+      "lemma": "vaktri",
+      "line": 6,
+      "word": 4
+    },
+    {
+      "id": "fa50595a-c1a9-4925-aa4f-aaad4719915b",
+      "lemma": "payōktri",
+      "line": 6,
+      "word": 5
+    },
+    {
+      "id": "215d05b6-4030-4429-ad05-acf604c3371a",
+      "lemma": "kusalasya",
+      "line": 6,
+      "word": 6
+    },
+    {
+      "id": "fe4729f4-b8a0-4505-b2e8-98da98d55ba1",
+      "lemma": "dattakasūtra",
+      "line": 6,
+      "word": 7
+    },
+    {
+      "id": "6fa8961b-231d-47cd-b45d-01271eb986c1",
+      "lemma": "vr̩ttiṟpraṇētāṁ",
+      "line": 7,
+      "word": 1
+    },
+    {
+      "id": "22b57b7b-db83-4578-a917-85bc46ed9f77",
+      "lemma": "šrīmānmādʰava",
+      "line": 7,
+      "word": 2
+    },
+    {
+      "id": "b65c630d-0bc7-4f89-a160-067454cfc595",
+      "lemma": "mahādʰirāǰa",
+      "line": 7,
+      "word": 3,
+      "punctAfter": "‖"
+    },
+    {
+      "id": "e7f11123-7209-4268-ae4c-9ead859ed7ee",
+      "lemma": "tatputra",
+      "line": 7,
+      "word": 4
+    },
+    {
+      "id": "f4b55bb8-7229-4690-a8c6-ac94adf7281e",
+      "lemma": "pitr̩pai̯tamahā",
+      "line": 7,
+      "word": 5
+    },
+    {
+      "id": "82ac34a6-27ce-41b7-b330-adfd85072971",
+      "lemma": "guṇayuktōvanēka",
+      "line": 7,
+      "word": 6
+    },
+    {
+      "id": "d8e50c78-44b5-4a4b-b809-3bed3baab1ab",
+      "lemma": "čāturddānta",
+      "line": 8,
+      "word": 1
+    },
+    {
+      "id": "749a9f5b-44d7-43ce-ba78-d14743564af8",
+      "lemma": "yuddʰavāpti",
+      "line": 8,
+      "word": 2
+    },
+    {
+      "id": "1c120e87-e159-4ea4-ad6b-911c9fadceea",
+      "lemma": "čaturudadʰi",
+      "line": 8,
+      "word": 3
+    },
+    {
+      "id": "439fdf2f-0d12-4e1e-bb04-d2298b21b8d8",
+      "lemma": "salila",
+      "line": 8,
+      "word": 4
+    },
+    {
+      "id": "86e8b87d-778e-4686-8521-1370f9b98a46",
+      "lemma": "svadita",
+      "line": 8,
+      "word": 5
+    },
+    {
+      "id": "c46a9485-79f9-45cc-83e2-4764ce1048d0",
+      "lemma": "yasa",
+      "line": 8,
+      "word": 6
+    },
+    {
+      "id": "93b4e995-9c39-4bd2-9d5d-a5743d7dbd94",
+      "lemma": "šrīmadharivarmma",
+      "line": 8,
+      "word": 7
+    },
+    {
+      "id": "cd8bfa98-e77d-4515-acb9-0129d5ea1bae",
+      "lemma": "mahādʰirāǰa",
+      "line": 8,
+      "word": 9,
+      "punctAfter": "‖"
+    },
+    {
+      "id": "ef73162c-5d4d-4c6a-9975-1fbc900925a5",
+      "lemma": "ta—tputra",
+      "line": 8,
+      "word": 10,
+      "punctAfter": "‖"
+    },
+    {
+      "id": "9b3b501d-0946-4353-90c8-ab591a58424b",
+      "lemma": "dviǰa",
+      "line": 9,
+      "word": 1
+    },
+    {
+      "id": "89ede254-e1d0-47ee-85a0-5b23de807cea",
+      "lemma": "guru",
+      "line": 9,
+      "word": 2
+    },
+    {
+      "id": "7627cce4-ac8d-47f2-a618-1f9983efabb8",
+      "lemma": "dēvatāṟpuǰana",
+      "line": 9,
+      "word": 3
+    },
+    {
+      "id": "526b1f7c-4ce1-43e2-b6cb-4b5ba0f6c96f",
+      "lemma": "parō",
+      "line": 9,
+      "word": 4
+    },
+    {
+      "id": "1881dd78-a76f-43b7-8be1-7e5374b0a528",
+      "lemma": "nārayaṇa",
+      "line": 9,
+      "word": 5
+    },
+    {
+      "id": "9806a154-7c33-4cdf-a53b-4876cd2ba0ca",
+      "lemma": "čaraṇanūddʰata",
+      "line": 9,
+      "word": 6
+    },
+    {
+      "id": "73b5613f-e1f9-4988-adb6-74b31cbbcba1",
+      "lemma": "šrīmadviṣṇugōpa",
+      "line": 9,
+      "word": 7
+    },
+    {
+      "id": "d834853e-8352-4677-aae9-8aa14644f028",
+      "lemma": "ma—hādhirāǰa",
+      "line": 9,
+      "word": 8
+    },
+    {
+      "id": "e82b8ab3-1302-4bcf-ad06-52719138fccc",
+      "lemma": "Plate 2",
+      "heading": {
+        "level": 1
+      }
+    },
+    {
+      "id": "2ac262a9-a507-472a-8e88-9e1db2cb08f6",
+      "lemma": "Side 1 (Recto)",
+      "heading": {
+        "level": 2
+      },
+      "punctAfter": "‖"
+    },
+    {
+      "id": "c0b4d248-2546-4156-9763-54ff9924181a",
+      "lemma": "tasya",
+      "line": 10,
+      "word": 2
+    },
+    {
+      "id": "e4dfb0f5-e85c-4eea-a54f-62f907858392",
+      "lemma": "putra",
+      "line": 10,
+      "word": 3,
+      "punctAfter": "‖"
+    },
+    {
+      "id": "c2b48065-2d02-426b-9a6e-6bce070dd589",
+      "lemma": "tr̩yambʰaka",
+      "line": 10,
+      "word": 4
+    },
+    {
+      "id": "e3db75b0-58f9-4195-940f-130856582e6b",
+      "lemma": "čaraṇābʰōruha",
+      "line": 10,
+      "word": 5
+    },
+    {
+      "id": "b2639ae9-305b-4c2e-8a72-dce02c12ae9b",
+      "lemma": "rāǰāṟpavittr̩kr̩tōttamāŋga",
+      "line": 10,
+      "word": 6
+    },
+    {
+      "id": "abbbbc14-1838-47b0-8513-aee19e958a31",
+      "lemma": "svabʰuǰa",
+      "line": 10,
+      "word": 7
+    },
+    {
+      "id": "92ce6dc1-f277-4868-80ea-6d4c543310b7",
+      "lemma": "baḷa",
+      "line": 11,
+      "word": 1
+    },
+    {
+      "id": "ad6ac79a-70e8-4056-a409-3e87b47eeba4",
+      "lemma": "parākrama",
+      "line": 11,
+      "word": 2
+    },
+    {
+      "id": "84ef8126-87c2-4c3a-a700-d9efbc9acb7a",
+      "lemma": "kr̩ya",
+      "line": 11,
+      "word": 3
+    },
+    {
+      "id": "55445b09-8fc4-4d7f-bcf5-7cba8075dabb",
+      "lemma": "kr̩ta",
+      "line": 11,
+      "word": 4
+    },
+    {
+      "id": "23b04e0b-3654-486e-b56e-fda5ec8036fb",
+      "lemma": "rāǰya",
+      "line": 11,
+      "word": 5
+    },
+    {
+      "id": "7c77a881-3f54-4cb9-99a4-f93ba8577d3f",
+      "lemma": "kaliyuga",
+      "line": 11,
+      "word": 6
+    },
+    {
+      "id": "5a268143-da46-4334-8f29-d17444738baa",
+      "lemma": "baḷa",
+      "line": 11,
+      "word": 7
+    },
+    {
+      "id": "e56ce1c2-f95f-416a-b479-f9ce0caddf62",
+      "lemma": "paṁkāvasanna",
+      "line": 11,
+      "word": 8
+    },
+    {
+      "id": "d24d4db9-6254-4a00-b95e-36dc7c7d4477",
+      "lemma": "dʰr̩ṣōddʰaraṇa",
+      "line": 11,
+      "word": 9
+    },
+    {
+      "id": "c0ad0996-90bb-4232-9f4f-4499cc3d8d94",
+      "lemma": "nitya",
+      "line": 11,
+      "word": 10
+    },
+    {
+      "id": "cd44dca2-0c83-4fe3-8d73-908fc02c20db",
+      "lemma": "sannaddʰa",
+      "line": 11,
+      "word": 11
+    },
+    {
+      "id": "0b3713b6-87b1-4b11-b435-72ef609c56aa",
+      "lemma": "šrīmānmādʰa",
+      "line": 11,
+      "word": 12
+    },
+    {
+      "id": "edcda0d1-fbb6-439b-90b9-7439af1dd3ad",
+      "lemma": "dʰa",
+      "line": 12,
+      "word": 1
+    },
+    {
+      "id": "9d2e80b8-9f34-4a16-ac44-95d639994a67",
+      "lemma": "mahādʰirāǰa",
+      "line": 12,
+      "word": 2,
+      "punctAfter": "‖"
+    },
+    {
+      "id": "434e08b9-41fa-4ddf-a050-e68efe2488ab",
+      "lemma": "tasya",
+      "line": 12,
+      "word": 3
+    },
+    {
+      "id": "460d414d-90e7-4db7-94cf-40f6ebb711e1",
+      "lemma": "putra",
+      "line": 12,
+      "word": 4,
+      "punctAfter": "‖"
+    },
+    {
+      "id": "2a605fa4-6406-496e-a5cd-8ea3d7bf2530",
+      "lemma": "šrīmadkadaṁba",
+      "line": 12,
+      "word": 5
+    },
+    {
+      "id": "95d272b8-a54f-43a4-b98d-700c70c0a1a9",
+      "lemma": "kula",
+      "line": 12,
+      "word": 6
+    },
+    {
+      "id": "110eadff-69e1-4b66-b4cf-4bc9e4552aa0",
+      "lemma": "gagana",
+      "line": 12,
+      "word": 7
+    },
+    {
+      "id": "d38b41cf-87bb-4067-8a20-d20e31e0bf23",
+      "lemma": "gabʰastimālina",
+      "line": 12,
+      "word": 8
+    },
+    {
+      "id": "0fb8677e-f476-46b9-b8fa-f661db7b7073",
+      "lemma": "kriṣṇadʰarmma",
+      "line": 12,
+      "word": 9
+    },
+    {
+      "id": "a90ce590-d284-4d61-84bd-1bec8738cfc9",
+      "lemma": "ma—hādʰirāǰasya",
+      "line": 12,
+      "word": 10
+    },
+    {
+      "id": "afbf3649-131f-496f-8fa7-a922c0d27718",
+      "lemma": "pr̩yābʰāginēyō",
+      "line": 13,
+      "word": 1
+    },
+    {
+      "id": "1a3685a0-9ed6-449e-9d3f-d74b1a6ef62d",
+      "lemma": "vidyāvineyatisaya",
+      "line": 13,
+      "word": 2
+    },
+    {
+      "id": "b1524bdf-5845-41f9-8aee-12b2b7dc6216",
+      "lemma": "paripūritāntaratna",
+      "line": 13,
+      "word": 3
+    },
+    {
+      "id": "0fc7c526-cff1-4c03-9444-9c3148b5eb03",
+      "lemma": "niravagraha",
+      "line": 13,
+      "word": 4
+    },
+    {
+      "id": "19039828-6ce5-4286-8648-81343c3a0e8d",
+      "lemma": "pratʰāna",
+      "line": 13,
+      "word": 5
+    },
+    {
+      "id": "d5b3028f-6cd2-43ae-8965-543dbe24cd1e",
+      "lemma": "sau̯—ryya",
+      "line": 13,
+      "word": 6
+    },
+    {
+      "id": "16ab2a17-d267-4111-a3a4-facd8fb45f06",
+      "lemma": "vidvasupratʰama",
+      "line": 14,
+      "word": 1
+    },
+    {
+      "id": "0c468cb3-3812-4942-9704-c5461f008c71",
+      "lemma": "gaṇṇya",
+      "line": 14,
+      "word": 2
+    },
+    {
+      "id": "9dbc21cc-22b6-4987-83cb-c6b4fa0e5117",
+      "lemma": "šrīmānkoŋgaṇi",
+      "line": 14,
+      "word": 3
+    },
+    {
+      "id": "e4b691fe-8485-41ba-a221-40526167426c",
+      "lemma": "mahādʰirāǰa",
+      "line": 14,
+      "word": 4
+    },
+    {
+      "id": "43799d97-305c-48c9-ab1d-577678f7bc3b",
+      "lemma": "avinīta",
+      "line": 14,
+      "word": 5
+    },
+    {
+      "id": "a5611ff0-3aee-4ee5-8b2a-347d42edffda",
+      "lemma": "nāmadʰēya",
+      "line": 14,
+      "word": 6
+    },
+    {
+      "id": "77a2153b-237f-4013-b146-67746878c3f6",
+      "lemma": "dattasya",
+      "line": 14,
+      "word": 7
+    },
+    {
+      "id": "2e4c514f-0e9e-4eb9-b539-91a9ae521f90",
+      "lemma": "dēsigagaṇaṁ",
+      "line": 15,
+      "word": 1
+    },
+    {
+      "id": "f3417db4-bb09-41cf-9ee3-5b273995b75a",
+      "lemma": "koṇḍakundānvaya",
+      "line": 15,
+      "word": 2
+    },
+    {
+      "id": "e315ff88-d57b-40db-a501-35ed17391e4f",
+      "lemma": "guṇačandra",
+      "line": 15,
+      "word": 3
+    },
+    {
+      "id": "24729148-ac89-43a5-af2e-f2a47dfa09f6",
+      "lemma": "bʰaṭāra",
+      "line": 15,
+      "word": 4
+    },
+    {
+      "id": "d2419a94-ceee-4638-a9f7-95d59a30dca3",
+      "lemma": "siṣyasya",
+      "line": 15,
+      "word": 5
+    },
+    {
+      "id": "52fb695d-0ad8-44c5-9387-a61b529fad83",
+      "lemma": "čandaṇandi",
+      "line": 15,
+      "word": 6
+    },
+    {
+      "id": "abc42c99-299b-4454-90f2-89543b8249e1",
+      "lemma": "bʰaṭārargge",
+      "line": 15,
+      "word": 7
+    },
+    {
+      "id": "ce9dddc6-6c02-47f6-8e84-a10bffbe1406",
+      "lemma": "aṣṭā",
+      "line": 15,
+      "word": 8
+    },
+    {
+      "id": "89778546-3607-41af-abc4-7fc5a476cad9",
+      "lemma": "a—sīti",
+      "line": 15,
+      "word": 9
+    },
+    {
+      "id": "7bf293f0-b358-42f3-8a3e-a2ced33588f2",
+      "lemma": "uttarasya",
+      "line": 16,
+      "word": 1
+    },
+    {
+      "id": "2f8b5e9a-adbf-4a04-9c0c-c5f13b7aafa1",
+      "lemma": "trayōsatasya",
+      "line": 16,
+      "word": 2
+    },
+    {
+      "id": "41137212-49d5-4f41-85ff-0662ec59ab24",
+      "lemma": "saṁvatsarasya",
+      "line": 16,
+      "word": 3
+    },
+    {
+      "id": "0e62f2df-87e4-41b4-a50c-7f8ca1dc92a4",
+      "lemma": "māgʰa",
+      "line": 16,
+      "word": 4
+    },
+    {
+      "id": "37c330d0-71f2-4fc6-9e79-2eefa826a98e",
+      "lemma": "māsaṁ",
+      "line": 16,
+      "word": 5
+    },
+    {
+      "id": "823d369c-4e3e-41df-a8ce-57fedcd26b4c",
+      "lemma": "šōmavāraṁ",
+      "line": 16,
+      "word": 6
+    },
+    {
+      "id": "87d353eb-c654-44e8-9264-817e8aa15b50",
+      "lemma": "svati",
+      "line": 16,
+      "word": 7
+    },
+    {
+      "id": "5ea43468-bbb7-430e-b45f-fbb551ae756f",
+      "lemma": "nakṣatra",
+      "line": 16,
+      "word": 8
+    },
+    {
+      "id": "7ab1f4cc-4826-4ae0-a3a6-1e773863911b",
+      "lemma": "šuddʰa",
+      "line": 16,
+      "word": 9
+    },
+    {
+      "id": "a063d7b6-049e-4d51-93f8-d2ca80cbf36e",
+      "lemma": "paňčami",
+      "line": 16,
+      "word": 10
+    },
+    {
+      "id": "90e9f5fc-b77e-489c-9574-d0323b94216f",
+      "lemma": "akāḷa",
+      "line": 16,
+      "word": 11
+    },
+    {
+      "id": "1c979f79-54bf-4520-89ce-0869e824fe39",
+      "lemma": "varṣa",
+      "line": 17,
+      "word": 1
+    },
+    {
+      "id": "69c5ad57-a965-46d1-8ace-efe3bb61e0fe",
+      "lemma": "pr̩tʰuvīvallabʰa",
+      "line": 17,
+      "word": 2
+    },
+    {
+      "id": "b9e0a4e2-a46b-4ed2-a7ea-ac2bdca18613",
+      "lemma": "mantri",
+      "line": 17,
+      "word": 3
+    },
+    {
+      "id": "720faa04-e30a-49b8-af25-525f3b406e70",
+      "lemma": "taḷavana",
+      "line": 17,
+      "word": 4
+    },
+    {
+      "id": "44a3f8de-83e3-428a-bf52-3c252465ffa4",
+      "lemma": "nagara",
+      "line": 17,
+      "word": 5
+    },
+    {
+      "id": "f680bfcf-c30e-44c1-9e8e-4c0526ea8ebf",
+      "lemma": "šrīviǰaya",
+      "line": 17,
+      "word": 6
+    },
+    {
+      "id": "763591dd-64f8-4d6b-a3c9-2c5a98e85090",
+      "lemma": "ǰinālayakke",
+      "line": 17,
+      "word": 7
+    },
+    {
+      "id": "5f0e5c25-e3ca-4901-a1cb-b1736d841391",
+      "lemma": "pūnāḍu",
+      "line": 17,
+      "word": 8
+    },
+    {
+      "id": "3c1b8607-98a5-435f-8285-c228216283e8",
+      "lemma": "čʰāsahasra",
+      "line": 17,
+      "word": 9
+    },
+    {
+      "id": "9d61910b-aaf0-4590-8770-f1fbc0fcabe9",
+      "lemma": "eḍenāḍu",
+      "line": 17,
+      "word": 10
+    },
+    {
+      "id": "ec112d37-1d01-4dbf-8c65-9d59db75d972",
+      "lemma": "sa—ptari",
+      "line": 17,
+      "word": 11
+    },
+    {
+      "id": "54c1098f-05aa-4cae-aa82-0ad4e902eb7c",
+      "lemma": "madʰye",
+      "line": 18,
+      "word": 1
+    },
+    {
+      "id": "6c7b0a5b-c368-4931-b4e0-0591534fbc7c",
+      "lemma": "badaṇeguppe",
+      "line": 18,
+      "word": 2
+    },
+    {
+      "id": "2c95263e-edb5-4d7d-9fc4-86476766e356",
+      "lemma": "nāma",
+      "line": 18,
+      "word": 3
+    },
+    {
+      "id": "bd8d5e1b-5b2b-401a-a849-53ef38f3ddc9",
+      "lemma": "avinīta",
+      "line": 18,
+      "word": 4
+    },
+    {
+      "id": "b5aa940d-070d-4cff-817f-9cd5ee6f7c58",
+      "lemma": "mahādʰirāǰēna",
+      "line": 18,
+      "word": 5
+    },
+    {
+      "id": "e762c0f5-99af-4ba6-a5cd-19ef50d99074",
+      "lemma": "dattēna",
+      "line": 18,
+      "word": 6
+    },
+    {
+      "id": "0801734f-75a8-4e20-b3b7-8b8e34c9d563",
+      "lemma": "paḍiyēṛaṟoḷaṁ",
+      "line": 18,
+      "word": 7
+    },
+    {
+      "id": "cb1f283f-9256-4dc6-aede-83a729cef548",
+      "lemma": "ūrū—roḷ",
+      "line": 18,
+      "word": 8
+    },
+    {
+      "id": "51ae5c2d-a1c8-405b-8785-509e6ae86db0",
+      "lemma": "Side 2 (Verso)",
+      "heading": {
+        "level": 2
+      }
+    },
+    {
+      "id": "6d5097cd-7b93-4ca4-ac0c-7521959cde45",
+      "lemma": "pannirkkaṇḍugaŋgeydu",
+      "line": 19,
+      "word": 2
+    },
+    {
+      "id": "1f5e485e-c4f0-48b7-8042-92459fda0fe9",
+      "lemma": "ambalimaṇṇ",
+      "line": 19,
+      "word": 3
+    },
+    {
+      "id": "3f9ad1b5-4b9f-4111-9a22-f4f1f2b30c8a",
+      "lemma": "uṁ",
+      "line": 19,
+      "word": 4
+    },
+    {
+      "id": "55a6dc3e-3efe-4166-962a-c3450855f44c",
+      "lemma": "taḷavanapurad",
+      "line": 19,
+      "word": 5
+    },
+    {
+      "id": "d522ea57-bc83-42c1-8059-b9c14b45e693",
+      "lemma": "oḷ",
+      "line": 19,
+      "word": 6
+    },
+    {
+      "id": "59a455d7-9a1e-45ac-9cf6-cde6bda5bee4",
+      "lemma": "taḷavittiya",
+      "line": 19,
+      "word": 7
+    },
+    {
+      "id": "7253f3ba-41ec-4fb5-942f-57f0b5586916",
+      "lemma": "maṇpogarigeṛeyoḷ",
+      "line": 19,
+      "word": 8
+    },
+    {
+      "id": "aebac978-a0f6-41ae-904b-2c35edea118b",
+      "lemma": "pa—nnirkkaṇḍugaṁ",
+      "line": 19,
+      "word": 9
+    },
+    {
+      "id": "0f2f0afc-c2cf-4d93-9c4f-efc201cc5787",
+      "lemma": "pirikeṟeyoḷaṁ",
+      "line": 20,
+      "word": 1
+    },
+    {
+      "id": "3a1ed1a6-4481-40bc-bd91-44b0285a391c",
+      "lemma": "rāǰamānaṁ",
+      "line": 20,
+      "word": 2
+    },
+    {
+      "id": "7e9a1c52-3873-4e67-b2c5-8833f311d713",
+      "lemma": "anumōdana",
+      "line": 20,
+      "word": 3
+    },
+    {
+      "id": "a241f9ce-70b7-44e4-bad4-4f0a9d9d95e8",
+      "lemma": "pannirkkaṇḍugaṁ",
+      "line": 20,
+      "word": 4
+    },
+    {
+      "id": "db9443bd-57ee-4a53-a8e6-05f7655b99c1",
+      "lemma": "manōharaṁ",
+      "line": 20,
+      "word": 5
+    },
+    {
+      "id": "82751e28-56f8-4549-bd02-9b0825424b53",
+      "lemma": "dattaṁ",
+      "line": 20,
+      "word": 6
+    },
+    {
+      "id": "242097e6-950c-4446-8f64-c6bfedd71dcc",
+      "lemma": "badaṇeguppe",
+      "line": 20,
+      "word": 7
+    },
+    {
+      "id": "c929afcc-6837-46e7-ac59-6a15f5bdd048",
+      "lemma": "grāmasya",
+      "line": 21,
+      "word": 1
+    },
+    {
+      "id": "57d0a73d-8420-4fee-a4fe-01d09e66e821",
+      "lemma": "sīmāntaraṁ",
+      "line": 21,
+      "word": 2
+    },
+    {
+      "id": "82fb5a97-8e48-409f-aa81-89b8d3569350",
+      "lemma": "pūrbbasyaṁ",
+      "line": 21,
+      "word": 3
+    },
+    {
+      "id": "e70e38ba-5c32-442d-9404-6267a83045b1",
+      "lemma": "disi",
+      "line": 21,
+      "word": 4
+    },
+    {
+      "id": "d2ed23a6-68c3-42aa-8004-7dd06618b3be",
+      "lemma": "keṁǰige",
+      "line": 21,
+      "word": 5
+    },
+    {
+      "id": "50035497-eb19-4072-85d5-9937bba8b5ff",
+      "lemma": "moṟaḍi",
+      "line": 21,
+      "word": 6
+    },
+    {
+      "id": "a7ebf192-38fe-451e-b14a-5354e162b679",
+      "lemma": "e",
+      "line": 21,
+      "word": 7
+    },
+    {
+      "id": "fdea95aa-838c-402e-9673-5feca7b97473",
+      "lemma": "gaǰaseley",
+      "line": 21,
+      "word": 8
+    },
+    {
+      "id": "a106c339-1dac-49df-b183-5e76131668e7",
+      "lemma": "e",
+      "line": 21,
+      "word": 9
+    },
+    {
+      "id": "8073b43b-576e-46ee-ba5e-7b96937437c3",
+      "lemma": "karivaḷḷiya",
+      "line": 21,
+      "word": 10
+    },
+    {
+      "id": "291e0ec0-6005-4813-a058-c50c10945956",
+      "lemma": "koṭṭagara",
+      "line": 21,
+      "word": 11
+    },
+    {
+      "id": "39bb4090-c250-45eb-8dbe-c1cef53fe311",
+      "lemma": "ba—daṇeguppeya",
+      "line": 21,
+      "word": 12
+    },
+    {
+      "id": "487708f8-396e-43cb-898c-d661e3d9dd86",
+      "lemma": "trisandʰiya",
+      "line": 22,
+      "word": 1
+    },
+    {
+      "id": "80760114-6bf7-44f7-b6d7-ebff4d2346c7",
+      "lemma": "sattikoṟaḍu",
+      "line": 22,
+      "word": 2
+    },
+    {
+      "id": "923b39ce-0864-4437-942a-7f158fbae2d9",
+      "lemma": "agnēyadi",
+      "line": 22,
+      "word": 3
+    },
+    {
+      "id": "f53aa516-b452-4d03-bbad-8bab9a49025a",
+      "lemma": "nantebandu",
+      "line": 22,
+      "word": 4
+    },
+    {
+      "id": "69b51321-6b37-452e-bacf-eb78c0bf9620",
+      "lemma": "kāgaṇi",
+      "line": 22,
+      "word": 5
+    },
+    {
+      "id": "9f95083d-ed9c-4b2d-8673-969144aff0e1",
+      "lemma": "taṭākaṁ",
+      "line": 22,
+      "word": 6
+    },
+    {
+      "id": "57980ed4-8656-4d1e-ae27-eccd2e2fc857",
+      "lemma": "puna",
+      "line": 22,
+      "word": 7
+    },
+    {
+      "id": "028684ae-8e82-4643-baf5-adca92d19eb7",
+      "lemma": "dakṣiṇasya",
+      "line": 22,
+      "word": 8
+    },
+    {
+      "id": "5ccfd4af-4bbc-4b56-87c5-6e7a83580b56",
+      "lemma": "disi",
+      "line": 23,
+      "word": 1
+    },
+    {
+      "id": "e76379af-ffc0-4681-936e-b8d171fc4bbe",
+      "lemma": "bahušnuhiye",
+      "line": 23,
+      "word": 2
+    },
+    {
+      "id": "2049dd99-c8b0-4d51-9455-62504645f254",
+      "lemma": "balkaṇi",
+      "line": 23,
+      "word": 3
+    },
+    {
+      "id": "d80bf77f-a0ed-4aa8-8af6-5214a0397b8c",
+      "lemma": "vr̩kṣam",
+      "line": 23,
+      "word": 4
+    },
+    {
+      "id": "3dece206-e756-40cc-9d5d-2d06dc83b8b4",
+      "lemma": "e",
+      "line": 23,
+      "word": 5
+    },
+    {
+      "id": "701dd773-2c7a-454e-9182-b0f4ecf203c0",
+      "lemma": "puna",
+      "line": 23,
+      "word": 6
+    },
+    {
+      "id": "53c9e5c0-a762-4e54-832c-514068cd7e67",
+      "lemma": "paščima",
+      "line": 23,
+      "word": 7
+    },
+    {
+      "id": "e65a1691-430f-4bb2-a593-f425893db963",
+      "lemma": "mukhade",
+      "line": 23,
+      "word": 8
+    },
+    {
+      "id": "8eea41b7-e90d-4f15-a3b3-e38c7816bbe4",
+      "lemma": "sanda",
+      "line": 23,
+      "word": 9
+    },
+    {
+      "id": "8d6f47aa-9a5f-478a-aff7-ebeb42402a06",
+      "lemma": "bahumūlika",
+      "line": 23,
+      "word": 10
+    },
+    {
+      "id": "4a332e35-162b-471d-b3a9-d9b3184e55c8",
+      "lemma": "pantiye",
+      "line": 23,
+      "word": 11
+    },
+    {
+      "id": "31cf8411-98f6-45dd-b654-454ded8ece48",
+      "lemma": "puna",
+      "line": 23,
+      "word": 12
+    },
+    {
+      "id": "1b43bb3c-1a6d-4ee9-bb48-142a7a36a5ff",
+      "lemma": "ba—daṇeguppeya",
+      "line": 23,
+      "word": 13
+    },
+    {
+      "id": "4619c696-1386-4bd9-a251-3b3c8ef5e22d",
+      "lemma": "koṭṭagara",
+      "line": 24,
+      "word": 1
+    },
+    {
+      "id": "a1c35b32-5b68-4075-a284-ddf9358ec166",
+      "lemma": "muṛtagiya",
+      "line": 24,
+      "word": 2
+    },
+    {
+      "id": "f62460f9-c1b9-4f0e-abe5-20fe0fb024db",
+      "lemma": "tr̩sandʰiya",
+      "line": 24,
+      "word": 3
+    },
+    {
+      "id": "f1add29b-afc6-4ce9-82ba-67f0c1004f17",
+      "lemma": "koṛe",
+      "line": 24,
+      "word": 4
+    },
+    {
+      "id": "89538706-7b8f-4eb1-a5fd-f4ccbed16bf2",
+      "lemma": "vaṇḍigāle",
+      "line": 24,
+      "word": 5
+    },
+    {
+      "id": "27031503-43af-4fe7-8280-98b73c1e2d7e",
+      "lemma": "puna",
+      "line": 24,
+      "word": 6
+    },
+    {
+      "id": "0a8c31ee-bdf6-4000-8f71-6d1a309ef362",
+      "lemma": "nai̯ratyade",
+      "line": 24,
+      "word": 7
+    },
+    {
+      "id": "5e5a6677-8311-4761-90f8-6cebcb078ec7",
+      "lemma": "sandu",
+      "line": 24,
+      "word": 8
+    },
+    {
+      "id": "0c95ce9b-e651-4d7d-9dbc-f85da0b50032",
+      "lemma": "katʰaka",
+      "line": 24,
+      "word": 9
+    },
+    {
+      "id": "34f08c50-af8e-45ac-8f59-91080c92bd65",
+      "lemma": "vr̩kṣa—m",
+      "line": 24,
+      "word": 10
+    },
+    {
+      "id": "10747cee-d5b5-40f0-84ff-e8777b8bb90a",
+      "lemma": "e",
+      "line": 25,
+      "word": 1
+    },
+    {
+      "id": "d778a8ff-ae9b-4fc0-ac89-7c2307144b2f",
+      "lemma": "puna",
+      "line": 25,
+      "word": 2
+    },
+    {
+      "id": "cc174060-9dc3-4ab9-ad73-870a3cceaacd",
+      "lemma": "paščimasyāṁ",
+      "line": 25,
+      "word": 3
+    },
+    {
+      "id": "cdc83579-89d0-4f43-a0b5-ca8ae99c2790",
+      "lemma": "disi",
+      "line": 25,
+      "word": 4
+    },
+    {
+      "id": "b9bb8f8d-b899-43de-9c15-96eb2151ddb0",
+      "lemma": "peṛduṛdil",
+      "line": 25,
+      "word": 5
+    },
+    {
+      "id": "0ea0995e-6e1a-4ec2-9da9-455f83f7edd1",
+      "lemma": "vr̩kṣam",
+      "line": 25,
+      "word": 6
+    },
+    {
+      "id": "291141d3-48c5-40bc-b0c9-e9bd20701685",
+      "lemma": "e",
+      "line": 25,
+      "word": 7
+    },
+    {
+      "id": "b30f2bf0-82ab-44a1-8d08-c87d066d45c5",
+      "lemma": "sānteretiya",
+      "line": 25,
+      "word": 8
+    },
+    {
+      "id": "b2019d51-198a-43ed-8bc9-9f40ec215159",
+      "lemma": "vaṭāmr̩kṣam",
+      "line": 25,
+      "word": 9
+    },
+    {
+      "id": "ae2e34d0-3124-4f73-bf8e-34bdc6a7ee54",
+      "lemma": "e",
+      "line": 25,
+      "word": 10
+    },
+    {
+      "id": "70437cc5-0daa-4116-8d6c-deca03fe55fa",
+      "lemma": "puna",
+      "line": 25,
+      "word": 11
+    },
+    {
+      "id": "d48f68d5-63f7-45e6-9633-b9c45dbe80c6",
+      "lemma": "torevaḷḷam",
+      "line": 25,
+      "word": 12
+    },
+    {
+      "id": "ce3bb9df-a5b7-4b53-952a-abf9acdc221c",
+      "lemma": "e",
+      "line": 25,
+      "word": 13
+    },
+    {
+      "id": "29512e79-e932-4ac6-baa9-3fd418837d64",
+      "lemma": "uttarāmukha—de",
+      "line": 25,
+      "word": 14
+    },
+    {
+      "id": "ca25e7a5-e191-40f0-b4a6-9719e8f0a461",
+      "lemma": "sanda",
+      "line": 26,
+      "word": 1
+    },
+    {
+      "id": "c4150ca0-889d-46e7-b53d-368f15c72acc",
+      "lemma": "bahumūlika",
+      "line": 26,
+      "word": 2
+    },
+    {
+      "id": "a9c46ba6-36d8-480a-9f39-bc07e3907ee2",
+      "lemma": "pantiy",
+      "line": 26,
+      "word": 3
+    },
+    {
+      "id": "1c9d18ce-543f-44f9-9ff6-b1642900a349",
+      "lemma": "e",
+      "line": 26,
+      "word": 4
+    },
+    {
+      "id": "1190099a-fb04-4f8f-be79-3a46e4d02868",
+      "lemma": "ǰambupaḍiya",
+      "line": 26,
+      "word": 5
+    },
+    {
+      "id": "34b18dda-037a-4fcc-96b8-2e045eacb357",
+      "lemma": "taṭākam",
+      "line": 26,
+      "word": 6
+    },
+    {
+      "id": "98f58831-62c7-4ede-a800-9730a9ff2bff",
+      "lemma": "e",
+      "line": 26,
+      "word": 7
+    },
+    {
+      "id": "b6be1865-b346-45b7-b9c9-387e8058dc6a",
+      "lemma": "puna",
+      "line": 26,
+      "word": 8
+    },
+    {
+      "id": "c6eb2f6f-c7a7-4a88-b9ec-dc2d9a3b351a",
+      "lemma": "vāyavyade",
+      "line": 26,
+      "word": 9
+    },
+    {
+      "id": "288bab8c-e985-4caa-b23b-ce8417c1c029",
+      "lemma": "gaṛečiṁča",
+      "line": 26,
+      "word": 10
+    },
+    {
+      "id": "83b4680f-181d-45e2-9f23-ccfc95c669c3",
+      "lemma": "vr̩kṣam",
+      "line": 26,
+      "word": 11
+    },
+    {
+      "id": "7d7574d8-bed1-4e43-a127-ed8e40294b24",
+      "lemma": "e",
+      "line": 26,
+      "word": 12
+    },
+    {
+      "id": "da1080d6-d8e8-409b-8895-569507bdf40b",
+      "lemma": "puna",
+      "line": 26,
+      "word": 13
+    },
+    {
+      "id": "d9e40f91-2d4d-4406-a2dd-4f6de8f9007b",
+      "lemma": "badaṇe—guppeya",
+      "line": 26,
+      "word": 14
+    },
+    {
+      "id": "d0ef1210-8868-42f8-89ea-b55dcbfa861a",
+      "lemma": "muṛtagiya",
+      "line": 27,
+      "word": 1
+    },
+    {
+      "id": "82b57a78-17f1-4f3f-93cb-faafc0457036",
+      "lemma": "koḷeyanūra",
+      "line": 27,
+      "word": 2
+    },
+    {
+      "id": "8d649526-b40a-443c-b2c9-824db42c3241",
+      "lemma": "dʰāsanūra",
+      "line": 27,
+      "word": 3
+    },
+    {
+      "id": "0385f9a4-c67b-4814-8438-45edaa5ceb7c",
+      "lemma": "tr̩sandʰiya",
+      "line": 27,
+      "word": 4
+    },
+    {
+      "id": "33135724-97d0-493f-8afa-6c1b33019255",
+      "lemma": "nerggila",
+      "line": 27,
+      "word": 5
+    },
+    {
+      "id": "3f8d11a1-b671-4e0d-ae92-419d8b0f4c98",
+      "lemma": "guṁbe",
+      "line": 27,
+      "word": 6
+    },
+    {
+      "id": "c9116c13-442f-47f3-aa58-38dda834970e",
+      "lemma": "niḍuveḷuŋge",
+      "line": 27,
+      "word": 7
+    },
+    {
+      "id": "73b32216-7870-4e31-8b03-bb4321640d22",
+      "lemma": "puna",
+      "line": 27,
+      "word": 8
+    },
+    {
+      "id": "13172c1d-f6c6-4f14-abce-e45111278d45",
+      "lemma": "gaǰasele—ya",
+      "line": 27,
+      "word": 9
+    },
+    {
+      "id": "3ba7ca30-c1e2-46f6-b3de-8dc888264d0c",
+      "lemma": "grāma",
+      "line": 28,
+      "word": 1
+    },
+    {
+      "id": "b4f46e66-4758-4b20-96f8-e1d979533059",
+      "lemma": "uttara",
+      "line": 28,
+      "word": 2
+    },
+    {
+      "id": "b4cfcbf9-fdec-4edf-9d31-28ae667fdb1f",
+      "lemma": "disi",
+      "line": 28,
+      "word": 3
+    },
+    {
+      "id": "d5f2aa48-490b-4a99-82cf-aef69565a011",
+      "lemma": "kāyga",
+      "line": 28,
+      "word": 4
+    },
+    {
+      "id": "cd447197-1c02-49e2-834b-1d4d3b5cd605",
+      "lemma": "moṟaḍi",
+      "line": 28,
+      "word": 5
+    },
+    {
+      "id": "460b7321-0be2-4c40-b419-080b4da4bda5",
+      "lemma": "e",
+      "line": 28,
+      "word": 6
+    },
+    {
+      "id": "e2b553df-0dd9-47d7-8ee4-c0019f40e472",
+      "lemma": "iṛidu",
+      "line": 28,
+      "word": 7
+    },
+    {
+      "id": "4813d0c0-592d-4442-8d4f-81ee6de69544",
+      "lemma": "keṁbareye",
+      "line": 28,
+      "word": 8
+    },
+    {
+      "id": "b46b7aae-cc48-4ebf-a5d7-f59a0cf8c81b",
+      "lemma": "puna",
+      "line": 28,
+      "word": 9
+    },
+    {
+      "id": "4ad29790-4b68-479b-9cc6-f9f7883a5e4c",
+      "lemma": "pūrbbamukhade",
+      "line": 28,
+      "word": 10
+    },
+    {
+      "id": "792e3c08-075a-4e91-ab8c-053300db5cb2",
+      "lemma": "sanda",
+      "line": 28,
+      "word": 11
+    },
+    {
+      "id": "9c7c14f6-89f0-4810-b34f-7d3e5d07862c",
+      "lemma": "bahumūlika",
+      "line": 28,
+      "word": 12
+    },
+    {
+      "id": "f04f65d7-8c4d-45e3-a9ec-4159e9b59f56",
+      "lemma": "pa—ntiye",
+      "line": 28,
+      "word": 13
+    },
+    {
+      "id": "136d9fa9-1c4a-4c24-a0f1-119decd881a1",
+      "lemma": "Plate 3",
+      "heading": {
+        "level": 1
+      }
+    },
+    {
+      "id": "beff10d5-0a05-4752-b90e-c354c05a3e88",
+      "lemma": "Side 1 (Recto)",
+      "heading": {
+        "level": 2
+      }
+    },
+    {
+      "id": "ec677985-81e6-442b-9e01-e5763017b31a",
+      "lemma": "puna",
+      "line": 1,
+      "word": 2
+    },
+    {
+      "id": "f47d46a6-6a5e-4b9e-b549-3213bdfdf001",
+      "lemma": "kaḍapaṛtigāla",
+      "line": 1,
+      "word": 3
+    },
+    {
+      "id": "2c05ba8e-1760-45a6-92e0-2467009cd449",
+      "lemma": "vaṭavr̩kṣam",
+      "line": 1,
+      "word": 4
+    },
+    {
+      "id": "17a663ae-7d19-4884-a454-fc187284669c",
+      "lemma": "e",
+      "line": 1,
+      "word": 5
+    },
+    {
+      "id": "2c317a00-cd1d-411e-afa9-65f984593e42",
+      "lemma": "puna",
+      "line": 1,
+      "word": 6
+    },
+    {
+      "id": "1d7f23e3-cd7e-40ca-bee2-8290633d1a04",
+      "lemma": "isānade",
+      "line": 1,
+      "word": 7
+    },
+    {
+      "id": "686443a3-9509-460b-be7f-4c6eb95dfe8e",
+      "lemma": "badaṇeguppeya",
+      "line": 1,
+      "word": 8
+    },
+    {
+      "id": "e0e3a41c-f345-43b5-a1e6-c6d14535ff0f",
+      "lemma": "dāsanūra",
+      "line": 1,
+      "word": 9
+    },
+    {
+      "id": "0e9308d6-751d-40d1-89dd-2cdcfeaf2b3f",
+      "lemma": "poṛmada",
+      "line": 1,
+      "word": 10
+    },
+    {
+      "id": "914ad686-cd13-4534-b84b-1a815d3da58a",
+      "lemma": "trisandʰiya",
+      "line": 1,
+      "word": 11
+    },
+    {
+      "id": "6d0b7eca-813e-4ebd-86cc-0b91ea204f2e",
+      "lemma": "taṭākam",
+      "line": 2,
+      "word": 1
+    },
+    {
+      "id": "a9568314-a2e3-4ce6-85f6-988367c81f77",
+      "lemma": "e",
+      "line": 2,
+      "word": 2
+    },
+    {
+      "id": "84adaef5-8eef-4163-bea5-330732fb59b6",
+      "lemma": "koḍi",
+      "line": 2,
+      "word": 3
+    },
+    {
+      "id": "ed98cf36-975a-4f4a-96c3-8b9f0f5b11b0",
+      "lemma": "gaṭṭi",
+      "line": 2,
+      "word": 4
+    },
+    {
+      "id": "2599ffd6-4890-46c6-9d75-561d665d9c07",
+      "lemma": "čiňčavr̩kṣam",
+      "line": 2,
+      "word": 5
+    },
+    {
+      "id": "391d65a2-936f-4eaa-a7ee-aaf3f98bf14a",
+      "lemma": "e",
+      "line": 2,
+      "word": 6
+    },
+    {
+      "id": "a603b817-9dbc-4eff-8b52-e26854f85363",
+      "lemma": "keṁtaṟambina",
+      "line": 2,
+      "word": 7
+    },
+    {
+      "id": "cec55ea4-e1ef-4560-ae3e-ed5efb0cd5d2",
+      "lemma": "diṇeiṁ",
+      "line": 2,
+      "word": 8
+    },
+    {
+      "id": "ab9e0343-0881-4be3-923d-a153933c03fc",
+      "lemma": "pūrbbade",
+      "line": 2,
+      "word": 9
+    },
+    {
+      "id": "8c44a506-fb91-4b23-9b50-f5eec4a0a990",
+      "lemma": "kūḍittu",
+      "line": 2,
+      "word": 10
+    },
+    {
+      "id": "2b87a609-21d0-42be-a809-ec31e1f9561a",
+      "lemma": "sīmāntaraṁ",
+      "line": 2,
+      "word": 11,
+      "punctAfter": "‖"
+    },
+    {
+      "id": "dc8c6797-aef6-4df5-91fa-97f8c7e4a039",
+      "lemma": "tasya",
+      "line": 2,
+      "word": 12
+    },
+    {
+      "id": "8129c969-96db-44c3-9ce3-623b1df1a826",
+      "lemma": "sākṣiṇa",
+      "line": 2,
+      "word": 13
+    },
+    {
+      "id": "0e1f28be-e315-4b53-8ec0-a066e09fee7b",
+      "lemma": "gaŋgarāǰakula",
+      "line": 3,
+      "word": 1
+    },
+    {
+      "id": "b8c2e11f-e917-49e8-94d0-ef8e7aa35a15",
+      "lemma": "sakalāsthayika",
+      "line": 3,
+      "word": 2
+    },
+    {
+      "id": "842d3943-fdca-43c6-85d5-39607bd18872",
+      "lemma": "puruṣa",
+      "line": 3,
+      "word": 3
+    },
+    {
+      "id": "0250aa88-8ee1-45ac-a987-bf64ab794e98",
+      "lemma": "perbbakkavāṇa",
+      "line": 3,
+      "word": 4
+    },
+    {
+      "id": "abdad7fd-17a5-4c7e-b030-cf883eec29d1",
+      "lemma": "maṟugareya",
+      "line": 3,
+      "word": 5
+    },
+    {
+      "id": "e8b5c834-bd74-4b55-8584-8e998ce83970",
+      "lemma": "sēndrika",
+      "line": 3,
+      "word": 6
+    },
+    {
+      "id": "0403abb3-faa5-4124-813f-dc192e402350",
+      "lemma": "gaṁǰenāḍa",
+      "line": 3,
+      "word": 7
+    },
+    {
+      "id": "c2099f95-6a3b-49c8-817b-19da9e69ae9b",
+      "lemma": "nirggunda",
+      "line": 3,
+      "word": 8
+    },
+    {
+      "id": "0afea8b0-c56e-42f5-9309-886ed2514900",
+      "lemma": "maṇiyu",
+      "line": 3,
+      "word": 9
+    },
+    {
+      "id": "fc4606b7-286e-466d-bc96-7e958acff810",
+      "lemma": "gureya",
+      "line": 4,
+      "word": 1
+    },
+    {
+      "id": "cd39af0c-c02a-4806-979c-27222cb9ce9c",
+      "lemma": "nandyāla",
+      "line": 4,
+      "word": 2
+    },
+    {
+      "id": "8c4b2f3b-e94e-4b94-887d-17b5c5ed7072",
+      "lemma": "sīṁbālādapabʰr̩tyayāṁ",
+      "line": 4,
+      "word": 3,
+      "punctAfter": "‖"
+    },
+    {
+      "id": "3e6cff79-d0db-48af-b9d5-e147ad775060",
+      "lemma": "dēsa",
+      "line": 4,
+      "word": 4
+    },
+    {
+      "id": "c98380cf-0bd8-462b-8f31-347f58ef264e",
+      "lemma": "sākṣi",
+      "line": 4,
+      "word": 5
+    },
+    {
+      "id": "c9a420b2-5253-42cd-b154-19ea77a5e339",
+      "lemma": "tagaḍūra",
+      "line": 4,
+      "word": 6
+    },
+    {
+      "id": "af5639d1-666b-45aa-a07a-95fbc8821797",
+      "lemma": "kuṛugōvaru",
+      "line": 4,
+      "word": 7
+    },
+    {
+      "id": "6e20c91a-30e1-4c70-8270-2177f7e4d6c0",
+      "lemma": "gaṇiganūra",
+      "line": 4,
+      "word": 8
+    },
+    {
+      "id": "f64c390d-43cc-48e8-9ab9-eeff9aafa71d",
+      "lemma": "tagaḍaru",
+      "line": 4,
+      "word": 9
+    },
+    {
+      "id": "cdf3a6cf-32d0-4e75-91fd-6d897eb263b5",
+      "lemma": "algō—ḍa",
+      "line": 4,
+      "word": 10
+    },
+    {
+      "id": "189b71d0-8325-420e-89d0-224d798c3790",
+      "lemma": "tēnandakar",
+      "line": 5,
+      "word": 1
+    },
+    {
+      "id": "65e77b5a-cc99-4826-946a-e64b3826e21f",
+      "lemma": "uṁ",
+      "line": 5,
+      "word": 2
+    },
+    {
+      "id": "03302dbf-6ca5-4bf9-be31-7c775918e693",
+      "lemma": "ummatūra",
+      "line": 5,
+      "word": 3
+    },
+    {
+      "id": "0fd2af9c-c27e-4c6d-a7af-938b5a02b519",
+      "lemma": "beḷḷurar",
+      "line": 5,
+      "word": 4
+    },
+    {
+      "id": "81f80bdd-369a-4389-a928-1a252eec87ea",
+      "lemma": "uṁ",
+      "line": 5,
+      "word": 5
+    },
+    {
+      "id": "505c5b78-878b-4e74-b1c4-9a6cdb0aaa5c",
+      "lemma": "aḷageyar",
+      "line": 5,
+      "word": 6
+    },
+    {
+      "id": "994b5184-9447-4c3f-bfff-43026aa39192",
+      "lemma": "uṁ",
+      "line": 5,
+      "word": 7
+    },
+    {
+      "id": "caf4d677-d57c-49a2-8dda-48943920ac12",
+      "lemma": "badaṇiguppeya",
+      "line": 5,
+      "word": 8
+    },
+    {
+      "id": "17ff9056-1df1-4432-aeac-910e1a5e7862",
+      "lemma": "ǰʰaṁsanda",
+      "line": 5,
+      "word": 9
+    },
+    {
+      "id": "c9475405-e23e-4e32-88c5-80afe8b82e89",
+      "lemma": "beḷḷuraru",
+      "line": 5,
+      "word": 10
+    },
+    {
+      "id": "4bc5c7fa-cc50-43ce-b398-bad602aada04",
+      "lemma": "perggiviyar",
+      "line": 5,
+      "word": 11
+    },
+    {
+      "id": "4db95bb8-5806-42f4-839b-adac76322241",
+      "lemma": "uṁ",
+      "line": 5,
+      "word": 12,
+      "punctAfter": "‖"
+    },
+    {
+      "id": "db2fe943-8c4e-41d6-8d8a-77b125338811",
+      "lemma": "svadatta",
+      "line": 6,
+      "word": 1
+    },
+    {
+      "id": "c0a560ae-c7e6-4850-b61e-3fdc516d0bff",
+      "lemma": "paradattāṁ",
+      "line": 6,
+      "word": 2
+    },
+    {
+      "id": "0cc1d181-77cd-4619-a5ad-23188c96d3e6",
+      "lemma": "gvā",
+      "line": 6,
+      "word": 3
+    },
+    {
+      "id": "558c02c4-9ee9-46b4-8ba3-2dfa6bc03895",
+      "lemma": "yō",
+      "line": 6,
+      "word": 4
+    },
+    {
+      "id": "e73b6e4f-19e8-4dad-abac-e06391903920",
+      "lemma": "harētʰa",
+      "line": 6,
+      "word": 5
+    },
+    {
+      "id": "07988d6e-8c2d-4fdb-9161-91fb2babcb3f",
+      "lemma": "vasundʰarī",
+      "line": 6,
+      "word": 6
+    },
+    {
+      "id": "c9eaadf0-ca09-4b7a-8cf5-3f08d3b5887f",
+      "lemma": "ṣaṣṭiṁ",
+      "line": 6,
+      "word": 7
+    },
+    {
+      "id": "47bf4a2e-063e-4f35-88b7-bc337c937f5f",
+      "lemma": "varṣa",
+      "line": 6,
+      "word": 8
+    },
+    {
+      "id": "8eca6f36-2165-497a-b247-cf68c44080af",
+      "lemma": "sahasrāṇi",
+      "line": 6,
+      "word": 9
+    },
+    {
+      "id": "c01d8313-e53c-4c41-b004-2fe64af5f21e",
+      "lemma": "viṣṭāyāṁ",
+      "line": 6,
+      "word": 10
+    },
+    {
+      "id": "d05cd60f-a3c9-411e-8cec-ea1e7b427adb",
+      "lemma": "ǰāyatē",
+      "line": 6,
+      "word": 11
+    },
+    {
+      "id": "2fbb2221-981d-49dd-a715-31c7f4dd5637",
+      "lemma": "kr̩mi",
+      "line": 6,
+      "word": 12,
+      "punctAfter": "‖"
+    },
+    {
+      "id": "e2621a7e-a3f0-4619-aee9-04adbdfbbb36",
+      "lemma": "va—subʰi",
+      "line": 6,
+      "word": 13
+    },
+    {
+      "id": "51bb1fd4-eb40-46dd-804d-4f547287336d",
+      "lemma": "vasudʰā",
+      "line": 7,
+      "word": 1
+    },
+    {
+      "id": "7ae364eb-ce0d-47f0-9067-20658c9e9dc8",
+      "lemma": "bʰuktaṁ",
+      "line": 7,
+      "word": 2
+    },
+    {
+      "id": "81002720-6ad6-411b-9540-59ef684a493f",
+      "lemma": "rāǰabʰis",
+      "line": 7,
+      "word": 3
+    },
+    {
+      "id": "c5883991-6790-41c2-a773-b31532408a9b",
+      "lemma": "sakarāǰabʰi",
+      "line": 7,
+      "word": 4
+    },
+    {
+      "id": "b34f1c9a-c46f-4c06-8403-3e03cf198127",
+      "lemma": "yasya",
+      "line": 7,
+      "word": 5
+    },
+    {
+      "id": "d39d7ba1-3322-441b-a5cf-9d2876d9acf0",
+      "lemma": "yasya",
+      "line": 7,
+      "word": 6
+    },
+    {
+      "id": "c1058437-481d-4632-aa90-8cdbd011c59c",
+      "lemma": "yadā",
+      "line": 7,
+      "word": 7
+    },
+    {
+      "id": "1bfbd598-3474-4c33-94c0-200493e4080f",
+      "lemma": "bʰūmi",
+      "line": 7,
+      "word": 8
+    },
+    {
+      "id": "82d5f2bb-6d37-495b-8db5-7adbab6d1aa8",
+      "lemma": "tasya",
+      "line": 7,
+      "word": 9
+    },
+    {
+      "id": "5df291d8-5b27-4db2-9245-94a4b6018b67",
+      "lemma": "tasya",
+      "line": 7,
+      "word": 10
+    },
+    {
+      "id": "6cccce2a-4daf-428b-9b90-1dfab49b966f",
+      "lemma": "tadā",
+      "line": 7,
+      "word": 11
+    },
+    {
+      "id": "7bc947bc-d2f1-486d-a44e-74bec2271e54",
+      "lemma": "paḷaṁ",
+      "line": 7,
+      "word": 12,
+      "punctAfter": "‖"
+    },
+    {
+      "id": "b32f1057-4195-4443-baf1-c2a910df756f",
+      "lemma": "dēva—svantu",
+      "line": 7,
+      "word": 13
+    },
+    {
+      "id": "38f95b6d-d5c0-41f6-81f2-9654f1e88519",
+      "lemma": "viṣaṁ",
+      "line": 8,
+      "word": 1
+    },
+    {
+      "id": "18d00253-dc57-4a02-b5e0-8eb6f3a6ae28",
+      "lemma": "gʰōraṁ",
+      "line": 8,
+      "word": 2
+    },
+    {
+      "id": "5b1bd079-9179-4e96-96ba-a98b1dad3d79",
+      "lemma": "na",
+      "line": 8,
+      "word": 3
+    },
+    {
+      "id": "9fa45784-f785-48eb-8870-af81ee173a22",
+      "lemma": "viṣaṁ",
+      "line": 8,
+      "word": 4
+    },
+    {
+      "id": "4242a991-60af-4703-a220-66a95c3c0131",
+      "lemma": "viṣam",
+      "line": 8,
+      "word": 5
+    },
+    {
+      "id": "8257c587-0bb9-4be6-86fc-e742134977d3",
+      "lemma": "učyatē",
+      "line": 8,
+      "word": 6
+    },
+    {
+      "id": "99777e7c-0dae-4a4c-93ca-4619db61a96d",
+      "lemma": "viṣamēkākinaṁ",
+      "line": 8,
+      "word": 7
+    },
+    {
+      "id": "2fdadf06-32ee-48ae-93c3-3e099382d77d",
+      "lemma": "honti",
+      "line": 8,
+      "word": 8
+    },
+    {
+      "id": "21c5becf-2b62-40d5-948e-274306015f5e",
+      "lemma": "dēvasva",
+      "line": 8,
+      "word": 9
+    },
+    {
+      "id": "c8028e27-3389-4c8d-a90e-c39420603399",
+      "lemma": "putrapau̯trikaṁ",
+      "line": 8,
+      "word": 10,
+      "punctAfter": "‖"
+    },
+    {
+      "id": "30b2e9f4-f865-4bbf-a4d9-33fa22aa1068",
+      "lemma": "sāmānōyaṁ",
+      "line": 8,
+      "word": 11
+    },
+    {
+      "id": "820d0b4c-d0e6-47ee-92bf-b478faace4f3",
+      "lemma": "dʰa—rmmahētuṁ",
+      "line": 8,
+      "word": 12
+    },
+    {
+      "id": "582a746b-5ad6-49ee-9ef1-679b142dd5d4",
+      "lemma": "nr̩pāṇāṁ",
+      "line": 9,
+      "word": 1
+    },
+    {
+      "id": "307c667e-7f9f-4304-9c4e-4c7a9523c964",
+      "lemma": "kālē",
+      "line": 9,
+      "word": 2
+    },
+    {
+      "id": "32c530ee-6709-4fa4-acf8-de8aaa63f70d",
+      "lemma": "kālē",
+      "line": 9,
+      "word": 3
+    },
+    {
+      "id": "526c434a-c481-47f6-be56-209308553be3",
+      "lemma": "pālanīyō",
+      "line": 9,
+      "word": 4
+    },
+    {
+      "id": "d212b834-22cc-4ba8-bce9-1cf048afa8c9",
+      "lemma": "bʰavadbʰi",
+      "line": 9,
+      "word": 5
+    },
+    {
+      "id": "77326636-cd5d-4058-af30-f2511c951cf5",
+      "lemma": "sarbbānētāṁ",
+      "line": 9,
+      "word": 6
+    },
+    {
+      "id": "66b87790-8190-4d06-86b0-645e1927a4b3",
+      "lemma": "bʰāgina",
+      "line": 9,
+      "word": 7
+    },
+    {
+      "id": "03a63aa0-c6a2-4e7f-8baa-21869856af60",
+      "lemma": "pārttivēndrā",
+      "line": 9,
+      "word": 8
+    },
+    {
+      "id": "cf9da681-9120-4e11-aae5-390bc9af9e78",
+      "lemma": "bʰūyō",
+      "line": 9,
+      "word": 9
+    },
+    {
+      "id": "db9ff183-8ae1-4a38-bf6c-8ca50c7815a3",
+      "lemma": "bʰūyō",
+      "line": 9,
+      "word": 10
+    },
+    {
+      "id": "a129ed48-5c38-4dee-abbd-032616a462a4",
+      "lemma": "yāčatē",
+      "line": 10,
+      "word": 1
+    },
+    {
+      "id": "b5d6e3e1-7a04-4650-ad1c-0382e56581d1",
+      "lemma": "rāmabʰadrā",
+      "line": 10,
+      "word": 2,
+      "punctAfter": "‖"
+    },
+    {
+      "id": "3e5ec95f-4d1e-4136-a16f-92a82ff3c6f1",
+      "lemma": "visvakarmma",
+      "line": 10,
+      "word": 3
+    },
+    {
+      "id": "1ffff9dc-cc60-481d-9a6c-b7f0ba2ad7b2",
+      "lemma": "likʰitaṁ",
+      "line": 10,
+      "word": 4,
+      "punctAfter": "‖"
+    }
+  ],
+  "createdAt": "2026-07-26T23:19:03.066Z",
+  "collectionId": "d3277185-6bfa-4e43-a191-9133dbc08579",
+  "inscription": {
+    "volume": "1",
+    "index": "1 (1)",
+    "pages": "1–3",
+    "lat": 12.41908,
+    "lng": 75.7394,
+    "city": "Madikeri",
+    "state": "Karnataka",
+    "patron": "Gaŋga, Avinīta",
+    "country": "India"
+  }
+}

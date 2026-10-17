@@ -1,0 +1,24 @@
+{
+  "languageId": "3afa8f36-65a6-4a05-9709-a92d6b9c8312",
+  "name": "Konda",
+  "morphemes": [
+    {
+      "forms": [
+        {
+          "id": "b6338c9b-b2cc-4860-ac77-1fb64ef0c403",
+          "text": "ṟēto"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "meanings": [
+        {
+          "id": "5ba03c50-f3cd-411c-aef5-9b359a6c4315",
+          "text": "crab"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "c7776162-37d5-47ba-a654-459cf8798d33"
+    }
+  ]
+}

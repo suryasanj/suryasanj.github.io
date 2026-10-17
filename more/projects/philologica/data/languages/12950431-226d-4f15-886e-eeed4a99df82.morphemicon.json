@@ -1,0 +1,42 @@
+{
+  "languageId": "12950431-226d-4f15-886e-eeed4a99df82",
+  "name": "Kota",
+  "morphemes": [
+    {
+      "forms": [
+        {
+          "id": "48f0c2ad-852f-4ab2-9cab-2dd28a7d97b8",
+          "text": "nayḷ"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "meanings": [
+        {
+          "id": "f1171fdc-b78d-4d30-b98c-fc05f0175510",
+          "text": "crab"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "7349e1d5-1ba8-457b-9392-57a5582f89b2"
+    },
+    {
+      "forms": [
+        {
+          "id": "6dcac6c4-af9c-4a4d-861e-dadc8e249a06",
+          "text": "nayḷṇ"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "meanings": [
+        {
+          "id": "7f119c1c-54c9-4a2a-a134-e58d4ece90f1",
+          "text": "crab"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "316777b1-6d1a-4250-9cb3-f39daf7f9712"
+    }
+  ]
+}

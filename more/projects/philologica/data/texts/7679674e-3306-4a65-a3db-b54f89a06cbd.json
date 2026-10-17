@@ -1,0 +1,332 @@
+{
+  "id": "7679674e-3306-4a65-a3db-b54f89a06cbd",
+  "name": "9.21",
+  "language": "e0feea27-693a-4b60-858f-b0f80401d111",
+  "words": [
+    {
+      "id": "589efb6f-1875-4582-a73f-f10faff8c7ee",
+      "lemma": "svasti",
+      "line": 1,
+      "word": 1
+    },
+    {
+      "id": "9af62aa8-2292-4bf0-9518-5f64372fa9fe",
+      "lemma": "[‖]",
+      "line": 1,
+      "word": 2
+    },
+    {
+      "id": "feb48ca4-84f9-42db-b612-1746b63d6082",
+      "lemma": "samadʰigatapaṁčamahā—šabda",
+      "line": 1,
+      "word": 3
+    },
+    {
+      "id": "870e61b3-7f96-49f3-9ab0-0a3f73ee98e7",
+      "lemma": "pallavānvaya",
+      "line": 2,
+      "word": 1
+    },
+    {
+      "id": "a388c90a-7317-4eb9-9214-afd2881cc1cb",
+      "lemma": "šrīpr̩tʰuvīvallabʰa",
+      "line": 2,
+      "word": 2
+    },
+    {
+      "id": "f0250d6d-426e-4a60-ad46-3cce0b811ca0",
+      "lemma": "pallavakulatilaka",
+      "line": 3,
+      "word": 1
+    },
+    {
+      "id": "2c7e6039-227f-4e2b-8f26-a6943dc7eeea",
+      "lemma": "nannigāšraya",
+      "line": 3,
+      "word": 2
+    },
+    {
+      "id": "5330df36-3be1-48a4-b0df-6feebead1c88",
+      "lemma": "šrī—madayyapadēva",
+      "line": 3,
+      "word": 3
+    },
+    {
+      "id": "4f83a2c1-8009-4590-90dd-e8de0f86b184",
+      "lemma": "rāǰyaŋ",
+      "line": 4,
+      "word": 1
+    },
+    {
+      "id": "36500a5c-74b6-404e-9f47-4c98089a5c47",
+      "lemma": "geye",
+      "line": 4,
+      "word": 2
+    },
+    {
+      "id": "0a36b410-2c26-4e6a-a19c-d4a35dc7f30d",
+      "lemma": "šrīpura—sayyana",
+      "line": 4,
+      "word": 3
+    },
+    {
+      "id": "3e37018a-d707-499a-98a1-314570abcd97",
+      "lemma": "maga",
+      "line": 5,
+      "word": 1
+    },
+    {
+      "id": "c13fb420-384c-4c13-abf5-314ae9bc14cf",
+      "lemma": "čōrayyanu",
+      "line": 5,
+      "word": 2
+    },
+    {
+      "id": "04345c5d-4440-4e1c-b2bd-1f5c452a33ed",
+      "lemma": "eraḍu",
+      "line": 5,
+      "word": 3
+    },
+    {
+      "id": "b94f4665-969b-4aa3-950a-85baf9e269ce",
+      "lemma": "mora",
+      "line": 5,
+      "word": 4
+    },
+    {
+      "id": "ffa07b9f-326b-41fa-9fae-a64b3b8b9231",
+      "lemma": "gāmuṇḍagaḷu",
+      "line": 6,
+      "word": 1
+    },
+    {
+      "id": "98b60f2b-88e6-4e8d-be3f-69df14fa0e88",
+      "lemma": "pannasigaru",
+      "line": 6,
+      "word": 2
+    },
+    {
+      "id": "e5b1c4d1-b972-43bd-b61f-027180d18795",
+      "lemma": "ayyapadē—van",
+      "line": 6,
+      "word": 3
+    },
+    {
+      "id": "da8bcf34-7d48-4089-aa2f-c53456697dba",
+      "lemma": "alli",
+      "line": 7,
+      "word": 1
+    },
+    {
+      "id": "5cc62b05-31a4-4597-9f33-3fdded7e6282",
+      "lemma": "keṟege",
+      "line": 7,
+      "word": 2
+    },
+    {
+      "id": "6192e0a1-7271-40aa-89b3-17d71da822f3",
+      "lemma": "bittuvāṭava",
+      "line": 7,
+      "word": 3
+    },
+    {
+      "id": "5290e694-b639-460d-a754-e6c6ae6ff4a7",
+      "lemma": "paḍeda",
+      "line": 7,
+      "word": 4
+    },
+    {
+      "id": "4de5fe7a-2762-4341-a164-505edd603c1f",
+      "lemma": "ara—maṇ",
+      "line": 7,
+      "word": 5
+    },
+    {
+      "id": "9890e869-606d-4791-9358-5a9533d87701",
+      "lemma": "modal",
+      "line": 8,
+      "word": 1
+    },
+    {
+      "id": "de6824e1-21d2-42f6-a7f7-e33269e0dc3d",
+      "lemma": "āgi",
+      "line": 8,
+      "word": 2
+    },
+    {
+      "id": "e13d33aa-910e-4b3f-a555-942594af6f85",
+      "lemma": "ellantiṟuguṁ",
+      "line": 8,
+      "word": 3
+    },
+    {
+      "id": "bc0a62df-54e7-4d4e-87c9-05db66d09769",
+      "lemma": "idan",
+      "line": 8,
+      "word": 4
+    },
+    {
+      "id": "be6063cc-1760-4bc4-abe6-c2725f12ecbb",
+      "lemma": "aṟido",
+      "line": 8,
+      "word": 5
+    },
+    {
+      "id": "8e9c07a0-1625-460c-98bd-48bec6ab2f85",
+      "lemma": "paňča—mahāpātaka",
+      "line": 8,
+      "word": 6
+    },
+    {
+      "id": "72129a0b-a1bb-44d9-bb5c-56b5ce817025",
+      "lemma": "vāraṇāsiyan",
+      "line": 9,
+      "word": 1
+    },
+    {
+      "id": "39311304-7e85-4494-adb7-7b1dc686d17b",
+      "lemma": "aṟido",
+      "line": 9,
+      "word": 2
+    },
+    {
+      "id": "1c0127d8-b9af-4d8a-9990-42304aafb4a9",
+      "lemma": "i",
+      "line": 9,
+      "word": 3
+    },
+    {
+      "id": "51f5db40-da44-44b3-a2da-e205d4488346",
+      "lemma": "kavileya—n",
+      "line": 9,
+      "word": 4
+    },
+    {
+      "id": "4d576400-9ae5-41b4-8a02-1f8e09385656",
+      "lemma": "aḷido",
+      "line": 10,
+      "word": 1
+    },
+    {
+      "id": "9df9b4fb-ca8b-4386-a125-2e004fd70d8d",
+      "lemma": "keṟeyan",
+      "line": 10,
+      "word": 2
+    },
+    {
+      "id": "171c6e7d-732f-4d92-b5cc-4916260dfd47",
+      "lemma": "aṟido",
+      "line": 10,
+      "word": 3
+    },
+    {
+      "id": "aedce90b-e1c3-4587-a84e-be56d1b4b240",
+      "lemma": "i",
+      "line": 10,
+      "word": 4
+    },
+    {
+      "id": "3b1dc986-fb95-491d-a8ba-173681b5c033",
+      "lemma": "bittuvāṭavanū",
+      "line": 10,
+      "word": 5
+    },
+    {
+      "id": "201437e3-ad65-4865-a936-7a64c588469d",
+      "lemma": "[...]",
+      "line": 10,
+      "word": 6
+    },
+    {
+      "id": "f9f1ceb4-40dc-4d9b-822f-c92ea8c4a29d",
+      "lemma": "[...]",
+      "line": 11,
+      "word": 1
+    },
+    {
+      "id": "468f01e3-902b-4049-b3c2-7dbabbc88811",
+      "lemma": "idam",
+      "line": 11,
+      "word": 2
+    },
+    {
+      "id": "b3ce658f-d2bf-4cbe-9114-2d5b0f8ad1cd",
+      "lemma": "baredo",
+      "line": 11,
+      "word": 3
+    },
+    {
+      "id": "fdcda0b3-0a67-472b-abe7-bb79dd4bbc86",
+      "lemma": "čōrayyana",
+      "line": 11,
+      "word": 4
+    },
+    {
+      "id": "46bafe77-309b-44e7-845b-99e7e6845d00",
+      "lemma": "perggaḍe",
+      "line": 11,
+      "word": 5
+    },
+    {
+      "id": "4d92c9c0-5357-4f46-8891-4a0401b42284",
+      "lemma": "ponnayya",
+      "line": 11,
+      "word": 6
+    },
+    {
+      "id": "54ba7cb0-42da-4041-8fac-1183bc753732",
+      "lemma": "kallam",
+      "line": 12,
+      "word": 1
+    },
+    {
+      "id": "cade8d20-3f90-473d-b16f-1ffa6bcec0af",
+      "lemma": "besaṁ",
+      "line": 12,
+      "word": 2
+    },
+    {
+      "id": "3241ba92-20c0-46ac-8825-66d5845239b7",
+      "lemma": "geyo",
+      "line": 12,
+      "word": 3
+    },
+    {
+      "id": "4e29b2c7-b261-47ec-b4f6-7ad590407e8d",
+      "lemma": "duggāčāri",
+      "line": 12,
+      "word": 4
+    },
+    {
+      "id": "ffe76f00-95c1-4cb1-9ae8-089df3cb863e",
+      "lemma": "malgaḷa",
+      "line": 12,
+      "word": 5
+    },
+    {
+      "id": "a1a69849-f582-466f-8135-202dd3243a0e",
+      "lemma": "mahāšrī",
+      "line": 12,
+      "word": 6
+    },
+    {
+      "id": "afc691f2-906e-4063-b0d9-fde300413b34",
+      "lemma": "[‖]",
+      "line": 12,
+      "word": 7
+    }
+  ],
+  "createdAt": "2026-09-11T21:37:08.194Z",
+  "collectionId": "d0af06fc-b8b0-464e-8b30-8fbc80e673e3",
+  "inscription": {
+    "volume": "9",
+    "index": "21",
+    "pages": "10",
+    "location": "On a stone lying near the Isvara temple in the bed of the tank in Manepalle, Hindupur taluk, Anantapur district.",
+    "city": "Sri Sathyasai",
+    "state": "Andhra Pradesh",
+    "country": "India",
+    "lat": 13.75323,
+    "lng": 77.55621
+  }
+}

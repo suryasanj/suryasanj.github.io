@@ -1,0 +1,67 @@
+{
+  "languageId": "5ce27e0b-cff4-4bbe-a5bf-8619fc7aa27c",
+  "name": "Proto-Tamil-Kannada",
+  "familyId": "e6a3e748-0eb4-4a77-b81d-c3abbabc41b0",
+  "morphemes": [
+    {
+      "forms": [
+        {
+          "id": "d844a42f-4e5e-48b6-9558-9269e7be0aa1",
+          "text": "naḷḷ"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "meanings": [
+        {
+          "id": "6f9c9236-b047-4ecc-a71c-d9725461163b",
+          "text": "crab"
+        }
+      ],
+      "dictionary": "2901",
+      "index": "",
+      "link": "",
+      "notes": "",
+      "id": "f13816c9-c48d-4a7f-8f2c-decba1b12e18"
+    },
+    {
+      "forms": [
+        {
+          "id": "dd1e8941-6a8d-4b88-b877-423e1eb6821a",
+          "text": "naḷḷi"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "meanings": [
+        {
+          "id": "fb39d72b-ad53-416d-ac7d-53569a615326",
+          "text": "crab"
+        }
+      ],
+      "dictionary": "",
+      "index": "",
+      "link": "",
+      "notes": "",
+      "id": "31b84906-eae8-45f2-a305-ae904183b420"
+    },
+    {
+      "forms": [
+        {
+          "id": "a4445c18-8a73-4505-bbca-32f6dc5d8e95",
+          "text": "naḷḷir"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "meanings": [
+        {
+          "id": "8aad4348-f40d-4f37-ac7c-2678ce2f83d4",
+          "text": "crab"
+        }
+      ],
+      "dictionary": "",
+      "index": "",
+      "link": "",
+      "notes": "",
+      "id": "a8dc9858-5e7f-4173-a991-ad44e9a78860"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "cb312393-36f8-4cdb-89f2-6d9c9aace81b",
+  "name": "9.8",
+  "language": "e0feea27-693a-4b60-858f-b0f80401d111",
+  "words": [
+    {
+      "id": "b63f32e8-21c0-4cbc-9e4a-6d7c6cb532b9",
+      "lemma": "[...]",
+      "line": 1,
+      "word": 1
+    },
+    {
+      "id": "47e71cb7-a476-44f1-8daa-2936ebc23d87",
+      "lemma": "šrīsa",
+      "line": 1,
+      "word": 2
+    },
+    {
+      "id": "f6495f0c-15ad-4dde-a80a-550a42911937",
+      "lemma": "[...",
+      "line": 2,
+      "word": 1
+    },
+    {
+      "id": "fe772fc8-e0c1-4932-ae1c-c795c43a1742",
+      "lemma": "ndi]tasurā",
+      "line": 2,
+      "word": 2
+    },
+    {
+      "id": "01b051d5-ab24-46f2-a946-f6d0e31b2ee2",
+      "lemma": "[...]",
+      "line": 3,
+      "word": 1
+    },
+    {
+      "id": "75d485e8-5585-4c9f-b6b7-f08b9db919d0",
+      "lemma": "pratihārīkr̩",
+      "line": 3,
+      "word": 2
+    },
+    {
+      "id": "c964d50e-1081-4018-802a-41f26f2cc99a",
+      "lemma": "[...]",
+      "line": 4,
+      "word": 1
+    },
+    {
+      "id": "706480a9-75f7-47a6-9f08-6c7c1a4298ea",
+      "lemma": "bāṇarasar",
+      "line": 4,
+      "word": 2
+    },
+    {
+      "id": "f81c5bc7-a453-4460-bcef-2ccf9c3e0bfc",
+      "lemma": "[...]",
+      "line": 4,
+      "word": 3
+    },
+    {
+      "id": "f7e6f920-2f86-4a8e-b8ee-696e742ec65d",
+      "lemma": "[...",
+      "line": 5,
+      "word": 1
+    },
+    {
+      "id": "b277a2de-495f-4ef5-ad1a-847af0c7dd31",
+      "lemma": "ṟu]sāširamu",
+      "line": 5,
+      "word": 2
+    },
+    {
+      "id": "edaeb238-6c22-4bf9-a588-598f2a2f7c43",
+      "lemma": "[...]",
+      "line": 6,
+      "word": 1
+    },
+    {
+      "id": "c2a91a11-9986-439d-85d6-187989d2b506",
+      "lemma": "mahārāǰa",
+      "line": 6,
+      "word": 2
+    },
+    {
+      "id": "8d8a817b-c2f6-4051-832f-b9dd296cb9af",
+      "lemma": "[...]",
+      "line": 6,
+      "word": 3
+    }
+  ],
+  "createdAt": "2026-08-28T01:42:02.934Z",
+  "collectionId": "d0af06fc-b8b0-464e-8b30-8fbc80e673e3",
+  "inscription": {
+    "volume": "9",
+    "index": "8",
+    "pages": "4",
+    "lat": 13.29203,
+    "lng": 78.61511,
+    "country": "India",
+    "state": "Andhra Pradesh",
+    "city": "Peddapanjani",
+    "location": "On a slab built into the Nandi-mandapa in the Arkesvara temple at Karshanapalle, Punganur zamindari, Chittoor district."
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "e738c5c3-ae35-4f93-9fe9-842b691e6704",
+  "name": "A.2",
+  "language": "3528f1f4-a3e7-4463-8057-9b230c9a5028",
+  "words": [
+    {
+      "id": "ca895258-5de5-4db7-9843-0a3508a3bbe0",
+      "lemma": "40",
+      "line": 1,
+      "word": 1
+    },
+    {
+      "id": "ba57c5d0-e43e-4746-8326-b0325b022d22",
+      "lemma": "ꜱ̌ᴇ.ʙᴀʀˡᵍ",
+      "line": 1,
+      "word": 2
+    },
+    {
+      "id": "57852324-f1a1-4cb9-bb57-daa2fbac1bf1",
+      "lemma": "kur-min",
+      "line": 2,
+      "word": 1
+    },
+    {
+      "id": "e4ed4794-f94f-483f-9bcc-191824e00b31",
+      "lemma": "ᵐZi—ma-ak-ka-na",
+      "line": 2,
+      "word": 2
+    },
+    {
+      "id": "c021a225-9695-40b8-a764-a7dcd56e694b",
+      "lemma": "ʰBa-ir-ša-an",
+      "line": 4,
+      "word": 1
+    },
+    {
+      "id": "eaf08097-c7b6-457d-b164-d9ca6d763b8b",
+      "lemma": "hu-ut-ᴋɪ˖ᴍɪɴ-na",
+      "line": 5,
+      "word": 1
+    },
+    {
+      "id": "b2cff6cf-1863-4ccf-b175-b710b13063b8",
+      "lemma": "ku-ut-ka",
+      "line": 6,
+      "word": 1
+    },
+    {
+      "id": "ba2ce36c-e7a1-4910-80d7-5ef3aaa0bd23",
+      "lemma": "be—ul",
+      "line": 6,
+      "word": 2
+    },
+    {
+      "id": "efbf75f6-1265-47f5-ab6c-eb73d99ca970",
+      "lemma": "17-na",
+      "line": 7,
+      "word": 1
+    },
+    {
+      "id": "055d82ef-00e2-494b-8d58-7d46c2ea22e1",
+      "lemma": "ᵐAš-ba-taš-da",
+      "line": 8,
+      "word": 1
+    },
+    {
+      "id": "d3911a5c-19ad-42db-be39-229b65874f87",
+      "lemma": "du-iš-da",
+      "line": 9,
+      "word": 1
+    }
+  ],
+  "createdAt": "2026-07-25T17:19:47.893Z",
+  "collectionId": "889d163f-3dab-4fcd-9c12-2c2916ac800c",
+  "inscription": {
+    "volume": "A",
+    "index": "2",
+    "pages": "87"
+  },
+  "script": "xsux"
+}

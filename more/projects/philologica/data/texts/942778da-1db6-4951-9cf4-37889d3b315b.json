@@ -1,0 +1,194 @@
+{
+  "id": "942778da-1db6-4951-9cf4-37889d3b315b",
+  "name": "9.2",
+  "language": "e0feea27-693a-4b60-858f-b0f80401d111",
+  "words": [
+    {
+      "id": "f1f53f54-f949-4a97-8af3-e46c5cd22720",
+      "lemma": "svasti",
+      "line": 1,
+      "word": 1
+    },
+    {
+      "id": "a4c095b9-10b3-4445-bef5-ff327ca01121",
+      "lemma": "šrī",
+      "line": 1,
+      "word": 2
+    },
+    {
+      "id": "72ca8717-b906-4669-a4b9-39ae8d5cfe19",
+      "lemma": "[‖]",
+      "line": 1,
+      "word": 3
+    },
+    {
+      "id": "08aceede-b22d-470b-8198-7942fa034985",
+      "lemma": "sakalaǰagattrayābʰiva—nditasurāsurādʰīsaparamēsva—rapratihārīkritammāhāvvaliku—lōtbʰava",
+      "line": 1,
+      "word": 4
+    },
+    {
+      "id": "85495a29-d623-460b-9334-f6b47afd7cd4",
+      "lemma": "šrīmahāvalivaṇarā[ǰa]n",
+      "line": 4,
+      "word": 1
+    },
+    {
+      "id": "36842cf1-2397-438c-b8ea-8aa61d42a893",
+      "lemma": "vikramādittiyan",
+      "line": 5,
+      "word": 1
+    },
+    {
+      "id": "d6b4f11b-9d23-4d6c-b047-bf6f3c3eea75",
+      "lemma": "bʰāṇaka[nda]rppan",
+      "line": 5,
+      "word": 2
+    },
+    {
+      "id": "51327d1d-9694-4179-836e-ad5f6acfc32e",
+      "lemma": "ǰāyamēru",
+      "line": 6,
+      "word": 1
+    },
+    {
+      "id": "ca032dfd-2f68-4a76-a0b6-dcecc015caf7",
+      "lemma": "pritʰuvvīrāǰyaǰe—ye",
+      "line": 6,
+      "word": 2
+    },
+    {
+      "id": "0ed91d07-a3ed-48e5-ab67-0f72de768d83",
+      "lemma": "minikki",
+      "line": 7,
+      "word": 1
+    },
+    {
+      "id": "a4a0e560-f8bc-4d00-8afd-6b05be2db0d2",
+      "lemma": "mudʰudāraggoṇamēṇṭʰi",
+      "line": 7,
+      "word": 2
+    },
+    {
+      "id": "e835e62d-45ee-4883-b945-be41c38c062e",
+      "lemma": "kuṟūnǰeāḷa",
+      "line": 8,
+      "word": 1
+    },
+    {
+      "id": "53f0a3bb-6e2c-4601-8206-c384bf6e0a11",
+      "lemma": "ūkuṛidu",
+      "line": 8,
+      "word": 2
+    },
+    {
+      "id": "40b70937-7b2b-4fdd-a2ad-f5dd8f6e14be",
+      "lemma": "toṟu",
+      "line": 8,
+      "word": 3
+    },
+    {
+      "id": "98a0183c-855b-4392-90c5-cbedc5698b6c",
+      "lemma": "kolvaḷi",
+      "line": 9,
+      "word": 1
+    },
+    {
+      "id": "06f97a74-321e-476e-854e-df6709d81d17",
+      "lemma": "periyavan",
+      "line": 9,
+      "word": 2
+    },
+    {
+      "id": "4217ab92-58cf-49da-a2a3-fd5af5b19e9e",
+      "lemma": "kōlgaḷāṁ[tu]",
+      "line": 9,
+      "word": 3
+    },
+    {
+      "id": "03ec4c69-90b4-4260-9a14-182017c5f052",
+      "lemma": "bʰiḷvan",
+      "line": 10,
+      "word": 1
+    },
+    {
+      "id": "5fa9538d-35bc-4a27-b390-705827e48b80",
+      "lemma": "eḷā",
+      "line": 10,
+      "word": 2
+    },
+    {
+      "id": "3cc92d15-9a3d-413d-8f92-ce51918f62b8",
+      "lemma": "ālakkovāḍi",
+      "line": 10,
+      "word": 3
+    },
+    {
+      "id": "9fd055a6-9cbf-4e55-b8af-21cd6af351fe",
+      "lemma": "tāḷe—yōn",
+      "line": 10,
+      "word": 4
+    },
+    {
+      "id": "94a34fab-ea37-4fc9-a22e-04968cd3e081",
+      "lemma": "mī",
+      "line": 11,
+      "word": 1
+    },
+    {
+      "id": "47ff10e1-4d80-48f9-8631-c7a1c411f7aa",
+      "lemma": "[...]",
+      "line": 11,
+      "word": 2
+    },
+    {
+      "id": "8d1eb072-c796-49d3-b22e-b6a5b2a55c72",
+      "lemma": "ṇeyma",
+      "line": 11,
+      "word": 3
+    },
+    {
+      "id": "e6834309-953b-4f48-89f0-db5d296f0256",
+      "lemma": "ikkisi",
+      "line": 12,
+      "word": 1
+    },
+    {
+      "id": "1802e145-3100-42ae-9bc4-95b45356593f",
+      "lemma": "sattān",
+      "line": 12,
+      "word": 2
+    },
+    {
+      "id": "f01a0b01-9620-4a3c-9a9b-3db102d4172b",
+      "lemma": "ppoṛintā",
+      "line": 12,
+      "word": 3
+    },
+    {
+      "id": "ea3118a9-22f8-4bee-ace6-161e01618743",
+      "lemma": "keḷāmuddʰan",
+      "line": 12,
+      "word": 4
+    },
+    {
+      "id": "81788976-9c12-4baf-83ba-93e9b1be8b13",
+      "lemma": "mūṟu",
+      "line": 12,
+      "word": 5
+    }
+  ],
+  "createdAt": "2026-08-28T01:36:43.896Z",
+  "collectionId": "d0af06fc-b8b0-464e-8b30-8fbc80e673e3",
+  "inscription": {
+    "volume": "9",
+    "index": "2",
+    "pages": "3",
+    "lat": 13.26736,
+    "lng": 78.72962,
+    "location": "On a slab set up in a field behind the ruined village, Budidepalle, Punganur zamindari, Chittoor district",
+    "city": "Gangavaram",
+    "state": "Andhra Pradesh",
+    "country": "India"
+  }
+}

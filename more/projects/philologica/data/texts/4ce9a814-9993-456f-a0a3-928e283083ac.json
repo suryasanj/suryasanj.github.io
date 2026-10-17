@@ -1,0 +1,233 @@
+{
+  "id": "4ce9a814-9993-456f-a0a3-928e283083ac",
+  "name": "9.17",
+  "language": "e0feea27-693a-4b60-858f-b0f80401d111",
+  "words": [
+    {
+      "id": "1dc4cd41-9869-43da-adca-f5fe9d761fb6",
+      "lemma": "First Face",
+      "heading": {
+        "level": 1
+      }
+    },
+    {
+      "id": "aa966a56-3d77-42fd-9409-1607d072f47d",
+      "lemma": "svasti",
+      "line": 1,
+      "word": 1
+    },
+    {
+      "id": "de41f7be-842e-4662-ac1f-bb9760853020",
+      "lemma": "[‖]",
+      "line": 1,
+      "word": 2
+    },
+    {
+      "id": "a9937cdc-5115-4065-9531-a781a4fc8ec7",
+      "lemma": "samadʰiga—tapaṁči",
+      "line": 1,
+      "word": 3
+    },
+    {
+      "id": "6070e250-fe68-44a7-9201-ab5c075a74a3",
+      "lemma": "mahāšabda—pallavānvayašrīpritʰuvī—vallabʰapallavakulati—lakašrīvīranombʰādʰirāǰa—rāǰaparamēšvara",
+      "line": 2,
+      "word": 1
+    },
+    {
+      "id": "09659f18-1e13-46a0-b913-4ee796aa1f21",
+      "lemma": "beddugo—ndeya",
+      "line": 6,
+      "word": 1
+    },
+    {
+      "id": "7024b8d8-f54f-49cf-a043-8c95ba37a680",
+      "lemma": "keṟeya",
+      "line": 7,
+      "word": 1
+    },
+    {
+      "id": "3d8de927-2f18-45eb-bbc3-497802fca4c7",
+      "lemma": "kaṭṭippandu",
+      "line": 7,
+      "word": 2
+    },
+    {
+      "id": "0ed8813e-b351-4a3c-abce-76d0388a7f85",
+      "lemma": "aǰǰaparvara",
+      "line": 8,
+      "word": 1
+    },
+    {
+      "id": "7bda1ab6-a870-4fc4-a027-7c1bebfbf4b2",
+      "lemma": "bʰidiyeṟeya—ra",
+      "line": 8,
+      "word": 2
+    },
+    {
+      "id": "f67a2254-bd31-4e0f-b64a-733308775f14",
+      "lemma": "noṛambadoḍḍan",
+      "line": 9,
+      "word": 1
+    },
+    {
+      "id": "71cfee88-6a60-46da-8a13-5f2f5ef5893b",
+      "lemma": "endu",
+      "line": 9,
+      "word": 2
+    },
+    {
+      "id": "d7748583-93a0-4f3f-b689-74e752c4055a",
+      "lemma": "kaḍaga—m",
+      "line": 9,
+      "word": 3
+    },
+    {
+      "id": "837f9094-fd2b-48a6-bd7f-c8a61bd691e6",
+      "lemma": "iṭṭar",
+      "line": 10,
+      "word": 1
+    },
+    {
+      "id": "d72f3fa9-1d2b-42f3-930e-fe96580af7f4",
+      "lemma": "šrīmu[kʰa]rāmar",
+      "line": 10,
+      "word": 2
+    },
+    {
+      "id": "96effa3c-69ff-4eb6-80ab-88b8241f7a6d",
+      "lemma": "šrīmukado—ḍḍar",
+      "line": 10,
+      "word": 3
+    },
+    {
+      "id": "e1af8c5e-c674-4651-98eb-ddb5624f8bf7",
+      "lemma": "endu",
+      "line": 11,
+      "word": 1
+    },
+    {
+      "id": "4f615a57-6e09-45ec-bb4a-10373850678e",
+      "lemma": "kaḍagam",
+      "line": 11,
+      "word": 2
+    },
+    {
+      "id": "c0588b44-e7d2-4a18-8de7-0e077eb1b44c",
+      "lemma": "iṭṭar",
+      "line": 11,
+      "word": 3
+    },
+    {
+      "id": "320774aa-764f-4250-bba7-43f5ee3e2a65",
+      "lemma": "siŋga—pōt",
+      "line": 11,
+      "word": 4
+    },
+    {
+      "id": "c16433a2-37c1-47d2-9429-3b08a8e1de0b",
+      "lemma": "arasaru",
+      "line": 12,
+      "word": 1
+    },
+    {
+      "id": "d78a0dd3-498a-483d-88ee-852a70c332dc",
+      "lemma": "ponnēṟ",
+      "line": 12,
+      "word": 2
+    },
+    {
+      "id": "683076a0-6bcc-482c-a921-242377574043",
+      "lemma": "arasaru",
+      "line": 12,
+      "word": 3
+    },
+    {
+      "id": "aadbe229-0c71-402b-bc47-a7e4f631858f",
+      "lemma": "dʰarmamagādēviyar",
+      "line": 13,
+      "word": 1
+    },
+    {
+      "id": "52889952-8123-4076-88a7-08cc1c27c238",
+      "lemma": "uḍitiṛdu",
+      "line": 13,
+      "word": 2
+    },
+    {
+      "id": "202c2e9d-70ae-4224-a1c8-2730c2654d8c",
+      "lemma": "po—nnēṟadoḍḍar",
+      "line": 13,
+      "word": 3
+    },
+    {
+      "id": "0e14ce77-7918-44c3-82c1-ddeedecf2406",
+      "lemma": "endu",
+      "line": 14,
+      "word": 1
+    },
+    {
+      "id": "82461391-9a12-46ad-8f20-019314fb777b",
+      "lemma": "kaḍagam",
+      "line": 14,
+      "word": 2
+    },
+    {
+      "id": "1993379c-bfb7-464e-9ebb-71d892141774",
+      "lemma": "iṭṭar",
+      "line": 14,
+      "word": 3
+    },
+    {
+      "id": "423a3732-2780-4c0c-87e9-68c375069b4a",
+      "lemma": "Second Face",
+      "heading": {
+        "level": 1
+      }
+    },
+    {
+      "id": "7c35a8cf-1230-4747-bc93-640a14035121",
+      "lemma": "noṛambadoḍḍaru",
+      "line": 15,
+      "word": 1
+    },
+    {
+      "id": "645a1d4d-0d0d-4509-9b9a-f0cc5ebe7986",
+      "lemma": "virvvaḍičāgigaḷu",
+      "line": 16,
+      "word": 1
+    },
+    {
+      "id": "875c4105-0e9a-4420-936c-56f80dc4b08d",
+      "lemma": "mahādēvara",
+      "line": 17,
+      "word": 1
+    },
+    {
+      "id": "b44894b0-7edf-4cc5-b0f0-265d97997e52",
+      "lemma": "dēgula—maṁ",
+      "line": 17,
+      "word": 2
+    },
+    {
+      "id": "5f97ec7d-2d5b-4ce7-b615-458dbfa59bcc",
+      "lemma": "māḍisi",
+      "line": 18,
+      "word": 1
+    }
+  ],
+  "createdAt": "2026-09-08T01:33:49.014Z",
+  "collectionId": "d0af06fc-b8b0-464e-8b30-8fbc80e673e3",
+  "inscription": {
+    "volume": "9",
+    "index": "17",
+    "pages": "7–8",
+    "city": "Kambadur",
+    "state": "Andhra Pradesh",
+    "country": "India",
+    "lat": 14.35156,
+    "lng": 77.2338,
+    "location": "On a pillar in a field to the east of the Mallikarjuna temple at Kambaduru, Kalyanadrug taluk, Anantapur district."
+  },
+  "date": "0899-12-31"
+}

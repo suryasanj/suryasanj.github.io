@@ -1,0 +1,42 @@
+{
+  "languageId": "dcdd3b51-28a7-4cdc-80da-2580c584792a",
+  "name": "Kodava",
+  "morphemes": [
+    {
+      "forms": [
+        {
+          "id": "0f400b62-d8ea-4947-834a-cf0135362102",
+          "text": "ňaṇḍə"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "meanings": [
+        {
+          "id": "26bde339-6b0e-402c-aafe-124366a3fd1c",
+          "text": "crab"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "5f501082-86d2-4b65-89b5-ce35559e78b9"
+    },
+    {
+      "forms": [
+        {
+          "id": "5f95955c-19aa-492e-a829-0e9853d17607",
+          "text": "ňaṇḍrəkɜ"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "meanings": [
+        {
+          "id": "9d373240-fbf8-4450-937a-e8a022ae48b0",
+          "text": "scorpion"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "105cf8f3-2e9f-496a-88fa-62fad5a60d20"
+    }
+  ]
+}

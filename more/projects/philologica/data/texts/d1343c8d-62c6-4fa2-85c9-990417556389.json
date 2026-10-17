@@ -1,0 +1,344 @@
+{
+  "id": "d1343c8d-62c6-4fa2-85c9-990417556389",
+  "name": "9.11",
+  "language": "e0feea27-693a-4b60-858f-b0f80401d111",
+  "words": [
+    {
+      "id": "cf8efdc8-5610-48e7-b298-e7591aa1f0e0",
+      "lemma": "svasti",
+      "line": 1,
+      "word": 1
+    },
+    {
+      "id": "aadc236f-f7a9-4e03-9449-ee8e78ba55cd",
+      "lemma": "[‖]",
+      "line": 1,
+      "word": 2
+    },
+    {
+      "id": "193631a3-9d2a-43e0-bec5-88b1e67f4f18",
+      "lemma": "sakalaǰagatrayābʰivanditasurāsurādʰīšapara—mēšvarapratihārīkr̩tamahāvalikolōtbʰava",
+      "line": 1,
+      "word": 3
+    },
+    {
+      "id": "9ea77759-c370-4e2a-a041-6273c2332f90",
+      "lemma": "šrī—mahāvalibāṇarasar",
+      "line": 2,
+      "word": 1
+    },
+    {
+      "id": "b71fa5b2-6273-4973-87e1-5ade7c87abcf",
+      "lemma": "pritʰuvīrāǰyaŋgey",
+      "line": 3,
+      "word": 1
+    },
+    {
+      "id": "8f98a473-522a-46da-925b-3972f8fa176c",
+      "lemma": "e",
+      "line": 3,
+      "word": 2
+    },
+    {
+      "id": "ab8584ce-6272-4e42-959b-3377f57bac4b",
+      "lemma": "baḍu—gavaṛiyin",
+      "line": 3,
+      "word": 3
+    },
+    {
+      "id": "271e7663-b939-4f02-870f-6261c569d5a8",
+      "lemma": "va",
+      "line": 4,
+      "word": 1
+    },
+    {
+      "id": "882ddbe3-7e4f-41fa-b5a5-fbd700e7b30a",
+      "lemma": "[...]mallam",
+      "line": 4,
+      "word": 2
+    },
+    {
+      "id": "62bed355-f755-49e9-95c2-a36f8dcaac0f",
+      "lemma": "āḷutt",
+      "line": 4,
+      "word": 3
+    },
+    {
+      "id": "7095991e-1b8b-4474-abcf-5b6b335cb3c5",
+      "lemma": "i—re",
+      "line": 4,
+      "word": 4
+    },
+    {
+      "id": "a9f2669f-b8fc-49a5-a6bf-cded31720e4b",
+      "lemma": "permmānaḍigaḷ",
+      "line": 5,
+      "word": 1
+    },
+    {
+      "id": "0bebdc04-085b-44c9-984c-68f716c56df4",
+      "lemma": "gāgi",
+      "line": 5,
+      "word": 2
+    },
+    {
+      "id": "84d8633e-f791-415e-b443-5a1f6fac542c",
+      "lemma": "bāṇarasar",
+      "line": 5,
+      "word": 3
+    },
+    {
+      "id": "a4cff597-3077-49c2-bab5-5cf81a3eef89",
+      "lemma": "noṛamban",
+      "line": 5,
+      "word": 4
+    },
+    {
+      "id": "46b4d4df-ff5f-4a3f-b7f0-9bbedd2bc5c3",
+      "lemma": "ā",
+      "line": 5,
+      "word": 5
+    },
+    {
+      "id": "d9c4c7ac-6f8e-46dd-aae7-2e4a356bc89c",
+      "lemma": "rā—čamallan",
+      "line": 5,
+      "word": 6
+    },
+    {
+      "id": "478f52b2-c40a-498c-b276-27e0000318e2",
+      "lemma": "e",
+      "line": 6,
+      "word": 1
+    },
+    {
+      "id": "3218176b-5dff-47ef-9178-5de3f64984d1",
+      "lemma": "mayindaḍiy",
+      "line": 6,
+      "word": 2
+    },
+    {
+      "id": "944b079d-1d2f-4b2b-bade-9b7b63f0aa5f",
+      "lemma": "ā",
+      "line": 6,
+      "word": 3
+    },
+    {
+      "id": "d0010ab9-2096-4819-b99b-314247b97279",
+      "lemma": "mēg",
+      "line": 6,
+      "word": 4
+    },
+    {
+      "id": "3b7a4773-eb07-42c1-83aa-2ca807e6a764",
+      "lemma": "eṛdu",
+      "line": 6,
+      "word": 5
+    },
+    {
+      "id": "3b0f38a8-2bde-48ad-8029-347872cb875c",
+      "lemma": "sōremaḍiya",
+      "line": 6,
+      "word": 6
+    },
+    {
+      "id": "b0eeef44-2a2f-49d1-915f-46589fc77447",
+      "lemma": "kāḷegad",
+      "line": 7,
+      "word": 1
+    },
+    {
+      "id": "115b6ed9-ce7d-4e36-af36-a3b095c37e19",
+      "lemma": "oḷ",
+      "line": 7,
+      "word": 2
+    },
+    {
+      "id": "f8c7ab0a-1477-4f59-9b6a-61a2f5bf5b58",
+      "lemma": "kuŋganūra",
+      "line": 7,
+      "word": 3
+    },
+    {
+      "id": "4b901f0f-33b5-49cc-ae4b-52ae4254bfd5",
+      "lemma": "mādʰavarasa",
+      "line": 7,
+      "word": 4
+    },
+    {
+      "id": "29f0f111-4584-48fd-8227-f0bc04811d5e",
+      "lemma": "kāḷappa—n",
+      "line": 7,
+      "word": 5
+    },
+    {
+      "id": "ccccda7c-bf65-4b0b-8375-177fe5ec2e42",
+      "lemma": "āmmaga",
+      "line": 8,
+      "word": 1
+    },
+    {
+      "id": "3a40c3a2-3051-442c-bcdd-ab634868104c",
+      "lemma": "[...]",
+      "line": 8,
+      "word": 2
+    },
+    {
+      "id": "83d90668-a9fe-4860-9c09-2aa993bf4889",
+      "lemma": "palav",
+      "line": 8,
+      "word": 3
+    },
+    {
+      "id": "cffdef05-c1ab-40ed-be4f-6f0f5444591a",
+      "lemma": "uṁ",
+      "line": 8,
+      "word": 4
+    },
+    {
+      "id": "9bddf15e-32df-4930-b19f-151963b8ec0d",
+      "lemma": "kudureyaṁ",
+      "line": 8,
+      "word": 5
+    },
+    {
+      "id": "67044a60-94e1-47b0-984b-c4c37f812cc5",
+      "lemma": "mānasar",
+      "line": 9,
+      "word": 1
+    },
+    {
+      "id": "d77ededb-9d9d-4e3a-9d36-b3519590248d",
+      "lemma": "um",
+      "line": 9,
+      "word": 2
+    },
+    {
+      "id": "d5aab5f9-2e1a-4638-8313-8795d000294b",
+      "lemma": "ān",
+      "line": 9,
+      "word": 3
+    },
+    {
+      "id": "5fb22b48-f84a-4b55-bb91-c3ba0cbe6628",
+      "lemma": "iṟidu",
+      "line": 9,
+      "word": 4
+    },
+    {
+      "id": "42e94d27-df78-4474-9547-66d0ed3991d0",
+      "lemma": "biṛdoḍe",
+      "line": 9,
+      "word": 5
+    },
+    {
+      "id": "3686e115-3e62-4d0c-9fcd-ad6100e6725a",
+      "lemma": "mečči",
+      "line": 9,
+      "word": 6
+    },
+    {
+      "id": "6a13e00d-2413-4097-a1f4-3bbdcf6e0bac",
+      "lemma": "mūru",
+      "line": 9,
+      "word": 7
+    },
+    {
+      "id": "16f31333-b34d-4917-badd-d9834f4cdf29",
+      "lemma": "kʰa—mba",
+      "line": 9,
+      "word": 8
+    },
+    {
+      "id": "7d38efbf-ea77-4627-b518-375fdf46b844",
+      "lemma": "sarvabādapariyāra",
+      "line": 10,
+      "word": 1
+    },
+    {
+      "id": "7a252dd4-007e-480e-a787-a4d605098a48",
+      "lemma": "kalani",
+      "line": 10,
+      "word": 2
+    },
+    {
+      "id": "2d371ed0-877a-4372-9ec7-d654c0b61d21",
+      "lemma": "prasāda",
+      "line": 10,
+      "word": 3
+    },
+    {
+      "id": "9ae56254-6d32-4c96-9e38-de1ef1213325",
+      "lemma": "ge—ydār",
+      "line": 10,
+      "word": 4
+    },
+    {
+      "id": "d20b51ef-a74f-4be2-b3f4-4d0723597b7d",
+      "lemma": "id",
+      "line": 11,
+      "word": 1
+    },
+    {
+      "id": "62bd30bf-a00a-44ad-a05b-350d5350bec4",
+      "lemma": "ān",
+      "line": 11,
+      "word": 2
+    },
+    {
+      "id": "a3764cfb-b95a-4aed-af0f-604adc5272fd",
+      "lemma": "dōrva",
+      "line": 11,
+      "word": 3
+    },
+    {
+      "id": "fedad745-bbcb-4335-9cf7-4fc181640b90",
+      "lemma": "[...]",
+      "line": 11,
+      "word": 4
+    },
+    {
+      "id": "6d0bcf0e-9a35-4311-b0c3-0c737f9fbcee",
+      "lemma": "n",
+      "line": 11,
+      "word": 5
+    },
+    {
+      "id": "e1fedaf5-bbba-40fd-95f7-5136cd4e7fc8",
+      "lemma": "aṛidon",
+      "line": 11,
+      "word": 6
+    },
+    {
+      "id": "46efa6ef-0287-47dd-8f4f-6dc17198171b",
+      "lemma": "paňčamāpātakan",
+      "line": 11,
+      "word": 7
+    },
+    {
+      "id": "aa5b40dd-67bc-4179-b9f3-db206dc44fbc",
+      "lemma": "akku",
+      "line": 11,
+      "word": 8
+    },
+    {
+      "id": "c5fdd388-9f18-423a-a85f-b37f9163959c",
+      "lemma": "[‖]",
+      "line": 11,
+      "word": 9
+    }
+  ],
+  "createdAt": "2026-08-28T01:48:38.210Z",
+  "collectionId": "d0af06fc-b8b0-464e-8b30-8fbc80e673e3",
+  "inscription": {
+    "volume": "9",
+    "index": "11",
+    "pages": "4–5",
+    "lat": 13.38482,
+    "lng": 78.60208,
+    "city": "Punganur",
+    "state": "Andhra Pradesh",
+    "country": "India",
+    "location": "On a slab set up in a field in front of the village Chadalla, on Punganur-Chadum road, Punganur zamindari, Chittoor district."
+  }
+}

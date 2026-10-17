@@ -1,0 +1,374 @@
+{
+  "id": "92a10812-608c-4624-b898-845d2c2e1640",
+  "name": "9.16",
+  "language": "e0feea27-693a-4b60-858f-b0f80401d111",
+  "words": [
+    {
+      "id": "d9b221fa-6b84-46fb-8d04-f3a5e58b5010",
+      "lemma": "svasti",
+      "line": 1,
+      "word": 1
+    },
+    {
+      "id": "4c5ab8aa-cc79-4ddf-bc55-038daa72b05e",
+      "lemma": "šrī",
+      "line": 1,
+      "word": 2
+    },
+    {
+      "id": "d47966b6-483f-4c21-ba65-9f66870abc19",
+      "lemma": "[‖]",
+      "line": 1,
+      "word": 3
+    },
+    {
+      "id": "7abd0054-a599-4a14-b91c-a1667a760797",
+      "lemma": "baydumbahārāǰa",
+      "line": 1,
+      "word": 4
+    },
+    {
+      "id": "eb887a29-5a58-43bb-997d-3daae924224c",
+      "lemma": "āḷu",
+      "line": 1,
+      "word": 5
+    },
+    {
+      "id": "2d3480fa-783c-4d13-ba70-8e88fa242250",
+      "lemma": "vīrasatti",
+      "line": 1,
+      "word": 6
+    },
+    {
+      "id": "c5ae8987-925d-43f6-8c9c-68d9717f63ad",
+      "lemma": "magan",
+      "line": 1,
+      "word": 7
+    },
+    {
+      "id": "349bb1fe-22ad-4e9b-83cd-6654b9c160c5",
+      "lemma": "raṇabaŋge",
+      "line": 1,
+      "word": 8
+    },
+    {
+      "id": "cbdf09a6-0d74-4124-a203-4390a42078e2",
+      "lemma": "šrīkaḍumagan",
+      "line": 2,
+      "word": 1
+    },
+    {
+      "id": "3c3ffc54-18b2-40a8-b9a9-f05ec740d39e",
+      "lemma": "kalahāni—ṭṭuran",
+      "line": 2,
+      "word": 2
+    },
+    {
+      "id": "c26d5986-9b4a-4d71-a3c8-ece8038be905",
+      "lemma": "kali—vaḍesiŋgaṁ",
+      "line": 3,
+      "word": 1
+    },
+    {
+      "id": "eb061df1-a6c8-4c34-8656-3b8a08157214",
+      "lemma": "raṇabʰaŋge",
+      "line": 5,
+      "word": 1
+    },
+    {
+      "id": "66404ea6-2121-47cf-9f6e-7b9717c66f35",
+      "lemma": "raṇa",
+      "line": 6,
+      "word": 1
+    },
+    {
+      "id": "9dd28ad5-f978-4d43-aa90-d404d7699a54",
+      "lemma": "viǰǰa—dʰaran",
+      "line": 6,
+      "word": 2
+    },
+    {
+      "id": "e5e78af0-8887-4b78-8e42-14df5b8576ae",
+      "lemma": "raṇa—bʰāran",
+      "line": 7,
+      "word": 1
+    },
+    {
+      "id": "65eb2e12-60e3-4a70-a56d-c04b27b93fa4",
+      "lemma": "ravuddra—bratāpan",
+      "line": 8,
+      "word": 1
+    },
+    {
+      "id": "8e67c571-eee4-43ab-b1dc-2a173688d75e",
+      "lemma": "šrī[kaṁ]ŋke",
+      "line": 10,
+      "word": 1
+    },
+    {
+      "id": "4b7d63df-aea4-403e-b9f4-18e60c5bceab",
+      "lemma": "lōku—ttaman",
+      "line": 10,
+      "word": 2
+    },
+    {
+      "id": "0ae1d2a7-582b-4b9b-ab41-96c4d4bbeeff",
+      "lemma": "tēǰa—sāgaran",
+      "line": 11,
+      "word": 1
+    },
+    {
+      "id": "77dacfab-32e5-47f6-bd84-de81513d1319",
+      "lemma": "trai̯—lōkapa—rbatan",
+      "line": 12,
+      "word": 1
+    },
+    {
+      "id": "dc8187dc-8a66-4c18-aac9-fc00f741122a",
+      "lemma": "vā—rāharūpan",
+      "line": 14,
+      "word": 1
+    },
+    {
+      "id": "50ee41af-d5e0-4f43-9c7c-770c7ef6e9cc",
+      "lemma": "oḍipoḍisi",
+      "line": 16,
+      "word": 1
+    },
+    {
+      "id": "43425ac7-f0a2-4785-b532-db41555be06b",
+      "lemma": "aramane",
+      "line": 17,
+      "word": 1
+    },
+    {
+      "id": "52496077-7ad4-4f24-af6c-ec09b2fecb52",
+      "lemma": "pu—guvor",
+      "line": 17,
+      "word": 2
+    },
+    {
+      "id": "b14d0175-0486-4c70-ac1d-a55f98261d74",
+      "lemma": "ā",
+      "line": 18,
+      "word": 1
+    },
+    {
+      "id": "c77a4fbb-c61e-482b-8f7b-c20928c2cdcc",
+      "lemma": "a—bbai̯",
+      "line": 18,
+      "word": 2
+    },
+    {
+      "id": "307c49d7-814d-4d7b-bfd4-640b3b7e1ee5",
+      "lemma": "āḷman",
+      "line": 19,
+      "word": 1
+    },
+    {
+      "id": "beb5d5ad-2f46-44ba-a23c-6f521b7d1781",
+      "lemma": "kolaǰara",
+      "line": 20,
+      "word": 1
+    },
+    {
+      "id": "14d009c4-cbe9-496d-a060-dfe790d903e2",
+      "lemma": "mugasurige—y",
+      "line": 20,
+      "word": 2
+    },
+    {
+      "id": "400cde28-da17-46e7-b369-98f4c7c2a759",
+      "lemma": "oḷtuvon",
+      "line": 21,
+      "word": 1
+    },
+    {
+      "id": "0c15898e-4fa1-4274-a6a2-ff0d31778d5c",
+      "lemma": "svamigʰa—takara",
+      "line": 21,
+      "word": 2
+    },
+    {
+      "id": "173812a2-fa4d-40aa-ae99-39a39f0db8dc",
+      "lemma": "bennam",
+      "line": 23,
+      "word": 1
+    },
+    {
+      "id": "af23371e-b8fc-40e5-af07-97f955f71410",
+      "lemma": "po—ṟpon",
+      "line": 23,
+      "word": 2
+    },
+    {
+      "id": "b3296452-de93-4bc9-b78b-38194c574e4d",
+      "lemma": "kali—yugakandarppa—[...]ya",
+      "line": 24,
+      "word": 1
+    },
+    {
+      "id": "8cba64f1-78bd-4859-843e-c3e256ad6278",
+      "lemma": "lōkadarǰǰana",
+      "line": 26,
+      "word": 1
+    },
+    {
+      "id": "e280b185-e91b-401c-a821-115136ba2a1a",
+      "lemma": "nela—ke",
+      "line": 27,
+      "word": 1
+    },
+    {
+      "id": "e3699346-4f3f-47d0-9620-1e8ec79c677f",
+      "lemma": "[baṁ]dappo",
+      "line": 28,
+      "word": 1
+    },
+    {
+      "id": "b98f1372-4de8-49c5-9512-56d58d76b365",
+      "lemma": "bīrapara—mēšvaraṁ",
+      "line": 29,
+      "word": 1
+    },
+    {
+      "id": "a6505ba4-a7b3-4a4d-b49b-1db28f710602",
+      "lemma": "ki[mu]dēva—napadapa—ŋkaǰabrama—ra",
+      "line": 31,
+      "word": 1
+    },
+    {
+      "id": "15c37284-048a-4568-90fa-cd4eb7864f7b",
+      "lemma": "mahārāǰana",
+      "line": 34,
+      "word": 1
+    },
+    {
+      "id": "f3f22808-bd1a-469b-b73a-c7e362f15ee8",
+      "lemma": "balada",
+      "line": 35,
+      "word": 1
+    },
+    {
+      "id": "66cfc0bf-0a01-4250-a8e1-41bed83fd217",
+      "lemma": "kai̯",
+      "line": 35,
+      "word": 2
+    },
+    {
+      "id": "54fac022-abd8-4b29-95b7-8d9f100c3b27",
+      "lemma": "eṟega—na",
+      "line": 36,
+      "word": 1
+    },
+    {
+      "id": "0bd2aab7-81d0-438b-99a1-bbefb557535d",
+      "lemma": "paṭṭa—varddʰanan",
+      "line": 37,
+      "word": 1
+    },
+    {
+      "id": "40bfe23c-9ec8-460b-8856-f0b852cfaf47",
+      "lemma": "ti—ruvaḷakā—ḷegad",
+      "line": 38,
+      "word": 1
+    },
+    {
+      "id": "b21cdb5c-1071-42a3-b7fd-301f1b9e010f",
+      "lemma": "o—ḷ",
+      "line": 40,
+      "word": 1
+    },
+    {
+      "id": "3ca2ea5c-28ad-4a4c-b984-798cc3fe12e2",
+      "lemma": "paḍeya",
+      "line": 41,
+      "word": 1
+    },
+    {
+      "id": "fbfa14a3-dcce-42a6-8568-1ec88ffa8832",
+      "lemma": "tān",
+      "line": 42,
+      "word": 1
+    },
+    {
+      "id": "4f943b5e-0e92-442e-a686-5ffd19860d99",
+      "lemma": "eṟi—du",
+      "line": 42,
+      "word": 2
+    },
+    {
+      "id": "5f73ef9d-3dcb-4bc0-88c1-f923640b95aa",
+      "lemma": "biṛdan",
+      "line": 43,
+      "word": 1
+    },
+    {
+      "id": "222f04bb-d0ee-4091-b83a-f77f7ac846d1",
+      "lemma": "[‖]",
+      "line": 43,
+      "word": 2
+    },
+    {
+      "id": "706ede4d-156e-419f-be4f-d2272701c91a",
+      "lemma": "tān",
+      "line": 44,
+      "word": 1
+    },
+    {
+      "id": "6f6ec016-55fe-4d25-8f0b-14065458d780",
+      "lemma": "arume",
+      "line": 44,
+      "word": 2
+    },
+    {
+      "id": "400d68f6-5aca-48f5-9a20-349df8d5c950",
+      "lemma": "meččuvon",
+      "line": 44,
+      "word": 3
+    },
+    {
+      "id": "51f8e9e8-67e1-44d1-b97c-4fa56c134b54",
+      "lemma": "tanna",
+      "line": 44,
+      "word": 4
+    },
+    {
+      "id": "35274701-a16a-47a9-ac1f-b0382eecbe97",
+      "lemma": "me—ččade",
+      "line": 44,
+      "word": 5
+    },
+    {
+      "id": "c43ea179-f7f6-4fa3-90cd-9c958cd5abc8",
+      "lemma": "poṟam",
+      "line": 45,
+      "word": 1
+    },
+    {
+      "id": "32d2a4e2-29ba-49d4-8cc2-9a55a90bed62",
+      "lemma": "bēṟu",
+      "line": 45,
+      "word": 2
+    },
+    {
+      "id": "b1ee00f7-d888-49b9-b75d-59550a6fbada",
+      "lemma": "boǰaŋgara",
+      "line": 45,
+      "word": 3
+    }
+  ],
+  "createdAt": "2026-09-08T01:25:24.149Z",
+  "collectionId": "d0af06fc-b8b0-464e-8b30-8fbc80e673e3",
+  "inscription": {
+    "volume": "9",
+    "index": "16",
+    "pages": "6–7",
+    "location": "On the slab called the Kattivirappabanda at Aletipalle, Madanepalle taluk, Chittoor district.",
+    "city": "Aletipalle",
+    "state": "Andhra Pradesh",
+    "country": "India",
+    "lat": 13.67807,
+    "lng": 78.25451
+  }
+}

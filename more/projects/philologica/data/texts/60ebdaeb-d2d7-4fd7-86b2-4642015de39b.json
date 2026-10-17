@@ -1,0 +1,111 @@
+{
+  "id": "60ebdaeb-d2d7-4fd7-86b2-4642015de39b",
+  "name": "1.7",
+  "language": "e0feea27-693a-4b60-858f-b0f80401d111",
+  "words": [
+    {
+      "id": "a8c68b94-9059-496f-881d-b74c69e94e3e",
+      "lemma": "svasti",
+      "line": 1,
+      "word": 1
+    },
+    {
+      "id": "b264e76b-ca1d-4435-8c14-cdf11e51fea1",
+      "lemma": "šrīmatu",
+      "line": 1,
+      "word": 2
+    },
+    {
+      "id": "d1b5bfe7-7be3-416b-9d23-98b6ca2909e3",
+      "lemma": "nayakīrtti",
+      "line": 1,
+      "word": 3
+    },
+    {
+      "id": "217e456c-37c1-4092-9f49-4d991dee6454",
+      "lemma": "siddʰāṁta",
+      "line": 1,
+      "word": 4
+    },
+    {
+      "id": "a28c8ca5-e85b-4bca-b8b6-463b82bb36cf",
+      "lemma": "ča—kravarttigaḷa",
+      "line": 1,
+      "word": 5
+    },
+    {
+      "id": "bf5eb2f4-ed95-4c09-bebc-c05ecde8dd11",
+      "lemma": "guḍḍa",
+      "line": 2,
+      "word": 1
+    },
+    {
+      "id": "e2ba1262-1b94-49b0-88ae-cf080559df71",
+      "lemma": "ašvadʰyakṣada",
+      "line": 2,
+      "word": 2
+    },
+    {
+      "id": "4ec39ee8-2075-4a33-9336-6b7fcafd3dff",
+      "lemma": "hariyaṇṇa",
+      "line": 3,
+      "word": 1
+    },
+    {
+      "id": "f6b68d75-9336-458a-ac53-c24e092eb9cc",
+      "lemma": "heggaḍe",
+      "line": 3,
+      "word": 2
+    },
+    {
+      "id": "aa0e6721-f045-40c9-812e-beba9fb9b8aa",
+      "lemma": "māḍisi",
+      "line": 3,
+      "word": 3
+    },
+    {
+      "id": "2e3134cc-0477-4376-91be-03912fa255c4",
+      "lemma": "ko—ṭṭa",
+      "line": 3,
+      "word": 4
+    },
+    {
+      "id": "80d47195-c148-4083-92a5-95d70a46efa3",
+      "lemma": "dēvaru",
+      "line": 4,
+      "word": 1
+    },
+    {
+      "id": "aca698e7-e2f0-48a4-b3d5-3dc3826b9ffb",
+      "lemma": "maṁgaḷa",
+      "line": 4,
+      "word": 2
+    },
+    {
+      "id": "e7cafb32-11b3-42a4-8706-e2fbaeb8fd65",
+      "lemma": "mahā",
+      "line": 4,
+      "word": 3
+    },
+    {
+      "id": "c58c1f5b-6b5e-4123-8bd2-8e90f4c4f009",
+      "lemma": "šrī",
+      "line": 4,
+      "word": 4
+    },
+    {
+      "id": "6b0342ac-f733-4fcf-b6e7-91a1a9b81e46",
+      "lemma": "šrī",
+      "line": 4,
+      "word": 5,
+      "punctAfter": "‖"
+    }
+  ],
+  "createdAt": "2026-08-23T19:24:50.035Z",
+  "collectionId": "d3277185-6bfa-4e43-a191-9133dbc08579",
+  "inscription": {
+    "volume": "1",
+    "index": "7",
+    "pages": "8"
+  }
+}

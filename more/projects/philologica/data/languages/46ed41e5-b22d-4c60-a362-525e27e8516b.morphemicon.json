@@ -1,0 +1,24 @@
+{
+  "languageId": "46ed41e5-b22d-4c60-a362-525e27e8516b",
+  "name": "Parji",
+  "morphemes": [
+    {
+      "forms": [
+        {
+          "id": "134692af-6666-4b4a-b736-c4887b7eaf9a",
+          "text": "iṛdi"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "meanings": [
+        {
+          "id": "1cc74ed0-b688-4961-8edb-c55948d1547c",
+          "text": "crab"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "e75f3b4f-1cbe-4d3f-85a9-3d3ec7ea0339"
+    }
+  ]
+}

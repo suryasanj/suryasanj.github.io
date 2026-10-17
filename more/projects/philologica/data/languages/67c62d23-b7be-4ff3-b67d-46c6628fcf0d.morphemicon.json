@@ -1,0 +1,42 @@
+{
+  "languageId": "67c62d23-b7be-4ff3-b67d-46c6628fcf0d",
+  "name": "Kolami",
+  "morphemes": [
+    {
+      "forms": [
+        {
+          "id": "a614c35d-b3b5-4d12-af30-cb5b73a41e81",
+          "text": "ende"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "meanings": [
+        {
+          "id": "b10648f9-d251-4a91-94f7-6d00da006e57",
+          "text": "crab"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "44e670d2-5e96-4f07-98b5-2bcf4e89b124"
+    },
+    {
+      "forms": [
+        {
+          "id": "06d7a5bf-19e8-45eb-b304-c1266d88ae80",
+          "text": "enḍe"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "meanings": [
+        {
+          "id": "d804111a-e785-40df-ab34-fd04b1226e8e",
+          "text": "crab"
+        }
+      ],
+      "derivation": [],
+      "notes": "",
+      "id": "000d9a13-df15-4763-b661-93e6d9d4907c"
+    }
+  ]
+}

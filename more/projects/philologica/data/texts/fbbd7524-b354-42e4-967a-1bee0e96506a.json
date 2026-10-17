@@ -1,0 +1,177 @@
+{
+  "id": "fbbd7524-b354-42e4-967a-1bee0e96506a",
+  "name": "1.6",
+  "language": "e0feea27-693a-4b60-858f-b0f80401d111",
+  "words": [
+    {
+      "id": "841060f9-6e89-444a-8b5d-e3ae057c4957",
+      "lemma": "šrīmatu",
+      "line": 1,
+      "word": 1
+    },
+    {
+      "id": "db02d037-1939-4530-8008-ab1098343930",
+      "lemma": "samastaguṇasaṁpaṁnar",
+      "line": 1,
+      "word": 2
+    },
+    {
+      "id": "7ec00184-b5a2-4179-be45-5fce88a5d8af",
+      "lemma": "appa",
+      "line": 1,
+      "word": 3
+    },
+    {
+      "id": "e0c937ce-36f9-45cd-af5e-26cdbce0e1b5",
+      "lemma": "šrī",
+      "line": 2,
+      "word": 1
+    },
+    {
+      "id": "a5334ee0-18a6-4e7b-b29c-81c161910dd6",
+      "lemma": "mūlasaṁgʰa",
+      "line": 2,
+      "word": 2
+    },
+    {
+      "id": "37a7d138-a216-44e7-9d4a-c2ebcb0d9502",
+      "lemma": "dēsiya",
+      "line": 2,
+      "word": 3
+    },
+    {
+      "id": "040f8b5f-3d58-4d01-96e8-f2df426ce332",
+      "lemma": "gaṇa",
+      "line": 2,
+      "word": 4
+    },
+    {
+      "id": "c4a67292-5738-4328-846f-186761b6e618",
+      "lemma": "postaka",
+      "line": 2,
+      "word": 5
+    },
+    {
+      "id": "2b0bb2bc-3bd8-4f85-9d79-b0c47d306bad",
+      "lemma": "gačʰa",
+      "line": 2,
+      "word": 6
+    },
+    {
+      "id": "e7542ac7-06c9-4bf3-bcb2-94a316e923fa",
+      "lemma": "koṁḍakuṁdānvayada",
+      "line": 3,
+      "word": 1
+    },
+    {
+      "id": "4c00cb35-0988-47b9-a72e-82a3db168e19",
+      "lemma": "heragina",
+      "line": 3,
+      "word": 2
+    },
+    {
+      "id": "dcfb358b-052a-4a73-9a59-5a61a4a148d4",
+      "lemma": "hari—ščāṁdra",
+      "line": 3,
+      "word": 3
+    },
+    {
+      "id": "2b7fb956-4b96-4c8f-9876-3b0fdc401e71",
+      "lemma": "dēvara",
+      "line": 4,
+      "word": 1
+    },
+    {
+      "id": "08a9e153-bf5d-4754-ab39-0bc19146addf",
+      "lemma": "priya",
+      "line": 4,
+      "word": 2
+    },
+    {
+      "id": "a3f7a63d-9a19-4a2f-a725-be389ee6a6b2",
+      "lemma": "guḍḍugaḷ",
+      "line": 4,
+      "word": 3
+    },
+    {
+      "id": "48877fd0-7864-463b-9255-4c351dec67fc",
+      "lemma": "appa",
+      "line": 4,
+      "word": 4
+    },
+    {
+      "id": "3901e570-70ce-498d-9ebb-7d4c066bc2cc",
+      "lemma": "tātaṁ—giya",
+      "line": 4,
+      "word": 5
+    },
+    {
+      "id": "9e6bf673-7221-44e5-afdd-36ab51ca360a",
+      "lemma": "paṭṭaṇada",
+      "line": 5,
+      "word": 1
+    },
+    {
+      "id": "c97453f8-5c44-404d-a753-2e9103a69e58",
+      "lemma": "nakʰaraṁgaḷu",
+      "line": 5,
+      "word": 2
+    },
+    {
+      "id": "d173745a-acd5-46da-8877-521d726df0ec",
+      "lemma": "mā—ḍisida",
+      "line": 5,
+      "word": 3
+    },
+    {
+      "id": "b6bc243c-861d-4326-97eb-4b2855079ec5",
+      "lemma": "šrī",
+      "line": 6,
+      "word": 1
+    },
+    {
+      "id": "b97e605a-7098-42a4-ad8c-d29ba4d3db8e",
+      "lemma": "šāṁtinātʰa",
+      "line": 6,
+      "word": 2
+    },
+    {
+      "id": "76991b00-8831-4904-9261-094d3c2f15b5",
+      "lemma": "dēvaru",
+      "line": 6,
+      "word": 3
+    },
+    {
+      "id": "6be63e36-c72f-49d0-b665-93c468c233cf",
+      "lemma": "maṁgaḷa",
+      "line": 7,
+      "word": 1
+    },
+    {
+      "id": "b24f9f71-033d-48d5-9a39-d0c9cc35b31a",
+      "lemma": "mahā",
+      "line": 7,
+      "word": 2
+    },
+    {
+      "id": "745bf2a1-998b-4ce7-814f-231e9c8374fc",
+      "lemma": "šrī",
+      "line": 7,
+      "word": 3
+    },
+    {
+      "id": "9a2d4748-0cf3-4900-94b2-5c028a4cd8c8",
+      "lemma": "šrī",
+      "line": 7,
+      "word": 4,
+      "punctAfter": "‖"
+    }
+  ],
+  "createdAt": "2026-08-23T19:22:50.537Z",
+  "collectionId": "d3277185-6bfa-4e43-a191-9133dbc08579",
+  "inscription": {
+    "volume": "1",
+    "index": "6",
+    "pages": "7–8"
+  }
+}

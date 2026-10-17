@@ -1,0 +1,62 @@
+{
+  "id": "53f27239-4660-4426-ab38-417e1d907bd6",
+  "name": "1.5",
+  "language": "e0feea27-693a-4b60-858f-b0f80401d111",
+  "words": [
+    {
+      "id": "feee0e93-f5f4-4e89-975d-e4f7e2f2e0b1",
+      "lemma": "manmata",
+      "line": 1,
+      "word": 1
+    },
+    {
+      "id": "ec50cbbd-d018-4571-b3c2-9de527700416",
+      "lemma": "starada",
+      "line": 1,
+      "word": 2
+    },
+    {
+      "id": "31d709d2-353c-4521-b485-f1a70eab2254",
+      "lemma": "karti—ka",
+      "line": 1,
+      "word": 3
+    },
+    {
+      "id": "4202a34c-5f83-43ef-9a4f-f57fe297fbf1",
+      "lemma": "su",
+      "line": 2,
+      "word": 1
+    },
+    {
+      "id": "34200614-6ae2-4c9e-9455-e73b3122f2a4",
+      "lemma": "1",
+      "line": 2,
+      "word": 2
+    },
+    {
+      "id": "0fb87559-dfab-4e67-a649-b30bdcc55029",
+      "lemma": "lū",
+      "line": 2,
+      "word": 3
+    },
+    {
+      "id": "5561292f-68bb-4d92-8446-5a935dc5d888",
+      "lemma": "bʰūmar",
+      "line": 3,
+      "word": 1
+    },
+    {
+      "id": "aa519ef4-2267-405e-ae2e-028a0848bcff",
+      "lemma": "sisiti",
+      "line": 3,
+      "word": 2
+    }
+  ],
+  "createdAt": "2026-08-23T19:21:32.917Z",
+  "collectionId": "d3277185-6bfa-4e43-a191-9133dbc08579",
+  "inscription": {
+    "volume": "1",
+    "index": "5",
+    "pages": "7"
+  }
+}

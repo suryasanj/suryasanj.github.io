@@ -1,0 +1,162 @@
+{
+  "languageId": "87fba5d7-9feb-48a9-b72f-66eca63fa929",
+  "name": "Tamil",
+  "morphemes": [
+    {
+      "id": "0e8f06de-dcc7-44ea-9d69-aadbe7cce67d",
+      "forms": [
+        {
+          "id": "9feef39a-ee47-4bf1-bccd-dd839a6204fe",
+          "text": "ňaňňai̯"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "meanings": [
+        {
+          "id": "17ce3120-bf4e-4714-890b-f758e8180257",
+          "text": "delirium"
+        }
+      ],
+      "derivation": [],
+      "notes": ""
+    },
+    {
+      "id": "cc19d64f-376a-4a38-9508-7185981d2933",
+      "forms": [
+        {
+          "id": "40cc5ba9-6db8-4298-9b2f-61a124c2e623",
+          "text": "ňaṇṭu"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "meanings": [
+        {
+          "id": "dbc4a1ec-79a5-4130-b0ab-ed7d3077758f",
+          "text": "crab"
+        },
+        {
+          "id": "cdde0618-b32d-4ade-a54f-a947d5bcc24d",
+          "text": "lobster"
+        },
+        {
+          "id": "9423ca7f-3699-4ed2-b691-14a89b82dd83",
+          "text": "Cancer in the Zodiac"
+        }
+      ],
+      "derivation": [],
+      "notes": ""
+    },
+    {
+      "id": "1f92cde8-5d33-4c90-974e-e5811897dc33",
+      "forms": [
+        {
+          "id": "030fab5e-424a-4aa1-8c69-175b0d9a7a86",
+          "text": "ňeṇṭu"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "meanings": [
+        {
+          "id": "5d591385-3442-464f-98e2-a21da601343f",
+          "text": "crab"
+        },
+        {
+          "id": "b73c4f3b-7182-441d-a071-633c962b4e2e",
+          "text": "Cancer in the Zodiac"
+        }
+      ],
+      "derivation": [],
+      "notes": ""
+    },
+    {
+      "id": "f101f276-52bd-4f04-bb1e-e8e98f79d48a",
+      "forms": [
+        {
+          "id": "40e80ca4-d6bf-43a8-979b-1bd73e20cc18",
+          "text": "naṇṭu"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "meanings": [
+        {
+          "id": "5420b08a-9e22-4fa0-b9cf-491481f96459",
+          "text": "crab"
+        },
+        {
+          "id": "03ac4799-f7d4-441e-9281-2c83b7e6b963",
+          "text": "lobster"
+        },
+        {
+          "id": "461b885f-25be-4e19-a39f-b3c0254143f8",
+          "text": "Cancer in the Zodiac"
+        }
+      ],
+      "derivation": [
+        {
+          "morphemeId": "cc19d64f-376a-4a38-9508-7185981d2933",
+          "formId": "40cc5ba9-6db8-4298-9b2f-61a124c2e623",
+          "text": "ňaṇṭu"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "37daedfa-ffc6-4761-b30f-953b222d8404",
+      "forms": [
+        {
+          "id": "d4267809-8c0f-44bc-933d-010e1a6e374b",
+          "text": "naḷḷi"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "meanings": [
+        {
+          "id": "afe1399c-0c6e-431f-92c3-055e3fa7531e",
+          "text": "crab"
+        },
+        {
+          "id": "6f25ac51-d5d3-4395-a0e0-25f29bd9c080",
+          "text": "lobster"
+        }
+      ],
+      "derivation": [
+        {
+          "protoMorphemeId": "31b84906-eae8-45f2-a305-ae904183b420",
+          "formId": "dd1e8941-6a8d-4b88-b877-423e1eb6821a",
+          "text": "naḷḷi",
+          "meaningId": "fb39d72b-ad53-416d-ac7d-53569a615326"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "7b1b5cb5-6b9d-4d94-b829-268f36171c9f",
+      "forms": [
+        {
+          "id": "30ba5eb5-3909-4eca-9edc-568d81c05f46",
+          "text": "naḷir"
+        }
+      ],
+      "partOfSpeech": "noun",
+      "meanings": [
+        {
+          "id": "ea5ab1ff-fb3c-4d0e-9e50-81953671c3cd",
+          "text": "crab"
+        },
+        {
+          "id": "43452f99-5703-4157-901f-92d066c88b41",
+          "text": "lobster"
+        }
+      ],
+      "derivation": [
+        {
+          "protoMorphemeId": "a8dc9858-5e7f-4173-a991-ad44e9a78860",
+          "formId": "a4445c18-8a73-4505-bbca-32f6dc5d8e95",
+          "text": "naḷḷir",
+          "meaningId": "8aad4348-f40d-4f37-ac7c-2678ce2f83d4"
+        }
+      ],
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "ae9ecc41-e0cd-4dab-945a-734c5e0f6342",
+  "name": "1.4",
+  "language": "e0feea27-693a-4b60-858f-b0f80401d111",
+  "words": [
+    {
+      "id": "f82a42e6-503d-42e1-8d94-d1155a7a81b4",
+      "lemma": "svasti",
+      "line": 1,
+      "word": 1
+    },
+    {
+      "id": "21506221-e566-4975-aa5d-c291cb50fcf4",
+      "lemma": "šrī",
+      "line": 1,
+      "word": 2
+    },
+    {
+      "id": "6e2198ee-71fd-4661-9f9d-9028e9f41b37",
+      "lemma": "mūlasaṁgʰa",
+      "line": 1,
+      "word": 3
+    },
+    {
+      "id": "f4f637c7-4592-402f-b145-dac0dead5982",
+      "lemma": "dēsiyagaṇa",
+      "line": 1,
+      "word": 4
+    },
+    {
+      "id": "a4c2074c-dad8-40e2-a6c6-f1af1bb30ba6",
+      "lemma": "pustakagaččʰa",
+      "line": 1,
+      "word": 5
+    },
+    {
+      "id": "76f730a1-d6ce-4f26-9228-2fbbfa218aa2",
+      "lemma": "koṁḍakuṁdānva—yada",
+      "line": 1,
+      "word": 6
+    },
+    {
+      "id": "00a6b334-2c59-41bc-a2cc-2c303fa78c7a",
+      "lemma": "tātaṁgiya",
+      "line": 2,
+      "word": 1
+    },
+    {
+      "id": "3c2e335c-ad0a-4a86-9649-3c1257bdb192",
+      "lemma": "šrī",
+      "line": 2,
+      "word": 2
+    },
+    {
+      "id": "92120b79-2013-43c6-bf9d-ead9b0b617df",
+      "lemma": "māgʰaṇaṁdi",
+      "line": 2,
+      "word": 3
+    },
+    {
+      "id": "0b595208-76b0-40ba-a431-470bb378f35b",
+      "lemma": "bʰaṭṭārakadē[...]",
+      "line": 2,
+      "word": 4
+    },
+    {
+      "id": "d09aa913-cf51-44a8-9e28-47b039858e5b",
+      "lemma": "šāṁtinātʰa",
+      "line": 3,
+      "word": 1
+    },
+    {
+      "id": "c1eb9d5c-3b0a-4bf6-93c7-6116b527813f",
+      "lemma": "dēvara",
+      "line": 3,
+      "word": 2
+    },
+    {
+      "id": "56cab413-3639-46dd-bae7-2a6f465f509c",
+      "lemma": "pratiṣṭʰeya",
+      "line": 3,
+      "word": 3
+    },
+    {
+      "id": "6149806d-61c2-4aa4-aba0-b371b5a5f33a",
+      "lemma": "māḍidaru",
+      "line": 3,
+      "word": 4
+    }
+  ],
+  "createdAt": "2026-07-31T23:38:42.911Z",
+  "collectionId": "d3277185-6bfa-4e43-a191-9133dbc08579",
+  "inscription": {
+    "volume": "1",
+    "index": "4",
+    "pages": "7"
+  }
+}

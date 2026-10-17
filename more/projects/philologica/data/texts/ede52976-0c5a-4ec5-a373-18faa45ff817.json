@@ -1,0 +1,274 @@
+{
+  "id": "ede52976-0c5a-4ec5-a373-18faa45ff817",
+  "name": "1.155",
+  "language": "af23c1a8-ad26-4165-945e-cc05c62f2d67",
+  "words": [
+    {
+      "id": "cc77fe22-6ec1-48ed-9582-97502e6fb755",
+      "lemma": "svasti",
+      "line": 1,
+      "word": 1
+    },
+    {
+      "id": "c5ca8520-e0e3-4bbc-946d-a0efb051fda0",
+      "lemma": "šrī",
+      "line": 1,
+      "word": 2,
+      "punctAfter": "‖"
+    },
+    {
+      "id": "6fd11b83-a319-4cd6-bdc6-c76b76c3447c",
+      "lemma": "pāṇḍyān",
+      "line": 1,
+      "word": 3
+    },
+    {
+      "id": "4ff7eef2-7cbf-4831-81c7-deaca712e652",
+      "lemma": "daṇḍēna",
+      "line": 1,
+      "word": 4
+    },
+    {
+      "id": "64012835-d29e-425a-a5a4-5ff980cb77f5",
+      "lemma": "ǰitvā",
+      "line": 1,
+      "word": 5
+    },
+    {
+      "id": "7c1818ec-2397-44b8-a6b2-898daa334af9",
+      "lemma": "pračurašāramučā",
+      "line": 1,
+      "word": 6
+    },
+    {
+      "id": "a35e08c0-91ea-4eb4-bcb5-ba85c79ea52f",
+      "lemma": "pašča",
+      "line": 1,
+      "word": 7
+    },
+    {
+      "id": "beb7fd76-f7de-4423-b563-2e93286303bd",
+      "lemma": "paščānana",
+      "line": 1,
+      "word": 8
+    },
+    {
+      "id": "380aa476-2b3c-43b6-a977-6f5b6145a988",
+      "lemma": "šrīḥ",
+      "line": 1,
+      "word": 9
+    },
+    {
+      "id": "4b1465e7-71b1-4768-be95-52490ea2e099",
+      "lemma": "dagdʰvā",
+      "line": 1,
+      "word": 10
+    },
+    {
+      "id": "2b98ba57-520f-4647-9000-e2036cc1b2a3",
+      "lemma": "kōrggāradurggaṁn",
+      "line": 1,
+      "word": 11
+    },
+    {
+      "id": "a9a33dfe-383d-4b4f-bfba-52580270f5bd",
+      "lemma": "tr̩ṇam",
+      "line": 1,
+      "word": 12
+    },
+    {
+      "id": "95700138-4d5a-4669-8372-d3c7c27f9e39",
+      "lemma": "iva",
+      "line": 1,
+      "word": 13
+    },
+    {
+      "id": "3256c0c3-5af1-44f2-aa79-850865d9549d",
+      "lemma": "yatʰā",
+      "line": 1,
+      "word": 14
+    },
+    {
+      "id": "a0738266-a2b7-4f40-ac50-5b0a5d5ae229",
+      "lemma": "kʰāṇḍavam",
+      "line": 2,
+      "word": 1
+    },
+    {
+      "id": "e4c37903-8639-4fdb-bf8c-acc4f779ad2a",
+      "lemma": "pāṇḍusūnuḥ",
+      "line": 2,
+      "word": 2
+    },
+    {
+      "id": "d4002392-711e-4a64-ba26-40f76e3dcaaf",
+      "lemma": "[|]",
+      "line": 2,
+      "word": 3
+    },
+    {
+      "id": "5df02ee3-6153-4472-b9c4-7f2612ead9f5",
+      "lemma": "piṣṭvā",
+      "line": 2,
+      "word": 4
+    },
+    {
+      "id": "4955f1af-4040-42c9-bab8-735308738bd4",
+      "lemma": "tat",
+      "line": 2,
+      "word": 5
+    },
+    {
+      "id": "0ed0e6c7-1001-44d6-b78e-e06912d4061d",
+      "lemma": "kēraḷāṁnām",
+      "line": 2,
+      "word": 6
+    },
+    {
+      "id": "4a60eeac-6c66-449d-8755-bf466622a733",
+      "lemma": "balamatibahaḷam",
+      "line": 2,
+      "word": 7
+    },
+    {
+      "id": "4b301add-dddd-4e30-bb76-5ee10caff566",
+      "lemma": "šrīkulōttuṁgačōḷaš",
+      "line": 2,
+      "word": 8
+    },
+    {
+      "id": "1457443f-07dc-4b9b-86a1-4f9e91881242",
+      "lemma": "čakrē",
+      "line": 2,
+      "word": 9
+    },
+    {
+      "id": "fe1a0eb8-b8f2-4793-a3d7-c56bba1da59a",
+      "lemma": "šakrapratāpas",
+      "line": 2,
+      "word": 10
+    },
+    {
+      "id": "7391dd81-b550-43df-ba9e-59643d4ac8ba",
+      "lemma": "tribʰuvanaviǰayastam·bʰamam·bʰōdʰitīrē",
+      "line": 2,
+      "word": 11
+    },
+    {
+      "id": "c8e6350e-0831-4247-8162-a6faac73161f",
+      "lemma": "[‖]",
+      "line": 2,
+      "word": 12
+    },
+    {
+      "id": "40b68b7c-0262-448e-b068-8cd2ccec3577",
+      "lemma": "puṇyē",
+      "line": 3,
+      "word": 1
+    },
+    {
+      "id": "16bfd518-a66a-42b2-9bc2-9c073b4d48e1",
+      "lemma": "saṁhyādrišr̩ṁgō",
+      "line": 3,
+      "word": 2
+    },
+    {
+      "id": "c5b429d6-d978-4116-8fd9-1ba440943540",
+      "lemma": "tribʰuvanaviǰayastam·bʰamam·bʰōdʰipārē",
+      "line": 3,
+      "word": 3
+    },
+    {
+      "id": "3c3216aa-1e84-423a-a0ba-b594d8293c32",
+      "lemma": "svaččʰandam",
+      "line": 3,
+      "word": 4
+    },
+    {
+      "id": "024c75ae-9322-4ad5-94a4-100a02944711",
+      "lemma": "pārasīnāntaruṇayuvatibʰirggīyatē",
+      "line": 3,
+      "word": 5
+    },
+    {
+      "id": "fac48a12-be16-4d6a-bc92-1cfadc136624",
+      "lemma": "yasta",
+      "line": 3,
+      "word": 6
+    },
+    {
+      "id": "cb85f036-a412-45d4-a95b-be9e1f58a6c5",
+      "lemma": "kīrttiḥ",
+      "line": 3,
+      "word": 7
+    },
+    {
+      "id": "2a61d8f6-6ad4-4e37-92d6-947fdb7e385b",
+      "lemma": "[|]",
+      "line": 3,
+      "word": 8
+    },
+    {
+      "id": "68ff662e-d8a8-4149-99a8-a44d95dcdc58",
+      "lemma": "sa",
+      "line": 4,
+      "word": 1
+    },
+    {
+      "id": "0b306b8c-258d-4ee3-8c09-f1fd3ae0ac2f",
+      "lemma": "šrīmānastašatruḥ",
+      "line": 4,
+      "word": 2
+    },
+    {
+      "id": "c57f51dd-315b-4261-a671-1e8b5402b607",
+      "lemma": "prabalabalabʰarai̯ḥ",
+      "line": 4,
+      "word": 3
+    },
+    {
+      "id": "006d9207-eb5d-42ad-9508-3260bc7fbc2f",
+      "lemma": "pašča",
+      "line": 4,
+      "word": 4
+    },
+    {
+      "id": "524714e7-ddb1-41cc-9bbe-12990a83b9a0",
+      "lemma": "pāṇḍyānviǰitya",
+      "line": 4,
+      "word": 5
+    },
+    {
+      "id": "d56138b4-5a83-4c57-bf35-39a432989ca7",
+      "lemma": "kṣubʰyat",
+      "line": 4,
+      "word": 6
+    },
+    {
+      "id": "98415aa9-7630-40fd-9443-679cf3ba8dfa",
+      "lemma": "kṣmāpālačakram",
+      "line": 4,
+      "word": 7
+    },
+    {
+      "id": "610d8481-25c4-4f01-b762-431b5fce48be",
+      "lemma": "savidʰiṁkamakarōččʰrīkulōttuṁgačōḷaḥ",
+      "line": 4,
+      "word": 8,
+      "punctAfter": "‖"
+    }
+  ],
+  "createdAt": "2026-09-05T12:22:32.964Z",
+  "collectionId": "d0af06fc-b8b0-464e-8b30-8fbc80e673e3",
+  "inscription": {
+    "volume": "1",
+    "index": "1",
+    "pages": "2",
+    "lat": 11.39995,
+    "lng": 79.69469,
+    "city": "Chidambaram",
+    "state": "Tamil Nadu",
+    "country": "India"
+  },
+  "script": "gran"
+}

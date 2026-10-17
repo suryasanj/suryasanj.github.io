@@ -1,0 +1,122 @@
+{
+  "id": "a5d4e313-f4ae-4e22-af57-f1d4bf92365e",
+  "name": "9.15",
+  "language": "e0feea27-693a-4b60-858f-b0f80401d111",
+  "words": [
+    {
+      "id": "9fa65f90-5f31-409c-8146-56451ef885c4",
+      "lemma": "svasti",
+      "line": 1,
+      "word": 1
+    },
+    {
+      "id": "ae0db2f7-3ff0-43d5-a1d7-7bd6f1624aa9",
+      "lemma": "šrī",
+      "line": 1,
+      "word": 2
+    },
+    {
+      "id": "8d4a4ce3-2343-441c-ab2a-25baab1929d4",
+      "lemma": "[‖]",
+      "line": 1,
+      "word": 3
+    },
+    {
+      "id": "b91aa6be-7033-4e9b-aad0-bbd13dc0ea9b",
+      "lemma": "švastyanēkasamara—gaṁgʰaṭṭnōpaladdʰaǰayala—kṣimīsamāliŋgetavakṣa—stala",
+      "line": 1,
+      "word": 4
+    },
+    {
+      "id": "515c0e06-dd34-4f55-9275-730a87926860",
+      "lemma": "manuǰatriṇē—tra",
+      "line": 4,
+      "word": 1
+    },
+    {
+      "id": "84e8bc5c-e0d6-41bb-86a9-a7ac99f3aed6",
+      "lemma": "šrīvaydumbama—hārā[ǰa]",
+      "line": 5,
+      "word": 1
+    },
+    {
+      "id": "081bec60-0c70-4ef4-bb6a-ab2f808db593",
+      "lemma": "pritʰuvīrā—[ǰyaṁ]",
+      "line": 6,
+      "word": 1
+    },
+    {
+      "id": "53c243ab-dcbd-4e15-a25b-b469db5bb58c",
+      "lemma": "geyye",
+      "line": 7,
+      "word": 1
+    },
+    {
+      "id": "a6b52e09-ec43-4a5b-b7eb-276174a56207",
+      "lemma": "pāḍeyya—ra",
+      "line": 7,
+      "word": 2
+    },
+    {
+      "id": "871a73db-4c5e-4e6d-bd8c-967594bf16bf",
+      "lemma": "pulikāma",
+      "line": 8,
+      "word": 1
+    },
+    {
+      "id": "6f57262e-d074-499f-8279-daf5268b4c61",
+      "lemma": "tuṟuva[m",
+      "line": 9,
+      "word": 1
+    },
+    {
+      "id": "e36be606-4bd9-402e-9914-15f87dd16e7f",
+      "lemma": "bi]ḍisi",
+      "line": 9,
+      "word": 2
+    },
+    {
+      "id": "889176c2-9d5f-4704-9b60-a377e777ba3d",
+      "lemma": "suralōkakke",
+      "line": 10,
+      "word": 1
+    },
+    {
+      "id": "cfb383c5-2e1f-45ae-a8d2-09f78386f65d",
+      "lemma": "pōdār",
+      "line": 10,
+      "word": 2
+    },
+    {
+      "id": "6e9ccd84-1fdc-494d-b2f9-6e34fdfea530",
+      "lemma": "gaŋgāčā—ri",
+      "line": 11,
+      "word": 1
+    },
+    {
+      "id": "1d80bdbe-fa72-4143-90d7-83884417905c",
+      "lemma": "besāni—gada",
+      "line": 12,
+      "word": 1
+    },
+    {
+      "id": "b297629d-c3a2-40a2-8968-55c9b06570d7",
+      "lemma": "[‖]",
+      "line": 13,
+      "word": 1
+    }
+  ],
+  "createdAt": "2026-09-05T13:29:29.306Z",
+  "collectionId": "d0af06fc-b8b0-464e-8b30-8fbc80e673e3",
+  "inscription": {
+    "volume": "9",
+    "index": "15",
+    "pages": "6",
+    "lat": 13.55149,
+    "lng": 78.47709,
+    "city": "Madanapalle",
+    "state": "Andhra Pradesh",
+    "country": "India",
+    "location": "On a slab set up in a field of the village Chippili, close to Chippili-Vempalle road, Madanapalle taluk, Chittoor district."
+  }
+}
