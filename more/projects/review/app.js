@@ -72,16 +72,30 @@ function page(title, right, ...kids) {
   $('main').replaceChildren(...kids.flat().filter(Boolean)); $('bar').hidden = true;
 }
 const bar = (...b) => { $('bar').replaceChildren(...b); $('bar').hidden = false; };
-const picker = (text, cls, then) => { const i = make('input', { type: 'file', hidden: true, multiple: true, onchange: async () => { if (!i.files[0]) return; b.disabled = true; b.textContent = 'Opening…'; try { let got; const fs = [...i.files]; for (const [n, f] of fs.entries()) got = await openPack(f, (p) => { b.textContent = `Opening${fs.length > 1 ? ` ${n + 1} of ${fs.length}` : ''}… ${p}%`; }); if (got && got.of) { b.disabled = false; b.textContent = text; i.value = ''; return alert(`${got.got} of ${got.of} pieces of the dictionaries are on your phone. Open the others too.`); } if (got) { say(got === 'books' ? 'The dictionaries are on your phone.' : 'Opened.'); return then && got === 'books' ? then() : start(); } } catch (e) { alert(e.message); } b.disabled = false; b.textContent = text; i.value = ''; } }), b = btn(text, () => i.click(), cls); return make('div', {}, i, b); };
+/* any of the files, in any order, together or one by one; what goes wrong is written under the button */
+function picker(text, cls, then) {
+  const note = make('p', { className: 'err' }), b = btn(text, () => i.click(), cls), i = make('input', { type: 'file', hidden: true, multiple: true, onchange: async () => {
+    const fs = [...i.files], wrong = []; if (!fs.length) return; let any = null, left = ''; b.disabled = true; note.textContent = '';
+    for (const [n, f] of fs.entries()) {
+      const label = `Opening${fs.length > 1 ? ` ${n + 1} of ${fs.length}` : ''}…`; b.textContent = label;
+      try { const got = await openPack(f, (p) => { b.textContent = `${label} ${p}%`; }); if (got && got.of) left = `${got.got} of ${got.of} pieces of the dictionaries are on your phone. Open the others too.`; else if (got) { any = got === 'books' && any !== true ? got : true; if (got === 'books') left = ''; } }
+      catch (e) { wrong.push(`${f.name} (${(f.size / 1e6).toFixed(1)} MB): ${e.message || e.name || e}`); }
+    }
+    b.disabled = false; b.textContent = text; i.value = ''; const t = [...wrong, left].filter(Boolean).join(' ');
+    if (any === true || (any && head)) { if (t) alert(t); else say(any === true ? 'Opened.' : 'The dictionaries are on your phone.'); return then && any === 'books' ? then() : start(); }
+    note.textContent = t || (any ? 'The dictionaries are on your phone. Now open Philologica.pack.' : 'Nothing was opened.');
+  } });
+  return make('div', {}, i, b, note);
+}
 async function start() {
   back = null;
-  if (!head) return page('Review', '', make('h1', { textContent: 'Review on your phone' }), make('p', { textContent: 'Open the review file that your Mac put in iCloud Drive, in the folder Philologica Review. This is needed once; after that the page works without a network.' }), picker('Open the review file', 'go'),
+  if (!head) return page('Review', '', make('h1', { textContent: 'Review on your phone' }), make('p', { textContent: 'Tap the button, then Choose Files, and find Philologica.pack where you saved it. Tap it, then tap Open at the top right. You can choose the dictionaries at the same time. This is needed once; after that the page works without a network.' }), picker('Open the review file', 'go'),
     matchMedia('(display-mode: standalone)').matches || navigator.standalone ? null : make('p', { className: 'm', textContent: 'First add this page to your Home Screen (Share, then Add to Home Screen) and open it from there: the file is kept separately for each.' }));
   if (!keys) keys = await get('kv', 'keys');
   if (keys) try { await unlock(); return home(); } catch { keys = null; await drop('kv', 'keys'); }
   const w = make('input', { type: 'password', autocomplete: 'current-password', id: 'pw' }), stay = make('input', { type: 'checkbox' }), err = make('p', { className: 'err' }), b = make('button', { type: 'submit', className: 'go', textContent: 'Unlock' });
   const f = make('form', { onsubmit: async (e) => { e.preventDefault(); b.disabled = true; b.textContent = 'Unlocking…'; err.textContent = '';
-    try { keys = await keysFrom(w.value, head); await unlock(); if (stay.checked) await put('kv', 'keys', keys); w.value = ''; home(); } catch { keys = null; err.textContent = 'That password does not open the file.'; b.disabled = false; b.textContent = 'Unlock'; w.select(); } } },
+    try { keys = await keysFrom(w.value, head); await unlock(); if (stay.checked) await put('kv', 'keys', keys); w.value = ''; home(); } catch (x) { keys = null; err.textContent = x.message === 'locked' ? 'That password does not open the file.' : `The file could not be read: ${x.name} ${x.message}`; b.disabled = false; b.textContent = 'Unlock'; w.select(); } } },
     make('p', {}, make('label', { htmlFor: 'pw', textContent: 'Password' })), w, make('label', { className: 'tick' }, stay, 'Stay unlocked on this phone'), err, b);
   page('Review', '', f); w.focus();
 }
@@ -225,6 +239,7 @@ function analysis() {
   bar(btn('More', more), btn('Accept', () => accept(false), 'go'), btn('Later', () => later())); scrollTo(0, y);
 }
 
+for (const k of ['error', 'unhandledrejection']) addEventListener(k, (e) => { const x = e.reason || e.error || e; $('main').prepend(make('p', { className: 'err', textContent: `Something went wrong: ${x.name || ''} ${x.message || x}` })); });
 (async () => {
   try { db = await open(); head = await get('kv', 'head'); bookHead = await get('kv', 'books'); await new Promise((ok, no) => { const r = db.transaction('answers').objectStore('answers').openCursor(); r.onsuccess = () => { const c = r.result; if (!c) return ok(); answers.set(c.key, c.value); c.continue(); }; r.onerror = no; }); await start(); }
   catch (e) { page('Review', '', make('p', { className: 'err', textContent: 'This browser cannot keep the review file: ' + e.message })); }
