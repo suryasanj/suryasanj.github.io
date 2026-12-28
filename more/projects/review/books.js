@@ -10,12 +10,14 @@ async function bpart(name) {
 async function openBooks(file, h, start, told) {
   if (head && h.salt !== head.salt) throw new Error('These dictionaries were made with another password than the review file. Open the newer review file first.');
   const all = Object.entries(h.parts), end = Math.max(...all.map(([, [a, n]]) => a + n)); if (file.size < start + end) throw new Error('The file has not all arrived yet. Open it in Files first, then try again.');
-  await drop('kv', 'books'); bookHead = B = null; kept.clear(); often.clear(); await tx('books', 'readwrite', (o) => { o.clear(); });
+  const was = h.piece && await get('kv', 'pieces'), on = was && was.made === h.made ? was : { made: h.made, got: [] }; // large files can come in pieces, in any order
+  if (!on.got.length) { await drop('kv', 'books'); bookHead = B = null; kept.clear(); often.clear(); await tx('books', 'readwrite', (o) => { o.clear(); }); }
   for (let n = 0; n < all.length;) { // some megabytes at a time: a phone has little memory
     const from = all[n][1][0]; let to = from, m = n; while (m < all.length && to - from < 6e6) to = all[m][1][0] + all[m++][1][1];
     const b = await file.slice(start + from, start + to).arrayBuffer(); await tx('books', 'readwrite', (o) => { for (const [name, [a, k]] of all.slice(n, m)) o.put(b.slice(a - from, a - from + k), name); }); n = m; told(Math.round(100 * n / all.length));
   }
-  const { parts, taken, ...few } = h; await put('kv', 'books', few); bookHead = few;
+  if (h.piece) { on.got = [...new Set([...on.got, h.piece[0]])]; await put('kv', 'pieces', on); if (on.got.length < h.piece[1]) return on.got.length; }
+  await drop('kv', 'pieces'); const { parts, taken, piece, ...few } = h; await put('kv', 'books', few); bookHead = few; return true;
 }
 async function readyBooks() { if (!B && bookHead) B = await bpart('about'); return B; }
 

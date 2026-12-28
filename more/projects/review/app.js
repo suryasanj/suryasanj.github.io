@@ -36,7 +36,7 @@ async function openPack(file, told = () => {}) {
   if (new TextDecoder().decode(first.subarray(0, nl)) !== 'PHILOLOGICA' || end < 0) throw new Error('That is not one of the review files. They are called Philologica.pack and Dictionaries.pack.');
   const h = JSON.parse(new TextDecoder().decode(first.subarray(nl + 1, end)));
   if (h.format !== 1) throw new Error('This file needs a newer version of the page.');
-  if (h.kind === 'books') { await openBooks(file, h, end + 1, told); return 'books'; }
+  if (h.kind === 'books') { const got = await openBooks(file, h, end + 1, told); return got === true ? 'books' : { got, of: h.piece[1] }; }
   if (head && h.made < head.made && !confirm('This file is older than the one you have. Use it all the same?')) return false;
   const all = Object.values(h.parts), size = all.length ? Math.max(...all.map(([a, n]) => a + n)) : 0;
   if (file.size < end + 1 + size) throw new Error('The file has not all arrived yet. Open it in Files first, then try again.');
@@ -72,7 +72,7 @@ function page(title, right, ...kids) {
   $('main').replaceChildren(...kids.flat().filter(Boolean)); $('bar').hidden = true;
 }
 const bar = (...b) => { $('bar').replaceChildren(...b); $('bar').hidden = false; };
-const picker = (text, cls, then) => { const i = make('input', { type: 'file', hidden: true, onchange: async () => { if (!i.files[0]) return; b.disabled = true; b.textContent = 'Opening…'; try { const got = await openPack(i.files[0], (p) => { b.textContent = `Opening… ${p}%`; }); if (got) { say(got === 'books' ? 'The dictionaries are on your phone.' : 'Opened.'); return then && got === 'books' ? then() : start(); } } catch (e) { alert(e.message); } b.disabled = false; b.textContent = text; i.value = ''; } }), b = btn(text, () => i.click(), cls); return make('div', {}, i, b); };
+const picker = (text, cls, then) => { const i = make('input', { type: 'file', hidden: true, multiple: true, onchange: async () => { if (!i.files[0]) return; b.disabled = true; b.textContent = 'Opening…'; try { let got; const fs = [...i.files]; for (const [n, f] of fs.entries()) got = await openPack(f, (p) => { b.textContent = `Opening${fs.length > 1 ? ` ${n + 1} of ${fs.length}` : ''}… ${p}%`; }); if (got && got.of) { b.disabled = false; b.textContent = text; i.value = ''; return alert(`${got.got} of ${got.of} pieces of the dictionaries are on your phone. Open the others too.`); } if (got) { say(got === 'books' ? 'The dictionaries are on your phone.' : 'Opened.'); return then && got === 'books' ? then() : start(); } } catch (e) { alert(e.message); } b.disabled = false; b.textContent = text; i.value = ''; } }), b = btn(text, () => i.click(), cls); return make('div', {}, i, b); };
 async function start() {
   back = null;
   if (!head) return page('Review', '', make('h1', { textContent: 'Review on your phone' }), make('p', { textContent: 'Open the review file that your Mac put in iCloud Drive, in the folder Philologica Review. This is needed once; after that the page works without a network.' }), picker('Open the review file', 'go'),
