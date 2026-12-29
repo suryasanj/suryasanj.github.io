@@ -30,8 +30,8 @@ function span(rows, w) { // the rows that begin with w, by halves: they are sort
 }
 async function byWord(src, t) { // [exact places], [places that begin so]
   const typed = t.trim().toLowerCase().normalize('NFC').replace(/^[-*]+|[-*]+$/g, ''), f = bare(typed), marks = !/^[\x20-\x7e]*$/.test(typed); if (!f) return [[], []];
-  const like = marks ? typed.replace(/r̥/g, 'r̩').replace(/ṃ/g, 'ṁ').replace(/ɛ/g, 'ε') : null, one = new Set(), more = new Set();
-  for (const [fold, forms] of span((await bpart(`k/${src}/${shard(f)}`)) || [], f)) for (const [form, at] of forms) if (!like || form.startsWith(like) || (src === 'mw' && fold === f)) for (const o of at) (like ? form === like || (src === 'mw' && fold === f) : fold === f) ? one.add(o) : more.add(o);
+  const like = marks ? typed.replace(/r̥/g, 'r̩').replace(/ṃ/g, 'ṁ').replace(/ɛ/g, 'ε') : null, one = new Set(), more = new Set(), said = (x) => (src === 'cdial' ? x.normalize('NFD').replace(/\u0301/g, '').normalize('NFC') : x), want = like && said(like); // Turner's accents need not be typed
+  for (const [fold, forms] of span((await bpart(`k/${src}/${shard(f)}`)) || [], f)) for (const [form, at] of forms) if (!like || said(form).startsWith(want) || (src === 'mw' && fold === f)) for (const o of at) (like ? said(form) === want || (src === 'mw' && fold === f) : fold === f) ? one.add(o) : more.add(o);
   return [[...one].sort((a, b) => a - b), [...more].filter((o) => !one.has(o)).sort((a, b) => a - b)];
 }
 async function byMeaning(src, t) { // every word, the last as a beginning
@@ -73,19 +73,28 @@ async function tuluCard(id) {
 }
 
 /* ---- entries a derivation can name, as on the Mac: {src, id, form, gloss, at (the page), hom} */
-const CITED = ['mw', 'kittel', 'gundert'];
+const CITED = ['mw', 'cdial', 'kittel', 'gundert'];
+const PLAIN = { H: 'Hindi', M: 'Marathi', P: 'Panjabi', B: 'Bengali', G: 'Gujarati', Or: 'Oriya', N: 'Nepali', S: 'Sindhi', L: 'Lahnda', K: 'Kashmiri', Ko: 'Konkani', Ku: 'Kumauni', Mth: 'Maithili', Bi: 'Bihari', Aw: 'Awadhi', Garh: 'Garhwali', Marw: 'Marwari', Sk: 'Sanskrit', Md: 'Maldivian' };
+function turner(box, id, f, exact) { // CDIAL: the headword, or the word under it that was looked for, in its language, spelt as Turner has it
+  const h = headOf(box), top = box.querySelector('.sn > div'), said = (n) => { let t = ''; for (let x = n.nextSibling; x && !(x.nodeType === 1 && x.matches('.lg, .s')); x = x.nextSibling) t += x.textContent; return (t.match(/'\*?([^']+)'/) || [])[1] || ''; }, first = ((top ? top.textContent : '').match(/'\*?([^']+)'/) || [])[1] || '';
+  const whole = { src: 'cdial', id, form: (/\*\s*$/.test((h && h.previousSibling && h.previousSibling.textContent) || '') ? '*' : '') + ((h && h.textContent) || '').replace(/[\s:,-]+$/, ''), gloss: first, at: id, hom: '' }; if (!exact || !f || bare(whole.form).replace(/^\*/, '') === f) return whole;
+  let lang = ''; const hits = []; for (const x of box.querySelectorAll('.sn .lg, .sn i.s')) { if (x.matches('.lg')) { const k = x.textContent.replace(/\.$/, ''); lang = PLAIN[k] || x.title.split(/ \(|[;,:]|\. |Examples/)[0].replace(/^or /, '').trim(); } else if (lang && bare(x.textContent).replace(/[-°]/g, '') === f) hits.push([x, lang]); }
+  const near = ['Konkani', 'Marathi', 'Hindi', 'Prakrit', 'Pali', 'Gujarati'], rank = (l) => (near.indexOf(l) + 1 || 9); hits.sort((p, q) => rank(p[1]) - rank(q[1])); // what Tulu is likeliest to have borrowed from
+  if (!hits.length) return whole; const [x, l] = hits[0]; return { ...whole, form: x.textContent, lang: l, gloss: said(x) || first, under: whole.form };
+}
 const flat = (h) => { let t = h.replace(/<[^>]*>/g, ' '); while (/\([^()]*\)/.test(t)) t = t.replace(/\([^()]*\)/g, ' '); return t.replace(/\s+/g, ' '); };
 let ranked = ['', []];
 async function nearest(src, t, os) { // the entries whose meaning begins with it first
   if (ranked[0] === src + t) return ranked[1]; const w = t.toLowerCase().trim(), out = [];
-  for (const o of os.slice(0, 2000)) { const r = ((await bpart(`e/${src}/${Math.floor(o / B.each)}`)) || [])[o % B.each]; if (!r) continue; const s = flat(r[1].slice(r[1].indexOf('class="sn') + 10)).toLowerCase().replace(/^[^a-z]*(?:(?:an?|the|to|m|n|f|mfn|s)\b[ .]*)*/, ''), at = s.search(new RegExp('\\b' + w.replace(/[^a-z]+/g, '\\W+') + '\\b')); out.push([at < 0 ? 1e6 : at, s.length, o]); }
+  for (const o of os.slice(0, 2000)) { const r = ((await bpart(`e/${src}/${Math.floor(o / B.each)}`)) || [])[o % B.each]; if (!r) continue; const s = src === 'cdial' ? (flat(r[1]).match(/'\*?([^']+)'/) || ['', ''])[1].toLowerCase().replace(/^(?:to|an?|the) /, '') : flat(r[1].slice(r[1].indexOf('class="sn') + 10)).toLowerCase().replace(/^[^a-z]*(?:(?:an?|the|to|m|n|f|mfn|s)\b[ .]*)*/, ''), at = s.search(new RegExp('\\b' + w.replace(/[^a-z]+/g, '\\W+') + '\\b')); if (at >= 0 || src !== 'cdial') out.push([at < 0 ? 1e6 : at, s.length, o]); }
   const xs = out.sort((x, y) => x[0] - y[0] || x[1] - y[1]).map((x) => x[2]); ranked = [src + t, xs]; return xs;
 }
 async function namable(src, t, from, count) { // [entries, how many there are]
-  const [a, b] = await byWord(src, t), found = /^[a-z][a-z' -]{2,}$/i.test(t) ? (await byMeaning(src, t))[0] : [], m = a.length || b.length || !found.length ? found : await nearest(src, t, found), all = [...new Set([...a, ...b.slice(0, 40), ...m])], f = bare(t.trim().replace(/^[-*]+/, '')), out = [];
+  const [a, b] = await byWord(src, t), found = /^[a-z][a-z' -]{2,}$/i.test(t) ? (await byMeaning(src, t))[0] : [], loose = src === 'cdial' && !a.length, m = !found.length || ((a.length || b.length) && !loose) ? found : await nearest(src, t, found), all = [...new Set(loose ? [...m, ...b.slice(0, 40), ...found] : [...a, ...b.slice(0, 40), ...m])], f = bare(t.trim().replace(/^[-*]+/, '')), out = [];
   for (const o of all.slice(from, from + count)) {
     const r = ((await bpart(`e/${src}/${Math.floor(o / B.each)}`)) || [])[o % B.each]; if (!r) continue;
     const box = new DOMParser().parseFromString(`<article>${r[1]}</article>`, 'text/html').querySelector('article'), subs = [...box.querySelectorAll('.un')];
+    if (src === 'cdial') { const x = turner(box, r[0], f, a.includes(o)), e = r[2][r[0]] || {}; if (!x.under) { if (e.form) x.form = e.form[0]; if (e.gloss) x.gloss = e.gloss[0]; } out.push(x); continue; }
     const one = (el, id) => { const h = headOf(el), form = ((r[2][id] || {}).form || [])[0] || (h && (h.dataset.k || h.textContent)) || '', own = [...el.querySelectorAll('.sn')].find((x) => (x.closest('.un') || box) === el), d = own ? [...own.children].find((x) => !x.classList.contains('eq')) || own : null, c = d && d.cloneNode(true); if (c) c.querySelectorAll('.a, .l, .x, .nr').forEach((x) => (x.textContent === 'N.' ? x.replaceWith('name') : x.remove()));
       if (c && src === 'gundert') c.querySelectorAll('.s').forEach((x) => x.remove());
       const said = c ? c.textContent.replace(/\s+/g, ' ') : ''; let g = said; while (/\([^()]*\)/.test(g)) g = g.replace(/\([^()]*\)/g, ''); if (!/\p{L}/u.test(g)) g = said;
