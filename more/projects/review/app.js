@@ -211,14 +211,38 @@ async function entry(stay) {
   scrollTo(0, y);
 }
 let pick = null; // {key, side, n}
-function quotation(q, v, set, undo1, id) {
-  const f = q.key, a0 = answers.get(`l|${id}|${f}`), a = a0 ? (a0.value ? JSON.parse(a0.value) : null) : q.align, links = (a && a.links) || [], none = (a && a.none) || { t: [], k: [] };
+/* matched words after a quotation was corrected, as on the Mac: what is still there keeps its match, a word put for another takes it over */
+function realign(a, old, now) {
+  const side = {}, cuts = {};
+  for (const [s, c] of [['t', 'cut'], ['k', 'cutk']]) {
+    const w = old[s], x = now[s], had = new Map((a[c] || []).map(([n, ...o]) => [n, o])), to = new Map(), m = Array.from({ length: w.length + 1 }, () => new Array(x.length + 1).fill(0));
+    for (let i = w.length - 1; i >= 0; i--) for (let j = x.length - 1; j >= 0; j--) m[i][j] = w[i] === x[j] ? m[i + 1][j + 1] + 1 : Math.max(m[i + 1][j], m[i][j + 1]);
+    let i = 0, j = 0, i0 = 0, j0 = 0; const gap = () => { if (i - i0 === j - j0) for (let d = 0; d < i - i0; d++) to.set(i0 + d, [j0 + d, false]); };
+    while (i < w.length && j < x.length) { if (w[i] === x[j]) { gap(); to.set(i++, [j++, true]); i0 = i; j0 = j; } else if (m[i + 1][j] >= m[i][j + 1]) i++; else j++; } i = w.length; j = x.length; gap();
+    cuts[c] = [...had].filter(([n]) => to.has(n) && to.get(n)[1]).map(([n, o]) => [to.get(n)[0], ...o]).sort((p, r) => p[0] - r[0]);
+    const first = x.map((_, n) => n + cuts[c].filter(([y]) => y < n).reduce((z, [, ...o]) => z + o.length, 0)); side[s] = new Map(); let part = 0;
+    w.forEach((_, n) => { for (let d = 0; d <= (had.get(n) || []).length; d++, part++) if (to.has(n)) side[s].set(part, first[to.get(n)[0]] + (to.get(n)[1] ? d : 0)); });
+  }
+  const links = [...new Map(a.links.filter(([t, k]) => side.t.has(t) && side.k.has(k)).map(([t, k]) => [side.t.get(t), side.k.get(k)]).map((l) => [l.join(), l])).values()], done = { t: new Set(links.map((l) => l[0])), k: new Set(links.map((l) => l[1])) };
+  const none = Object.fromEntries(['t', 'k'].map((s) => [s, [...new Set((a.none[s] || []).filter((n) => side[s].has(n)).map((n) => side[s].get(n)))].filter((n) => !done[s].has(n))]));
+  return links.length || none.t.length || none.k.length || cuts.cut.length || cuts.cutk.length ? { links, none, ...cuts } : null;
+}
+function quotation(q0, v, set, undo1, id) {
+  const tf = 'text:' + q0.key, t0 = answers.get(`l|${id}|${tf}`), split = (x) => (x || '').split(/\s+/).filter(Boolean), printed = q0.was ? { t: split(q0.was[0]), k: split(q0.was[1]) } : { t: q0.t, k: q0.k }, x0 = t0 && t0.value ? JSON.parse(t0.value) : null;
+  const q = { ...q0, ...(t0 ? (x0 ? { t: split(x0.t), k: split(x0.k) } : printed) : {}) }, own = ['t', 'k'].some((s) => q[s].join(' ') !== printed[s].join(' '));
+  const f = q.key, a0 = answers.get(`l|${id}|${f}`), a = a0 ? (a0.value ? JSON.parse(a0.value) : null) : t0 && q0.align ? realign(q0.align, q0, q) : q.align, links = (a && a.links) || [], none = (a && a.none) || { t: [], k: [] };
   const cutw = (ws, cuts) => ws.flatMap((w, n) => { const c = (cuts || []).find((x) => x[0] === n); if (!c) return [w]; const cs = [...w], at = [0, ...c.slice(1), cs.length]; return at.slice(0, -1).map((s, k) => cs.slice(s, at[k + 1]).join('')); }), W = { t: cutw(q.t, a && a.cut), k: cutw(q.k, a && a.cutk) };
   const group = new Map(); let g = 0; for (const [t, k] of links) { const x = group.get('t' + t) ?? group.get('k' + k) ?? g++; group.set('t' + t, x); group.set('k' + k, x); }
   const store = (l, n) => set(f, l.length || n.t.length || n.k.length || (a && (a.cut || a.cutk)) ? JSON.stringify({ links: l, none: n, cut: (a && a.cut) || [], cutk: (a && a.cutk) || [] }) : null), on = pick && pick.key === f ? pick : null;
   const tap = (s, n) => { if (!on) pick = { key: f, side: s, n }; else if (on.side === s) pick = on.n === n ? null : { key: f, side: s, n }; else { const l = s === 'k' ? [on.n, n] : [n, on.n], had = links.some(([x, y]) => x === l[0] && y === l[1]); return store(had ? links.filter(([x, y]) => !(x === l[0] && y === l[1])) : [...links, l], { t: none.t.filter((x) => x !== l[0]), k: none.k.filter((x) => x !== l[1]) }); } entry(true); };
+  const change = async (now) => { // the wording, and what was matched with it
+    const same = ['t', 'k'].every((s) => now[s].join(' ') === q0[s].join(' ')), back = ['t', 'k'].every((s) => now[s].join(' ') === printed[s].join(' ')); pick = null;
+    if (a0 && a) { const b = realign(a, q, now); await keep(`l|${id}|${f}`, { kind: 'lexicon', id, field: f, value: b && JSON.stringify(b) }); } // what the Mac has, the Mac takes along itself
+    if (same && t0 && !t0.sent) { await undo(`l|${id}|${tf}`); entry(true); } else await set(tf, back ? null : JSON.stringify({ t: now.t.join(' '), k: now.k.join(' ') }));
+  };
+  const edit = () => { const [t, ft] = field('Tulu', q.t.join(' ')), [k, fk] = field('Kannada', q.k.join(' ')), shut = sheet('The quotation', ft, fk, make('p', { className: 'm', textContent: 'System B or Kannada letters. The words you leave alone stay matched.' }), make('div', { className: 'acts' }, btn('Save', () => { const now = { t: split(t.value), k: split(k.value) }; if (!now.t.length) return t.focus(); shut(); if (now.t.join(' ') !== q.t.join(' ') || now.k.join(' ') !== q.k.join(' ')) change(now); }, 'go'))); };
   const row = (s) => make('div', { className: 'words' }, W[s].map((w, n) => btn(w, () => tap(s, n), [group.has(s + n) ? 'c' + (group.get(s + n) % 6) : '', none[s].includes(n) ? 'none' : '', on && on.side === s && on.n === n ? 'pick' : ''].join(' '))));
-  return make('div', {}, make('small', { textContent: q.src }), row('t'), row('k'), make('div', { className: 'chips' }, on ? [make('small', { textContent: `Tap the ${on.side === 't' ? 'Kannada' : 'Tulu'} for ${W[on.side][on.n]}, or` }), btn('No counterpart', () => { const s = on.side, n = on.n; pick = null; store(links.filter((l) => l[s === 't' ? 0 : 1] !== n), { ...none, [s]: [...none[s].filter((x) => x !== n), n] }); }, 'bare'), btn('Done', () => { pick = null; entry(true); }, 'bare')] : a0 ? btn('Undo', () => undo1(`l|${id}|${f}`).then(() => entry(true)), 'bare') : null));
+  return make('div', {}, make('small', { textContent: q.src }), btn('Edit', edit, 'bare'), row('t'), row('k'), own ? make('p', { className: 'm' }, make('span', { className: 'by you', textContent: 'you' }), ' ', make('s', { textContent: ['t', 'k'].filter((s) => printed[s].length && printed[s].join(' ') !== q[s].join(' ')).map((s) => printed[s].join(' ')).join(' · ') }), ' ', btn('Put back', () => change(printed), 'bare')) : null, make('div', { className: 'chips' }, on ? [make('small', { textContent: `Tap the ${on.side === 't' ? 'Kannada' : 'Tulu'} for ${W[on.side][on.n]}, or` }), btn('No counterpart', () => { const s = on.side, n = on.n; pick = null; store(links.filter((l) => l[s === 't' ? 0 : 1] !== n), { ...none, [s]: [...none[s].filter((x) => x !== n), n] }); }, 'bare'), btn('Done', () => { pick = null; entry(true); }, 'bare')] : a0 ? btn('Undo', () => undo1(`l|${id}|${f}`).then(() => entry(true)), 'bare') : null));
 }
 
 /* ---- glossing */
