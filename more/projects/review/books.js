@@ -72,6 +72,31 @@ async function tuluCard(id) {
     make('p', { textContent: defs.map((d) => [d.en, d.kn].filter(Boolean).join(' · ')).join('; ') }), cogs.length ? make('p', {}, cogs.flatMap((c, k) => [k ? '; ' : '', `${c.lang || ''} `, Object.assign(make('b', { className: 'to', role: 'link', tabIndex: 0, textContent: c.form }), { onclick: () => look({ q: c.form, how: 'word' }) }), c.gloss ? ` “${c.gloss}”` : ''])) : null);
 }
 
+/* ---- entries a derivation can name, as on the Mac: {src, id, form, gloss, at (the page), hom} */
+const CITED = ['mw', 'kittel', 'gundert'];
+const flat = (h) => { let t = h.replace(/<[^>]*>/g, ' '); while (/\([^()]*\)/.test(t)) t = t.replace(/\([^()]*\)/g, ' '); return t.replace(/\s+/g, ' '); };
+let ranked = ['', []];
+async function nearest(src, t, os) { // the entries whose meaning begins with it first
+  if (ranked[0] === src + t) return ranked[1]; const w = t.toLowerCase().trim(), out = [];
+  for (const o of os.slice(0, 2000)) { const r = ((await bpart(`e/${src}/${Math.floor(o / B.each)}`)) || [])[o % B.each]; if (!r) continue; const s = flat(r[1].slice(r[1].indexOf('class="sn') + 10)).toLowerCase().replace(/^[^a-z]*(?:(?:an?|the|to|m|n|f|mfn|s)\b[ .]*)*/, ''), at = s.search(new RegExp('\\b' + w.replace(/[^a-z]+/g, '\\W+') + '\\b')); out.push([at < 0 ? 1e6 : at, s.length, o]); }
+  const xs = out.sort((x, y) => x[0] - y[0] || x[1] - y[1]).map((x) => x[2]); ranked = [src + t, xs]; return xs;
+}
+async function namable(src, t, from, count) { // [entries, how many there are]
+  const [a, b] = await byWord(src, t), found = /^[a-z][a-z' -]{2,}$/i.test(t) ? (await byMeaning(src, t))[0] : [], m = a.length || b.length || !found.length ? found : await nearest(src, t, found), all = [...new Set([...a, ...b.slice(0, 40), ...m])], f = bare(t.trim().replace(/^[-*]+/, '')), out = [];
+  for (const o of all.slice(from, from + count)) {
+    const r = ((await bpart(`e/${src}/${Math.floor(o / B.each)}`)) || [])[o % B.each]; if (!r) continue;
+    const box = new DOMParser().parseFromString(`<article>${r[1]}</article>`, 'text/html').querySelector('article'), subs = [...box.querySelectorAll('.un')];
+    const one = (el, id) => { const h = headOf(el), form = ((r[2][id] || {}).form || [])[0] || (h && (h.dataset.k || h.textContent)) || '', own = [...el.querySelectorAll('.sn')].find((x) => (x.closest('.un') || box) === el), d = own ? [...own.children].find((x) => !x.classList.contains('eq')) || own : null, c = d && d.cloneNode(true); if (c) c.querySelectorAll('.a, .l, .x, .nr').forEach((x) => (x.textContent === 'N.' ? x.replaceWith('name') : x.remove()));
+      if (c && src === 'gundert') c.querySelectorAll('.s').forEach((x) => x.remove());
+      const said = c ? c.textContent.replace(/\s+/g, ' ') : ''; let g = said; while (/\([^()]*\)/.test(g)) g = g.replace(/\([^()]*\)/g, ''); if (!/\p{L}/u.test(g)) g = said;
+      g = g.replace(/\bN\. (?=of|pr)/g, 'name ').replace(/\bTbh\./g, 'tadbhava').replace(/\s+/g, ' ').replace(/\s+([,;.])/g, '$1').replace(/^[^\p{L}\p{N}=(]+/u, '').replace(/^(?:\S+ S\. )?(?:(?:[A-Z]{1,2}|Te|Tu|Tdbh|No|aM|v|n|f|[a-z]{3}|\d+)\.,?\s*(?=\S))+/, '').split(/;|\.(?=\s|$)/)[0].replace(/[\s,]+$/, '').trim(); if (g.length > 70) g = g.slice(0, 70).replace(/[ ,]+\S*$/, '');
+      const no = el.querySelector('.hd .no'), hom = el.querySelector('.hd sup'); return { src, id, form, gloss: g, at: src === 'kittel' ? String(+id.slice(1, 5)) : no ? no.textContent : '', hom: hom ? hom.textContent : '' }; };
+    const whole = one(box, r[0]), inside = m.includes(o) && !a.includes(o) && !b.includes(o) ? [] : subs.map((x) => one(x, x.id)); // a word may be one of the entry's own compounds
+    out.push(bare(whole.form).startsWith(f) ? whole : inside.find((x) => bare(x.form) === f) || inside.find((x) => bare(x.form).startsWith(f)) || whole);
+  }
+  return [out, all.length];
+}
+
 /* ---- the look-up, over the page */
 let V = [], run = 0; // the views behind this one: {q, how, src} a search, or {at: [[src, place]]} entries
 const shutLook = () => { $('look').hidden = true; $('look').replaceChildren(); V = []; run++; document.body.classList.remove('under'); };
